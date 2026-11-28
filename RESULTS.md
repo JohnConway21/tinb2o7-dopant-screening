@@ -286,3 +286,12 @@ does not attract the electron; the seeded relaxation will show whether a polaron
 
 Step 5 relax_Ta9_e_sc_seed9_rlx started 19:00 from the pristine polaron geometry with Ta on atom 9
 (verified identical coordinates), 721 electrons.
+
+### Step 5 SCF stall -> conv_thr 1e-6 (2026-11-28 15:28, approved by Dev)
+relax_Ta9_e_sc_seed9_rlx_r2 (resumed after a battery stop) stalled in its first SCF at estimated accuracy
+~5e-7 to 2e-6 Ry for ~30 iterations (same behaviour as the Ta9 charged reference). Energy at the starting
+(pristine-polaron) geometry: ~-10686.84037 Ry, i.e. ~0.39 eV ABOVE the Ta9 delocalized reference, and the
+spin did not concentrate on Ta9 (Tr[ns] up-down: Ti2 0.26, Ta9 0.25, Nb39 0.20, Nb69 0.20; pristine polaron
+had Nb9 0.82). Restarted as relax_Ta9_e_sc_seed9_rlx_r3 with conv_thr 1e-8 -> 1e-6 and upscale = 1 (so QE
+does not tighten it back to 1e-8 near convergence). Energy error ~1e-6 Ry (~1e-5 eV), negligible vs E_trap;
+forces/stop rule (forc 3e-3, etot 3e-4) unchanged. Same change will be used for the Ta5 seeded relax if needed.
