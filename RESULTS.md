@@ -305,3 +305,15 @@ Ti2 0.22, Ti32 0.21, Ti62 0.20 (Ta9 not in the top 5). Interpretation question: 
 polaron, but the electron may simply trap on an ordinary Nb9-type site away from the Ta (pristine-like
 polaron). In this 90-atom cell (1 Ta per 3 formula-unit copies) the 'other copies' are only ~1 cell away,
 so this run tests "is the Ta site itself a trap", not "does Ta remove trapping in the material".
+
+### Step 5 re-seeded: relax_Ta9_e_sc_seed39_rlx (2026-11-29 13:21, approved by Dev)
+relax_Ta9_e_sc_seed9_rlx (electron and spin seed on Ta9) stopped after 50+ sloshing SCF iterations in its 2nd
+ionic step (no settled second energy); marked relax_Ta9_e_sc_seed9_rlx_r4.superseded, all files kept.
+Reason: spin split between the two symmetry-equivalent Nb9-type sites of the Ta-free copies (Nb39, Nb69).
+New seed breaks the tie: pristine polaron geometry translated by one copy (-1/3 along b, atom i -> i+30
+cyclically, verified exact), so the polaron distortion sits on Nb39; Ta stays on atom 9 (in an undistorted
+copy); starting magnetization 0.5 on atom 39 (separate species label NbS, same Nb pseudopotential and
+U 5.2 eV) instead of on Ta. Settings as the approved Ta9 seeded relax (conv_thr 1e-6, upscale 1, forc 3e-3,
+etot 3e-4). E_trap reference unchanged (scf_Ta9_e_sc_spin_rlx_r2). This answers: does the electron still
+form a polaron on a normal Nb next to the Ta, and how strongly bound is it?
+Ta5 keeps the original plan (seed on Nb9, same copy as Ta5).

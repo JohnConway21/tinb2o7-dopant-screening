@@ -76,6 +76,25 @@ def neutral_relax_input(f, prefix, ta_atom=None):
         head = head.replace("U Nb-4d 5.2\n", "U Nb-4d 5.2\nU Ta-5d 3.1\n"); assert "Ta-5d" in head and "ntyp = 4" in head
     return join_pos(head, labels, f, tail)
 
+def seed39_input():
+    L = open("pristine_polaron_final_positions.txt").read().splitlines()[1:91]
+    P = np.array([[float(x) for x in l.split()[1:4]] for l in L])
+    Q = np.empty_like(P)
+    for c in range(3):
+        Q[((c + 1) % 3) * 30:((c + 1) % 3) * 30 + 30] = P[c * 30:c * 30 + 30] - np.array([0, 1 / 3, 0])
+    Q = Q % 1.0
+    s = open("relax_Ta9_e_sc_seed9_rlx_r3.in").read()          # Dev-approved settings: conv_thr 1e-6, upscale 1
+    s = s.replace("  restart_mode = 'restart',\n", "").replace("prefix = 'Ta9_e_sc_seed9_rlx'", "prefix = 'Ta9_e_sc_seed39_rlx'")
+    s = s.replace("ntyp = 4,", "ntyp = 5,").replace("starting_magnetization(4) = 0.5,", "starting_magnetization(5) = 0.5,")
+    s = s.replace("  Ta  180.9479 Ta.pbe-spn-kjpaw_psl.1.0.0.UPF\n", "  Ta  180.9479 Ta.pbe-spn-kjpaw_psl.1.0.0.UPF\n  NbS 92.9064 Nb.pbe-spn-kjpaw_psl.1.0.0.UPF\n")
+    s = s.replace("U Ta-5d 3.1\n", "U Ta-5d 3.1\nU NbS-4d 5.2\n")
+    head, at, tail = split_pos(s); labels = [a[0] for a in at]
+    assert labels[8] == "Ta" and labels[38] == "Nb"; labels[38] = "NbS"
+    for k in ("ntyp = 5", "starting_magnetization(5) = 0.5", "NbS 92.9064", "U NbS-4d 5.2", "Ta9_e_sc_seed39_rlx", "conv_thr = 1.0d-6", "upscale = 1"):
+        assert k in head, k
+    assert "restart_mode" not in head and "starting_magnetization(4)" not in head
+    return join_pos(head, labels, Q, tail)
+
 def ok(name):
     p = name + ".out"
     if not os.path.exists(p): return None
@@ -117,5 +136,12 @@ if __name__ == "__main__":
             L = open("pristine_polaron_final_positions.txt").read().splitlines()[1:91]
             s = with_positions(f"relax_{X}_e_sc_seed9.in", np.array([[float(x) for x in l.split()[1:4]] for l in L]))
             s = s.replace(f"prefix = '{X}_e_sc_seed9'", f"prefix = '{X}_e_sc_seed9_rlx'"); assert "seed9_rlx" in s; return s
-        run(f"relax_{X}_e_sc_seed9_rlx", seeded)
+        if X == "Ta9":
+            # 2026-11-29 (Dev approved): the seed9 run (electron started on Ta9) sloshed for 50+ SCF iterations,
+            # spin split between the two equivalent Nb9-type sites of the Ta-free copies (atoms 39, 69).
+            # Superseded by a seed on atom 39: pristine polaron geometry translated by one copy (-1/3 along b,
+            # atom i -> i+30 cyclically) so the distortion sits on Nb39; Ta stays on atom 9; spin seeded on 39.
+            run(f"relax_{X}_e_sc_seed39_rlx", lambda: seed39_input())
+        else:
+            run(f"relax_{X}_e_sc_seed9_rlx", seeded)
     log("PIPELINE COMPLETE")
