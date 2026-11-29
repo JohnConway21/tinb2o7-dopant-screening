@@ -295,3 +295,13 @@ spin did not concentrate on Ta9 (Tr[ns] up-down: Ti2 0.26, Ta9 0.25, Nb39 0.20, 
 had Nb9 0.82). Restarted as relax_Ta9_e_sc_seed9_rlx_r3 with conv_thr 1e-8 -> 1e-6 and upscale = 1 (so QE
 does not tighten it back to 1e-8 near convergence). Energy error ~1e-6 Ry (~1e-5 eV), negligible vs E_trap;
 forces/stop rule (forc 3e-3, etot 3e-4) unchanged. Same change will be used for the Ta5 seeded relax if needed.
+
+### Observation during step 5 (2026-11-29 06:45) - needs discussion with mentor
+After the first BFGS move (initial total force 0.23 Ry/Bohr), the second SCF of relax_Ta9_e_sc_seed9_rlx
+(r3/r4) is sloshing: estimated accuracy 2e-4..9e-4 Ry for ~35 iterations, energy jumping by ~5e-3 Ry between
+iterations, near -10686.864 Ry (within ~0.07 eV of the Ta9 delocalized reference). The spin has moved OFF the
+Ta copy onto the equivalent Nb sites of the two pristine copies and nearby Ti: Nb39 0.26, Nb69 0.24,
+Ti2 0.22, Ti32 0.21, Ti62 0.20 (Ta9 not in the top 5). Interpretation question: Ta on site 9 does not hold the
+polaron, but the electron may simply trap on an ordinary Nb9-type site away from the Ta (pristine-like
+polaron). In this 90-atom cell (1 Ta per 3 formula-unit copies) the 'other copies' are only ~1 cell away,
+so this run tests "is the Ta site itself a trap", not "does Ta remove trapping in the material".
