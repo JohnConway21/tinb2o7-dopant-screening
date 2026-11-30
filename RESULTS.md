@@ -374,3 +374,20 @@ Reported whichever way it goes.
   the pass does not depend on U(Ta) in 3.1-5.2. Checks 2 and 3 still to come.
 - 2026-11-30 `screen_Ta_Ti_rho480` (ecutrho 480, U 3.1, 241 e): converged, 23 iterations (7.0e-7 Ry), E = -3974.91041180 Ry, total mag 1.00,
   absolute 1.87, -TS = -0.00140 Ry. d-moments: Ta 0.125; Nb6 0.410, Nb7 0.319, Nb5 0.239. **Dopant share 0.086 -> PASS** (0.085 at 240).
+- 2026-11-30 `screen_Ta_Ti_seedTa` (start moment on Ta 1.0): converged, 23 iterations (7.8e-7 Ry), E = -3974.91273608 Ry (1.1e-6 Ry from screen_Ta_Ti,
+  i.e. same state), total mag 1.00, absolute 1.88. Ta 0.125. **Dopant share 0.085 -> PASS.**
+  All three Ta checks pass (0.080, 0.086, 0.085): robust by the plan. Go to the 90-atom cell. Screen limits still apply.
+
+## 90-atom Ta on Ti (plan written 2026-11-30 before any result; choice delegated by Dev)
+Question: in the bigger cell, does the electron donated by Ta(Ti) self-trap, and how strongly compared with pristine (0.135 eV)?
+Cell: 1 Ta on Ti atom 1 of 90 (1 of 9 Ti). Runner ta_ti_sc.py (native QE 7.6, np 3 x OMP 2 to keep memory at the level of the earlier runs).
+All settings as the pristine runs (U Ta 3.1). Steps:
+ A `relax_TaTi_ion_sc`: donor ionized, tot_charge +1, 720 e, nspin 1, relaxed from the relaxed pristine geometry (conv_thr 1e-8).
+ B `scf_TaTi_e_sc`: at A geometry, neutral 721 e, nspin 2, tot_magnetization 1, no seed (counterpart of the pristine delocalized reference).
+ C seeded polaron relax, neutral 721 e: pristine polaron distortion on Nb9 (same copy as Ta) and, if time, on Nb39 (a copy without Ta);
+   conv_thr 1e-6, upscale 1, forc 3e-3, etot 3e-4 as Ta9. E_trap = E(B) - E(C), lowest C found.
+Checks first: B must be genuinely spread (no site above about the pristine reference's 0.25 moment); if B localizes itself, E_trap is undefined and that is reported.
+Reading, fixed now: pristine is tot_charge -1 and this is neutral, so a charged-cell background mismatch exists (not corrected). Difference from 0.135 eV
+ smaller than 0.03 eV -> no clear change. Lower by >0.03 eV -> weaker trapping; higher by >0.03 eV -> stronger trapping.
+Even weaker trapping is not a conductivity result: carriers come from Ta, hopping barrier not computed. Ta9 seed39 stays paused until after this
+(order changed from the earlier plan because Ta9 adds no carriers); it is still to be finished and reported.
