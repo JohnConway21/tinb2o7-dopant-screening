@@ -335,3 +335,7 @@ Issues:
 7. E_trap is not conductivity: it has no hopping barrier and no carrier concentration. Ta5+ replacing Nb5+ adds no carriers.
 8. Seed choice was made after seeing seed9 fail; Ta9 early value 0.131 eV was seen before any decision rule was set.
 Early Ta9 (seed39, unrelaxed): E_trap 0.1307 eV vs pristine 0.1350. Not a final value.
+
+## Donor screen plan (2026-11-29, written before any result; Dev delegated the choice)
+screen_donors.py: rule, limits and U values are in its header. Native arm64 QE 7.6 must match the pristine k3 energy
+(QE 7.5 under Intel emulation) to 1e-5 Ry first. Ta9 (seed39) is paused cleanly and resumes afterwards; it is still reported.

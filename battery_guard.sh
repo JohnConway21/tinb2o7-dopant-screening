@@ -19,7 +19,7 @@ if [[ $safe == 1 ]]; then
   rm -f $FLAG $FLAG.exit
   # On AC: auto-resume a pipeline step that was stopped cleanly by the low-battery EXIT request.
   last=$(tail -1 pipeline.log 2>/dev/null)
-  if ! pgrep -x pw.x >/dev/null && [[ $last == *"STOP: "*" failed its check"* ]]; then
+  if [[ ! -e .hold_pipeline ]] && ! pgrep -x pw.x >/dev/null && [[ $last == *"STOP: "*" failed its check"* ]]; then
     x=$(echo "$last" | sed -E 's/.*STOP: ([^ ]+) failed.*/\1/')
     if [[ -f $x.out && ! -e $x.accepted ]] && grep -q "Program stopped by user request" $x.out; then
       base=$(echo $x | sed -E 's/_r[0-9]+$//'); k=2; while [[ -e ${base}_r$k.in ]]; do k=$((k+1)); done; new=${base}_r$k
@@ -38,7 +38,7 @@ fi
 if [[ -n $pct && $pct -le 10 && ! -e $FLAG.exit ]] && pgrep -x pw.x >/dev/null; then
   touch $FLAG.exit
   run=$(ls -t *.out | head -1); pre=$(grep -o "prefix = '[^']*'" ${run%.out}.in | cut -d"'" -f2)
-  if [[ -n $pre ]]; then touch $REPO/$pre.EXIT $REPO/tmp/$pre.EXIT
+  if [[ -n $pre ]]; then touch $REPO/$pre.EXIT $REPO/tmp/$pre.EXIT; [[ -d $REPO/tmp_screen ]] && touch $REPO/tmp_screen/$pre.EXIT
     echo "$(date) battery ${pct}%: requested clean stop of $run (created $pre.EXIT)" >> $LOG; fi
 fi
 [[ -z $pct || $pct -ge 5 || -e $FLAG ]] && exit 0
