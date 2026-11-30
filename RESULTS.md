@@ -339,3 +339,5 @@ Early Ta9 (seed39, unrelaxed): E_trap 0.1307 eV vs pristine 0.1350. Not a final 
 ## Donor screen plan (2026-11-29, written before any result; Dev delegated the choice)
 screen_donors.py: rule, limits and U values are in its header. Native arm64 QE 7.6 must match the pristine k3 energy
 (QE 7.5 under Intel emulation) to 1e-5 Ry first. Ta9 (seed39) is paused cleanly and resumes afterwards; it is still reported.
+- Native check PASSED (2026-11-29 23:25): bench_native_pristine_k3 (arm64 QE 7.6, 4 MPI x 1 thread) = -3431.47210776 Ry, identical to
+  QE 7.5 osx-64 (3 MPI x 2 threads). Wall 22m30s/24 iterations vs 28m43s/23 (about 1.3x per iteration; different process layout).
