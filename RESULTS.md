@@ -347,3 +347,12 @@ screen_donors.py: rule, limits and U values are in its header. Native arm64 QE 7
   total magnetization 1.00, absolute 1.39. d-moments: dopant 0.778, Nb6 0.338, the other seven metals <= 0.034 each.
   **Dopant share 0.661 -> FAIL (deep) by the rule.** Same limits as stated in the plan (fixed atoms, 1 in 3 Ti, 30-atom cell);
   one starting state only, so a lower-energy state was not ruled out.
+- 2026-11-30 `screen_Ta_Ti` (241 e): converged in 25 iterations (8.8e-7 Ry), E = -3974.91273717 Ry, total magnetization 1.00, absolute 1.87,
+  -TS = -0.00140 Ry. d-moments: Ta 0.125; Nb6 0.411, Nb7 0.320, Nb5 0.240, Ti2 0.150, Nb9 0.120. **Dopant share 0.085 -> PASS (shallow) by the rule.**
+  Caveat: U(Ta) 3.1 vs U(Nb) 5.2 (audit item 4) could affect this share; sensitivity to U(Ta) untested. Absolute > total magnetization not explained.
+  ecutrho 240 is below this pseudopotential's suggested 264.
+- 2026-11-30 `screen_Mo_Ti` (242 e): converged in 21 iterations (5.3e-7 Ry), E = -3611.38461849 Ry, total magnetization 2.00, absolute 2.37.
+  d-moments: Mo 1.670, Nb6 0.203, Ti3 0.133. **Dopant share 0.797 -> FAIL (deep) by the rule.** ecutrho 240 < suggested 306.
+- 2026-11-30 `screen_W_Ti` (ecutrho 240): DIVERGED, stopped at iteration ~16 (accuracy 1e3-8e3 Ry, |m| up to 400). Files kept as `*.diverged`.
+  W pseudopotential suggests ecutrho 475; low cutoff is the suspected cause (not proven). Both W runs redone with ecutrho 480 only
+  (`screen_W_Ti_rho480`, `screen_W_Ti_U31_rho480`). The shares are compared with the 240 runs; energies must not be.
