@@ -356,3 +356,16 @@ screen_donors.py: rule, limits and U values are in its header. Native arm64 QE 7
 - 2026-11-30 `screen_W_Ti` (ecutrho 240): DIVERGED, stopped at iteration ~16 (accuracy 1e3-8e3 Ry, |m| up to 400). Files kept as `*.diverged`.
   W pseudopotential suggests ecutrho 475; low cutoff is the suspected cause (not proven). Both W runs redone with ecutrho 480 only
   (`screen_W_Ti_rho480`, `screen_W_Ti_U31_rho480`). The shares are compared with the 240 runs; energies must not be.
+- 2026-11-30 `screen_W_Ti_rho480` (U 6.2, 242 e): converged, 26 iterations (2.4e-7 Ry), E = -4007.59611752 Ry, total mag 2.00, absolute 2.56.
+  d-moments: W 1.603, Nb6 0.267, Ti3 0.200. **Dopant share 0.726 -> FAIL.**
+- 2026-11-30 `screen_W_Ti_U31_rho480` (U 3.1): converged, 29 iterations (3.6e-7 Ry), E = -4007.80301349 Ry, total 2.00, absolute 2.76.
+  d-moments: W 1.262, Ti3 0.479, Nb6 0.314, Nb8 0.144. **Dopant share 0.544 -> FAIL.** Changing only U(W) 6.2 -> 3.1 moved the share 0.73 -> 0.54,
+  so U matters a lot. W releases more to the host at lower U, but stays over the 0.5 line. Rule kept; no post-hoc change of metric.
+- Ranking by share: Ta 0.085, W(U3.1) 0.544, extra Nb 0.661, W(U6.2) 0.726, Mo 0.797. Only Ta passes.
+
+### Ta robustness checks (plan written 2026-11-30 before any of them ran; same rule, same limits)
+The Ta pass may come from U(Ta) 3.1 < U(Nb) 5.2. Three 30-atom runs, each changing one thing vs screen_Ta_Ti:
+1. `Ta_Ti_U52`: U(Ta) 5.2 (equal to Nb). 2. `Ta_Ti_rho480`: ecutrho 480. 3. `Ta_Ti_seedTa`: starting magnetization on Ta 1.0 instead of 0.1
+   (other starting state; if it reaches a lower energy than screen_Ta_Ti by > 1e-3 Ry, its share replaces the first one).
+Reading: all shares < 0.25 -> Ta pass is robust, go on to the 90-atom cell. U52 >= 0.25 -> Ta pass depends on U and is UNCLEAR, not a pass.
+Reported whichever way it goes.

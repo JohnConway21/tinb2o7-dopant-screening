@@ -18,13 +18,17 @@ D = {"Nb_Ti":     ("NbD", "92.9064", "Nb.pbe-spn-kjpaw_psl.1.0.0.UPF", "4d", 5.2
      "Ta_Ti":     ("Ta", "180.9479", "Ta.pbe-spn-kjpaw_psl.1.0.0.UPF", "5d", 3.1),
      "Mo_Ti":     ("Mo", "95.95",    "Mo.pbe-spn-kjpaw_psl.1.0.0.UPF", "4d", 4.38),
      "W_Ti_rho480":     ("W",  "183.84",   "W.pbe-spn-kjpaw_psl.1.0.0.UPF",  "5d", 6.2),
-     "W_Ti_U31_rho480": ("W",  "183.84",   "W.pbe-spn-kjpaw_psl.1.0.0.UPF",  "5d", 3.1)}
+     "W_Ti_U31_rho480": ("W",  "183.84",   "W.pbe-spn-kjpaw_psl.1.0.0.UPF",  "5d", 3.1),
+     "Ta_Ti_U52":    ("Ta", "180.9479", "Ta.pbe-spn-kjpaw_psl.1.0.0.UPF", "5d", 5.2),   # robustness checks, plan in RESULTS.md
+     "Ta_Ti_rho480": ("Ta", "180.9479", "Ta.pbe-spn-kjpaw_psl.1.0.0.UPF", "5d", 3.1),
+     "Ta_Ti_seedTa": ("Ta", "180.9479", "Ta.pbe-spn-kjpaw_psl.1.0.0.UPF", "5d", 3.1)}
 def build(n):
     el, mass, pp, man, U = D[n]; s = base("screen_" + n)
     s = s.replace("ntyp = 3,", "ntyp = 4,\n  nspin = 2,\n  starting_magnetization(1) = 0.1,\n  starting_magnetization(3) = 0.1,\n  starting_magnetization(4) = 0.1,")
     s = s.replace("conv_thr = 1.0d-8", "conv_thr = 1.0d-6")
     s = s.replace("  Ti  47.8670 Ti.pbe-spn-kjpaw_psl.1.0.0.UPF\n", f"  Ti  47.8670 Ti.pbe-spn-kjpaw_psl.1.0.0.UPF\n  {el} {mass} {pp}\n")
     s = s.replace("U Nb-4d 5.2\n", f"U Nb-4d 5.2\nU {el}-{man} {U}\n")
+    if "seedTa" in n: s = s.replace("starting_magnetization(4) = 0.1", "starting_magnetization(4) = 1.0"); assert "(4) = 1.0" in s
     if "rho480" in n:
         assert "ecutrho = 240" in s; s = s.replace("ecutrho = 240", "ecutrho = 480")
     h, t = s.split("ATOMIC_POSITIONS crystal\n"); assert t.startswith("  Ti "); t = "  " + el + t[len("  Ti"):]

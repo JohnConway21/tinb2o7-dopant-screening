@@ -11,3 +11,18 @@ Mon Nov 30 01:16:43 start screen_Mo_Ti
 Mon Nov 30 02:00:01 done screen_Mo_Ti
 Mon Nov 30 02:00:01 screen_Mo_Ti E = -3611.38461849
 Mon Nov 30 02:00:01 start screen_W_Ti
+Mon Nov 30 02:32:46 done bench_native_pristine_k3
+Mon Nov 30 02:32:46 native check: dE = +0.00e+00 Ry vs QE 7.5; wall 22m30.03s (emulated: 28m43s)
+Mon Nov 30 02:32:46 done screen_Nb_Ti
+Mon Nov 30 02:32:46 screen_Nb_Ti E = -3581.84324896
+Mon Nov 30 02:32:46 done screen_Ta_Ti
+Mon Nov 30 02:32:46 screen_Ta_Ti E = -3974.91273717
+Mon Nov 30 02:32:46 done screen_Mo_Ti
+Mon Nov 30 02:32:46 screen_Mo_Ti E = -3611.38461849
+Mon Nov 30 02:32:46 start screen_W_Ti_rho480
+Mon Nov 30 03:24:33 done screen_W_Ti_rho480
+Mon Nov 30 03:24:33 screen_W_Ti_rho480 E = -4007.59611752
+Mon Nov 30 03:24:33 start screen_W_Ti_U31_rho480
+Mon Nov 30 04:24:59 done screen_W_Ti_U31_rho480
+Mon Nov 30 04:24:59 screen_W_Ti_U31_rho480 E = -4007.80301349
+Mon Nov 30 04:24:59 SCREEN COMPLETE
