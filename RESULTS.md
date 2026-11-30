@@ -319,3 +319,19 @@ U 5.2 eV) instead of on Ta. Settings as the approved Ta9 seeded relax (conv_thr 
 etot 3e-4). E_trap reference unchanged (scf_Ta9_e_sc_spin_rlx_r2). This answers: does the electron still
 form a polaron on a normal Nb next to the Ta, and how strongly bound is it?
 Ta5 keeps the original plan (seed on Nb9, same copy as Ta5).
+
+## Audit (2026-11-29, requested by Dev; no calculation or setting changed)
+Matches between pristine and Ta inputs: cutoffs, smearing, k-mesh, cell, Ti/Nb U, charge and magnetization.
+Issues:
+1. Ta9 delocalized reference: never met conv_thr 1e-8 and has an uneven spread (Ti62 .36, Ti32 .34, Ti2 .14) unlike
+   pristine (.23 x3). Uniqueness untested; a lower state would reduce Ta9 E_trap.
+2. Unequal convergence: conv_thr 1e-8 (pristine polaron) vs 1e-6 (Ta seeds); pristine stopped by hand.
+3. Delocalized pristine total energy includes -TS = -0.00051 Ry (0.007 eV); localized is 0. This lowers E_trap by
+   ~7 meV. Ta reference -TS was never printed (run was stopped before SCF convergence).
+4. U(Ta) 3.1 vs U(Nb) 5.2; U sensitivity untested. No charged-cell correction (same for both, may partly cancel).
+5. Only one pristine polaron site (Nb9) was tested; another site could be lower.
+6. Site question: find_m1.py (farthest Nb from Ti) gave 0-indexed site 6; classify_sites.py (shared oxygens) gives
+   index 7 as the only corner-sharing M1. Ta5/Ta9 (indices 4, 8) are edge-sharing. README M1 text is unverified.
+7. E_trap is not conductivity: it has no hopping barrier and no carrier concentration. Ta5+ replacing Nb5+ adds no carriers.
+8. Seed choice was made after seeing seed9 fail; Ta9 early value 0.131 eV was seen before any decision rule was set.
+Early Ta9 (seed39, unrelaxed): E_trap 0.1307 eV vs pristine 0.1350. Not a final value.

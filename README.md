@@ -7,6 +7,9 @@ candidate dopants (Mo, W, Cr, Ta, V, Zr) substituted at the M1 site to find one 
 reduces the electron trap depth, using DFT+U calculations in Quantum ESPRESSO.
 
 ## Status
+> **2026-11-29: the trap depths below (0.216 and 0.471 eV) come from the early 30-atom runs, which RESULTS.md marks
+> NOT VALIDATED. Do not cite them. M1 site assignment below is also in question (see RESULTS.md audit).
+
 - [x] Pristine structure validated (band gap ~2.6 eV with U=5.2 eV on Ti/Nb)
 - [x] M1 site identified (Nb site index 6, pymatgen 0-indexed)
 - [x] Pristine trap depth baseline: 0.216 eV
