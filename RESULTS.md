@@ -309,7 +309,9 @@ so this run tests "is the Ta site itself a trap", not "does Ta remove trapping i
 ### Step 5 re-seeded: relax_Ta9_e_sc_seed39_rlx (2026-11-29 13:21, approved by Dev)
 relax_Ta9_e_sc_seed9_rlx (electron and spin seed on Ta9) stopped after 50+ sloshing SCF iterations in its 2nd
 ionic step (no settled second energy); marked relax_Ta9_e_sc_seed9_rlx_r4.superseded, all files kept.
-Reason: spin split between the two symmetry-equivalent Nb9-type sites of the Ta-free copies (Nb39, Nb69).
+Suspected reason (NOT tested): spin split between the Nb9-type sites of the two Ta-free copies (Nb39, Nb69).
+The seed9 attempt never converged, so it is inconclusive about trapping on Ta; U(Ta) 3.1 vs U(Nb) 5.2 also
+disfavours Ta. Report both seed attempts: seed39 was chosen after seed9 failed.
 New seed breaks the tie: pristine polaron geometry translated by one copy (-1/3 along b, atom i -> i+30
 cyclically, verified exact), so the polaron distortion sits on Nb39; Ta stays on atom 9 (in an undistorted
 copy); starting magnetization 0.5 on atom 39 (separate species label NbS, same Nb pseudopotential and
