@@ -205,7 +205,7 @@ Each: delocalized reference SCF (scf_TaX_e_sc_spin, forces printed) then seeded 
 (relax_TaX_e_sc_seed9). Stop rule matching where pristine was stopped: forc_conv_thr 3.0d-3,
 etot_conv_thr 3.0d-4. Running in sequence via run_chain_launchd.sh (log chain_ta.log).
 Note for interpretation: U(Ta-5d)=3.1 eV vs U(Nb-4d)=5.2 eV (from the original setup), so a smaller
-U on Ta by itself disfavours localization on Ta; discuss with mentor.
+U on Ta by itself disfavours localization on Ta (open limitation).
 
 ## PROBLEM FOUND 2026-11-22: reference geometry not at equilibrium -> 0.504 eV is NOT final
 scf_Ta9_e_sc_spin (charged delocalized reference, Ta on atom 9) converged in 75 iterations,
