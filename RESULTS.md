@@ -372,3 +372,5 @@ Reported whichever way it goes.
 - 2026-11-30 `screen_Ta_Ti_U52` (U(Ta) 5.2, 241 e): converged, 24 iterations (8.3e-7 Ry), E = -3974.75787231 Ry, total mag 1.00, absolute 1.91,
   -TS = -0.00091 Ry. d-moments: Ta 0.118; Nb6 0.397, Nb7 0.332, Nb5 0.262, Ti2 0.147, Nb9 0.134. **Dopant share 0.080 -> PASS** (0.085 at U 3.1):
   the pass does not depend on U(Ta) in 3.1-5.2. Checks 2 and 3 still to come.
+- 2026-11-30 `screen_Ta_Ti_rho480` (ecutrho 480, U 3.1, 241 e): converged, 23 iterations (7.0e-7 Ry), E = -3974.91041180 Ry, total mag 1.00,
+  absolute 1.87, -TS = -0.00140 Ry. d-moments: Ta 0.125; Nb6 0.410, Nb7 0.319, Nb5 0.239. **Dopant share 0.086 -> PASS** (0.085 at 240).
