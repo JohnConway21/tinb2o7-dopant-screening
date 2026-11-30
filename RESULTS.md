@@ -341,3 +341,9 @@ screen_donors.py: rule, limits and U values are in its header. Native arm64 QE 7
 (QE 7.5 under Intel emulation) to 1e-5 Ry first. Ta9 (seed39) is paused cleanly and resumes afterwards; it is still reported.
 - Native check PASSED (2026-11-29 23:25): bench_native_pristine_k3 (arm64 QE 7.6, 4 MPI x 1 thread) = -3431.47210776 Ry, identical to
   QE 7.5 osx-64 (3 MPI x 2 threads). Wall 22m30s/24 iterations vs 28m43s/23 (about 1.3x per iteration; different process layout).
+
+### Donor screen results (rule fixed beforehand, see above; all five reported as they finish)
+- 2026-11-30 `screen_Nb_Ti` (extra Nb on Ti atom 1): converged in 33 iterations (estimated accuracy 8.8e-7 Ry), E = -3581.84324896 Ry,
+  total magnetization 1.00, absolute 1.39. d-moments: dopant 0.778, Nb6 0.338, the other seven metals <= 0.034 each.
+  **Dopant share 0.661 -> FAIL (deep) by the rule.** Same limits as stated in the plan (fixed atoms, 1 in 3 Ti, 30-atom cell);
+  one starting state only, so a lower-energy state was not ruled out.

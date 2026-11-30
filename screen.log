@@ -2,3 +2,6 @@ Sun Nov 29 23:02:55 start bench_native_pristine_k3
 Sun Nov 29 23:25:29 done bench_native_pristine_k3
 Sun Nov 29 23:25:29 native check: dE = +0.00e+00 Ry vs QE 7.5; wall 22m30.03s (emulated: 28m43s)
 Sun Nov 29 23:25:29 start screen_Nb_Ti
+Mon Nov 30 00:27:07 done screen_Nb_Ti
+Mon Nov 30 00:27:07 screen_Nb_Ti E = -3581.84324896
+Mon Nov 30 00:27:07 start screen_Ta_Ti
