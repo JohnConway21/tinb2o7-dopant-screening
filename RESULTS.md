@@ -296,7 +296,7 @@ had Nb9 0.82). Restarted as relax_Ta9_e_sc_seed9_rlx_r3 with conv_thr 1e-8 -> 1e
 does not tighten it back to 1e-8 near convergence). Energy error ~1e-6 Ry (~1e-5 eV), negligible vs E_trap;
 forces/stop rule (forc 3e-3, etot 3e-4) unchanged. Same change will be used for the Ta5 seeded relax if needed.
 
-### Observation during step 5 (2026-11-29 06:45) - needs discussion with mentor
+### Observation during step 5 (2026-11-29 06:45) - open interpretation question
 After the first BFGS move (initial total force 0.23 Ry/Bohr), the second SCF of relax_Ta9_e_sc_seed9_rlx
 (r3/r4) is sloshing: estimated accuracy 2e-4..9e-4 Ry for ~35 iterations, energy jumping by ~5e-3 Ry between
 iterations, near -10686.864 Ry (within ~0.07 eV of the Ta9 delocalized reference). The spin has moved OFF the
