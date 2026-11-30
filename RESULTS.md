@@ -391,3 +391,6 @@ Reading, fixed now: pristine is tot_charge -1 and this is neutral, so a charged-
  smaller than 0.03 eV -> no clear change. Lower by >0.03 eV -> weaker trapping; higher by >0.03 eV -> stronger trapping.
 Even weaker trapping is not a conductivity result: carriers come from Ta, hopping barrier not computed. Ta9 seed39 stays paused until after this
 (order changed from the earlier plan because Ta9 adds no carriers); it is still to be finished and reported.
+- Step C input builder written (2026-11-30): ta_ti_c.py, dry run on A's current geometry passed (Nb9 5.09 A and Nb39 7.44 A from Ta, settings
+  identical to the Ta9 seed39 run except neutral). Seed displacement = pristine polaron minus relaxed pristine, added to A's final geometry.
+  Nothing from C has run. Builds only after A converges; runs only after B is checked.
