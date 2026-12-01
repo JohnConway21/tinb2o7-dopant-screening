@@ -64,3 +64,4 @@ Sun Nov 29 13:21:49 skip relax_Ta9_neutral_sc_r4 (done)
 Sun Nov 29 13:21:49 skip scf_Ta9_e_sc_spin_rlx_r2 (done)
 Sun Nov 29 13:21:49 built relax_Ta9_e_sc_seed39_rlx.in
 Sun Nov 29 13:21:49 start relax_Ta9_e_sc_seed39_rlx
+Sun Nov 29 23:02:46 STOP: relax_Ta9_e_sc_seed39_rlx failed its check

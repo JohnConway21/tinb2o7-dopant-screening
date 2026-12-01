@@ -1,2 +1,6 @@
 Mon Nov 30 07:21:31 built relax_TaTi_ion_sc.in
 Mon Nov 30 07:21:31 start relax_TaTi_ion_sc
+Tue Dec 01 13:32:15 done relax_TaTi_ion_sc: !    total energy              =  -10838.59298489 Ry
+Tue Dec 01 13:32:15 skip relax_TaTi_ion_sc (done)
+Tue Dec 01 13:32:15 built scf_TaTi_e_sc.in
+Tue Dec 01 13:32:17 start scf_TaTi_e_sc

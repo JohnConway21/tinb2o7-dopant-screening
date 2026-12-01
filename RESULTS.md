@@ -394,3 +394,10 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
 - Step C input builder written (2026-11-30): ta_ti_c.py, dry run on A's current geometry passed (Nb9 5.09 A and Nb39 7.44 A from Ta, settings
   identical to the Ta9 seed39 run except neutral). Seed displacement = pristine polaron minus relaxed pristine, added to A's final geometry.
   Nothing from C has run. Builds only after A converges; runs only after B is checked.
+- 2026-12-01 **A `relax_TaTi_ion_sc` done** (tot_charge +1, nspin 1, conv_thr 1e-8): bfgs converged in 12 scf cycles / 11 bfgs steps, 13:32.
+  E = -10838.59298489 Ry. Last SCF 12 iterations (9.6e-11 Ry). Final: total force 0.0041, largest component 8.8e-4 Ry/Bohr (atom 3, limit 1e-3),
+  energy error 3.4e-5 Ry (limit 1e-4). 90 atoms, Ta on atom 1. Largest moves from relaxed pristine: Nb6 0.078 A, Ti3 0.058, Nb7 0.039, Ta 0.038.
+  Electrons: A 720.00, B 360.00). B's geometry equals A's final geometry (difference 0). QE prints IEEE floating-point notes at exit; JOB DONE.
+  Run was on and off battery; no restart was needed.
+- 2026-12-01 13:32 B `scf_TaTi_e_sc` started automatically (neutral, nspin 2, tot_magnetization 1, starting_magnetization 0.1, conv_thr 1e-8, beta 0.3). At iteration 17 the accuracy
+  is 3e-4 Ry, total magnetization 1.00, absolute 2.4 and falling. Not converged; no localization conclusion yet.
