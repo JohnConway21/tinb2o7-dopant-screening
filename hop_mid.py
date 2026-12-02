@@ -12,8 +12,13 @@ import pipeline_relaxed_ref as R
 def wrap(d): return d - np.round(d)
 
 def final(name):
-    t = open(name + ".out", errors="ignore").read(); assert "bfgs converged" in t, name
-    blk = t.split("Begin final coordinates")[1].split("End final coordinates")[0]
+    # converged relax: final coordinates. Relax stopped by decision (NAME.accepted): last printed geometry.
+    t = open(name + ".out", errors="ignore").read()
+    if "bfgs converged" in t:
+        blk = t.split("Begin final coordinates")[1].split("End final coordinates")[0]
+    else:
+        import os; assert os.path.exists(name + ".accepted"), name
+        blk = "ATOMIC_POSITIONS (crystal)\n" + t.split("ATOMIC_POSITIONS (crystal)\n")[-1]
     L = blk.split("ATOMIC_POSITIONS (crystal)\n")[1].strip().splitlines()[:90]
     return np.array([[float(x) for x in l.split()[1:4]] for l in L])
 
@@ -21,7 +26,7 @@ def build(template, A, B, prefix_old, prefix_new, seedspec):
     s = open(template).read()
     s = s.replace("calculation = 'relax'", "calculation = 'scf'").replace(f"prefix = '{prefix_old}'", f"prefix = '{prefix_new}'")
     s = s.replace("  restart_mode = 'restart',\n", "")
-    s = re.sub(r"conv_thr = [^,]+,", "conv_thr = 1.0d-6,", s)
+    s = re.sub(r"(?<![a-z_])conv_thr = [^,]+,", "conv_thr = 1.0d-6,", s)
     M = (A + 0.5 * wrap(B - A)) % 1.0
     head, at, tail = R.split_pos(s); labels = [a[0] for a in at]
     for i in range(90):

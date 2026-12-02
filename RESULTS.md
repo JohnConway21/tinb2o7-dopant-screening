@@ -455,3 +455,12 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
 ### 2026-12-02 13:13 — seed39 bfgs step 2 SCF
 - After the first force stage (gradient 5.0e-3 > 3e-3, so not converged), SCF 2: E = -10837.92125328 Ry, spin 0.81 on Nb39.
   Binding vs seed9 final = +2.4 meV (< 0.03 eV: not bound, unchanged conclusion). E_trap here = 0.1146 eV.
+
+### 2026-12-02 13:14 — seed39 stopped by decision; hop-barrier runs started
+- seed39 stopped during its bfgs step-2 force stage (marker relax_TaTi_e_sc_seed39.accepted). Reason: the question it
+  answers (is the electron bound to Ta?) is settled at +2.4 meV, and another relax step would move that by tenths of meV;
+  each step costs ~3.5 h. Endpoint used: E = -10837.92125328 Ry at the last printed geometry (after bfgs step 1).
+  Final seed39 numbers: binding +2.4 meV (not bound); E_trap 0.115 eV (pristine 0.135, seed9 0.117).
+- Started hop_run.py (launchd isef.hop): scf_hop_pristine_mid (721 e confirmed) then scf_hop_TaTi_mid.
+  Ta midpoint = halfway between seed9 final and seed39 endpoint; max atom shift from either end 0.059 A, min distance 1.73 A.
+  Pristine barrier = E(mid) - (-10293.77969580). Ta barrier = E(mid) - mean of its two ends (ends differ by 2.4 meV; reported both ways).
