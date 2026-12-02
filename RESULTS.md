@@ -421,3 +421,14 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
   Against the pre-set reading (pristine 0.135 eV, +-0.03 eV band): the final value cannot be "weaker trapping by > 0.03 eV" (would need < 0.105).
   It will be "no clear change" (0.105-0.165) or "stronger" (> 0.165), depending on how much relaxation adds. Caveats unchanged: pristine was
   tot_charge -1, this is neutral (background mismatch not corrected); B energy is a stalled-SCF mean (+-0.4 meV). Relaxation continues.
+- 2026-12-02 04:58 **C seed9 done**: bfgs converged in 2 scf cycles / 1 bfgs step (stop rule forc 3e-3, etot 3e-4, as Ta9). Final E = -10837.92142716 Ry.
+  Last step: energy error 2.0e-4 Ry, gradient error 3.0e-3 Ry/Bohr (at the limit), total force 0.0115, SCF correction 0.0016 (conv_thr 1e-6, so forces carry some noise).
+  721 e. Spin: **Nb9 0.812** (localized), Ti2 0.146, Nb5 0.102, Nb39 0.081, Nb69 0.078.
+  **E_trap(Ta on Ti, Nb9 site, 5.1 A from Ta) = E(B) - E(C) = 0.00860 Ry = 0.117 eV** (pristine 0.135 eV).
+  **Pre-set reading: difference -0.018 eV, inside +-0.03 -> no clear change in trapping at this site.**
+  Caveats: (1) pristine polaron used QE default thresholds (forc 1e-3, etot 1e-4, conv_thr 1e-8); this run stopped at the looser Ta9 rule after 1 step,
+  so further relaxation could raise E_trap by a few meV (step 1 added 2.7 meV). (2) Pristine tot_charge -1 vs neutral here (background mismatch, not corrected).
+  (3) E(B) is a stalled-SCF mean (+-0.4 meV). None of these is near 0.03 eV except possibly (2), whose size is unknown.
+- 2026-12-02 05:13 **C seed39 `relax_TaTi_e_sc_seed39` started** (same settings; polaron on Nb39, 7.45 A from Ta, a Ta-free copy). Purpose: is the electron
+  bound to the dopant? Reading fixed now: E(seed39) - E(seed9) = binding of the polaron to Ta. Lower than ~0.03 eV (about kT at room temperature is 0.026 eV)
+  -> electron not held by Ta: Ta acts as a donor whose electrons behave like the pristine polaron. Higher -> electron tied to the dopant (reported as such).

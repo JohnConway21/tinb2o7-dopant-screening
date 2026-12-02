@@ -5,3 +5,7 @@ Tue Dec 01 13:32:15 skip relax_TaTi_ion_sc (done)
 Tue Dec 01 13:32:15 built scf_TaTi_e_sc.in
 Tue Dec 01 13:32:17 start scf_TaTi_e_sc
 Tue Dec 01 19:15:27 start relax_TaTi_e_sc_seed9
+Wed Dec 02 04:58:10 done relax_TaTi_e_sc_seed9: !    total energy              =  -10837.92142716 Ry
+Wed Dec 02 04:58:10 skip relax_TaTi_e_sc_seed9 (done)
+Wed Dec 02 04:58:10 TATI C seed9 COMPLETE
+Wed Dec 02 05:13:37 start relax_TaTi_e_sc_seed39
