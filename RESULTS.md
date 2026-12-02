@@ -464,3 +464,7 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
 - Started hop_run.py (launchd isef.hop): scf_hop_pristine_mid (721 e confirmed) then scf_hop_TaTi_mid.
   Ta midpoint = halfway between seed9 final and seed39 endpoint; max atom shift from either end 0.059 A, min distance 1.73 A.
   Pristine barrier = E(mid) - (-10293.77969580). Ta barrier = E(mid) - mean of its two ends (ends differ by 2.4 meV; reported both ways).
+
+### 2026-12-02 15:43 — pristine hop run resumed
+- Stopped cleanly at 14:19 (battery 17%), resumed on AC as scf_hop_pristine_mid_r2 from SCF iteration 9 (restart worked).
+  Runner AC gate lowered 20% -> 12% (battery showed 'AC attached; not charging' at 16%; battery guard still stops at 10%).

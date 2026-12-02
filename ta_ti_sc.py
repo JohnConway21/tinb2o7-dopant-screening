@@ -23,7 +23,7 @@ def in_B():
     assert "tot_charge" not in s and "starting_magnetization(4)" in s and "TaTi_e_sc" in s; return s
 def ac_ok():
     b = subprocess.run(["pmset", "-g", "batt"], capture_output=True, text=True).stdout
-    return "Battery Power" not in b and int(re.search(r"(\d+)%", b).group(1)) >= 20
+    return "Battery Power" not in b and int(re.search(r"(\d+)%", b).group(1)) >= 12
 def run(name, build):
     if not os.path.exists(name + ".in"): open(name + ".in", "w").write(build()); log(f"built {name}.in")
     while True:
