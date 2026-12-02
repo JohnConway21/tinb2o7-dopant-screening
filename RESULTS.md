@@ -432,3 +432,14 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
 - 2026-12-02 05:13 **C seed39 `relax_TaTi_e_sc_seed39` started** (same settings; polaron on Nb39, 7.45 A from Ta, a Ta-free copy). Purpose: is the electron
   bound to the dopant? Reading fixed now: E(seed39) - E(seed9) = binding of the polaron to Ta. Lower than ~0.03 eV (about kT at room temperature is 0.026 eV)
   -> electron not held by Ta: Ta acts as a donor whose electrons behave like the pristine polaron. Higher -> electron tied to the dopant (reported as such).
+
+### 2026-12-02 07:50 — seed39 progress; hopping-barrier step prepared
+- seed39 (electron seeded on Nb39, 7.45 A from Ta): first SCF at iteration 18, 721 e, spin 0.84 on Nb39
+  (localized as intended). Unconverged energy ~ -10837.92098 Ry, about +6 meV vs seed9 final (not final).
+- Missing piece for conductivity is mobility, so next step after seed39 is a polaron hop-barrier estimate:
+  hop Nb9 -> Nb39 (3.83 A, nearest equivalent site). Linear interpolation between the two relaxed polaron
+  geometries, one SCF at the midpoint; E(mid) - E(end) = upper bound on the adiabatic barrier.
+  Pristine: scf_hop_pristine_mid.in (built, hop_mid.py; ends = pristine polaron and its 1-cell translation,
+  E(end) = -10293.77969580 Ry). Ta on Ti: scf_hop_TaTi_mid.in, built from seed9/seed39 finals when done.
+  Reading rule (set now): Ta barrier lower than pristine by > 0.03 eV = mobility gain; within ±0.03 = no change.
+  Same cutoffs/U/smearing as endpoints; conv_thr 1e-6 (endpoints 1e-8 pristine / 1e-6 Ta).
