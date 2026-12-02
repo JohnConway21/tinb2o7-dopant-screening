@@ -415,3 +415,9 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
 - 2026-12-01 19:15 **C seed9 `relax_TaTi_e_sc_seed9` started** (ta_ti_c_run.py via run_tatic_launchd.sh, launchd isef.tatic; same battery/restart
   handling as A/B). Inputs for seed9 and seed39 built by ta_ti_c.py (seed 5.10 A / 7.45 A from Ta, shortest bond 1.73 A). seed39 runs only after seed9 is checked.
   Early reading: E(B) - E(first SCF of C) is a lower bound on E_trap for this site (relaxation can only lower E(C)).
+- 2026-12-01 22:38 **C seed9 first SCF converged** (24 iterations, 4e-7 Ry; 721 e; total mag 1.00, absolute 1.64). E(C, start geometry) = -10837.92122603 Ry.
+  Spin (Tr[ns] up-down): **Nb9 0.816** (localized; pristine polaron Nb9 0.82), Ti2 0.143, Nb5 0.099, Nb39 0.081, Nb69 0.077, Ta < 0.03. -TS = 0.
+  **Early reading: E(B) - E(C start) = 0.00840 Ry = 0.114 eV = lower bound on E_trap at this site** (relaxation can only lower E(C)).
+  Against the pre-set reading (pristine 0.135 eV, +-0.03 eV band): the final value cannot be "weaker trapping by > 0.03 eV" (would need < 0.105).
+  It will be "no clear change" (0.105-0.165) or "stronger" (> 0.165), depending on how much relaxation adds. Caveats unchanged: pristine was
+  tot_charge -1, this is neutral (background mismatch not corrected); B energy is a stalled-SCF mean (+-0.4 meV). Relaxation continues.
