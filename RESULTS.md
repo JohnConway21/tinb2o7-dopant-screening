@@ -401,3 +401,17 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
   Run was on and off battery; no restart was needed.
 - 2026-12-01 13:32 B `scf_TaTi_e_sc` started automatically (neutral, nspin 2, tot_magnetization 1, starting_magnetization 0.1, conv_thr 1e-8, beta 0.3). At iteration 17 the accuracy
   is 3e-4 Ry, total magnetization 1.00, absolute 2.4 and falling. Not converged; no localization conclusion yet.
+- 2026-12-01 19:14 **B `scf_TaTi_e_sc` accepted as stalled-but-settled** (same handling as the Ta9 reference, scf_Ta9_e_sc_spin_rlx_r2.accepted, 2026-11-27).
+  Estimated accuracy stuck at 4e-6 to 1e-5 Ry for iterations 27-50 (~3 h). Total energy over iterations 30-49: -10837.91281 to -10837.91287 Ry
+  (spread 6e-5 Ry = 0.8 meV; E_trap reading limit is 30 meV). Default electron_maxstep 100 would have taken ~7 h more and most likely failed.
+  Decision (mine, under Dev's delegation): marker scf_TaTi_e_sc.accepted, clean stop via TaTi_e_sc.EXIT. E(B) for E_trap = mean of iterations 30-49,
+  with +-3e-5 Ry (0.4 meV) uncertainty; stopped cleanly at iteration 49 (19:14, 'Program stopped by user request', JOB DONE).
+  **E(B) = -10837.91282668 Ry** (mean of iterations 30-49; min -10837.91286533, max -10837.91280576, sd 1.7e-5 Ry).
+  **Localization check (pre-set rule: spread = no site above about the pristine reference's 0.25):** Tr[ns] up-down, iterations 39-49:
+  Ti62 0.25-0.28 (wobbles), Ti32 0.195, Ti2 0.194, Nb69 0.173, Nb9 0.15-0.16, Nb39 0.15-0.16, Ta 0.008; total magnetization 1.00, absolute 2.15.
+  Same pattern as the pristine reference (Ti2-type 0.25 x3, Nb9-type 0.17 x3; absolute 2.14), slightly uneven between copies: Ti62 (a Ta-free copy) carries a bit more.
+  The pristine localized polaron had Nb9 0.82. **Reading: spread (pass), with the Ti62
+  value at the edge of "about 0.25" noted.** The wobble of Ti62 is the likely reason the SCF stalls. Ta keeps essentially none of the electron.
+- 2026-12-01 19:15 **C seed9 `relax_TaTi_e_sc_seed9` started** (ta_ti_c_run.py via run_tatic_launchd.sh, launchd isef.tatic; same battery/restart
+  handling as A/B). Inputs for seed9 and seed39 built by ta_ti_c.py (seed 5.10 A / 7.45 A from Ta, shortest bond 1.73 A). seed39 runs only after seed9 is checked.
+  Early reading: E(B) - E(first SCF of C) is a lower bound on E_trap for this site (relaxation can only lower E(C)).
