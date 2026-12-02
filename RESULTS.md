@@ -443,3 +443,11 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
   E(end) = -10293.77969580 Ry). Ta on Ti: scf_hop_TaTi_mid.in, built from seed9/seed39 finals when done.
   Reading rule (set now): Ta barrier lower than pristine by > 0.03 eV = mobility gain; within ±0.03 = no change.
   Same cutoffs/U/smearing as endpoints; conv_thr 1e-6 (endpoints 1e-8 pristine / 1e-6 Ta).
+
+### 2026-12-02 09:13 — seed39 first SCF converged (early binding result)
+- relax_TaTi_e_sc_seed39 first SCF converged in 23 iterations: E = -10837.92104161 Ry, 721 e, spin 0.82 on Nb39
+  (electron localized 7.45 A from Ta, as intended).
+- Binding (pre-set rule: < 0.03 eV = not bound to Ta):
+  E(seed39 first SCF) - E(seed9 final) = +5.2 meV; same-stage comparison vs seed9 first SCF (-10837.92122603) = +2.5 meV.
+  Both far below 0.03 eV -> the trapped electron is NOT held by Ta; it sits on Nb sites near or far from Ta equally.
+- E_trap at this site (first SCF, before relax) = 0.112 eV (pristine 0.135, seed9 0.117). Relaxation continues (force stage).
