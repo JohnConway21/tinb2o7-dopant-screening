@@ -451,3 +451,7 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
   E(seed39 first SCF) - E(seed9 final) = +5.2 meV; same-stage comparison vs seed9 first SCF (-10837.92122603) = +2.5 meV.
   Both far below 0.03 eV -> the trapped electron is NOT held by Ta; it sits on Nb sites near or far from Ta equally.
 - E_trap at this site (first SCF, before relax) = 0.112 eV (pristine 0.135, seed9 0.117). Relaxation continues (force stage).
+
+### 2026-12-02 13:13 — seed39 bfgs step 2 SCF
+- After the first force stage (gradient 5.0e-3 > 3e-3, so not converged), SCF 2: E = -10837.92125328 Ry, spin 0.81 on Nb39.
+  Binding vs seed9 final = +2.4 meV (< 0.03 eV: not bound, unchanged conclusion). E_trap here = 0.1146 eV.
