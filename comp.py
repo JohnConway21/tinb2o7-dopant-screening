@@ -108,6 +108,10 @@ if __name__ == "__main__":
     T.run("relax_rutile", rutile); T.log("COMP rutile COMPLETE")
     T.run("scf_rutile", rutile_scf); T.log("COMP rutile scf COMPLETE")
     T.run("relax_O2", o2); T.log("COMP O2 COMPLETE")
-    while not T.ac_ok(): time.sleep(120)        # the two 90-atom relaxes wait for the charger
+    # 90-atom relaxes: start on AC, or on battery if >= 50% (battery_guard requests a clean stop at 10%;
+    # T.run resumes the stopped run with restart_mode once AC is back)
+    import subprocess, re
+    def pct(): return int(re.search(r"(\d+)%", subprocess.run(["pmset", "-g", "batt"], capture_output=True, text=True).stdout).group(1))
+    while not (T.ac_ok() or pct() >= 50): time.sleep(120)
     T.run("relax_comp_C", lambda: tno(True)); T.log("COMP C COMPLETE")
     T.run("relax_comp_D", lambda: tno(False)); T.log("COMP D COMPLETE")
