@@ -490,3 +490,12 @@ Literature consistency: pentavalent substitution for Ti is claimed to raise TNO 
 Nb-rich Ti(1-x)Nb(2+x)O7 (same donor mechanism) reported improved performance.
 Next calculations (one at a time, priority order): (1) finish Ta midpoint; (2) hop next to Ta (electron on a Nb
 neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the pristine path to check barrier shape.
+
+### 2026-12-02 21:23 — Ta-on-Ti hop barrier (midpoint) done
+- scf_hop_TaTi_mid converged (27 iterations), 721 e, spin shared Nb9 0.43 / Nb39 0.43 (transition state as expected).
+  E(mid) = -10837.91355864 Ry. Barrier vs seed9 end 0.107 eV, vs seed39 end 0.105 eV, vs mean 0.106 eV.
+- Pristine 0.112 eV -> difference -0.006 eV: inside the pre-set ±0.03 eV band = NO CHANGE in hopping (upper bounds, same method).
+- Conclusion so far: Ta on Ti adds one free electron per Ta (binding 2.4 meV) whose trapping (0.115-0.117 vs 0.135 eV) and
+  hopping (0.106 vs 0.112 eV) are the same as pristine within our resolution. Conductivity gain comes from carrier number.
+- Open risk: all polaron sites tested are 5.1-7.5 A from Ta. The nearest Nb to Ta (Nb5, Nb65 at 3.3 A) could bind the
+  electron. Next: polaron relax on Nb5 (3.3 A from Ta) vs its copy Nb35 (far), same protocol, binding = E(Nb5) - E(Nb35).
