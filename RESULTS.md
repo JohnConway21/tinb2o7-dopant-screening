@@ -502,3 +502,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - 21:25 started nn_run.py (launchd isef.nn): scf_TaTi_e_sc_nn5 then scf_TaTi_e_sc_nn35. Same start for both (step-A geometry,
   six O pushed 0.10 A, spin seeded on the site). Screen rule: if both localize and |E(nn5) - E(nn35)| < 0.03 eV -> not bound
   next to Ta either; if nn5 is lower by > 0.03 eV -> relax both (ta_ti_nn.py inputs ready) to get the real binding.
+
+### 2026-12-03 01:40 — NN screen step 1 done: scf_TaTi_e_sc_nn5 (electron seeded on Nb5, 3.30 Å from Ta)
+- Converged in 36 SCF iterations, JOB DONE, 721 electrons, total magnetization 1.00.
+- E = -10837.89945510 Ry.
+- Spin on atom sphere: Nb5 0.42, next largest 0.015 → electron localized on Nb5 as seeded.
+  (For scale: first SCF of the seed9/seed39 relaxes gave 0.36 on the seeded site.)
+- Geometry: neutral Ta-on-Ti relaxed + 0.10 Å outward O push around the site (not relaxed), same as nn35 will use.
+- No conclusion yet: binding = E(nn35) - E(nn5) needs scf_TaTi_e_sc_nn35 (started 01:40).

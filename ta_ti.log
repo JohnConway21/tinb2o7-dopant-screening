@@ -9,3 +9,20 @@ Wed Dec 02 04:58:10 done relax_TaTi_e_sc_seed9: !    total energy              =
 Wed Dec 02 04:58:10 skip relax_TaTi_e_sc_seed9 (done)
 Wed Dec 02 04:58:10 TATI C seed9 COMPLETE
 Wed Dec 02 05:13:37 start relax_TaTi_e_sc_seed39
+Wed Dec 02 13:14:11 done relax_TaTi_e_sc_seed39: !    total energy              =  -10837.92125328 Ry
+Wed Dec 02 13:14:11 skip relax_TaTi_e_sc_seed39 (done)
+Wed Dec 02 13:14:11 TATI C seed39 COMPLETE
+Wed Dec 02 13:14:22 start scf_hop_pristine_mid
+Wed Dec 02 15:43:31 start scf_hop_pristine_mid_r2
+Wed Dec 02 18:02:29 done scf_hop_pristine_mid_r2: !    total energy              =  -10293.77145485 Ry
+Wed Dec 02 18:02:29 skip scf_hop_pristine_mid_r2 (done)
+Wed Dec 02 18:02:29 HOP pristine COMPLETE
+Wed Dec 02 18:02:31 start scf_hop_TaTi_mid
+Wed Dec 02 21:23:42 done scf_hop_TaTi_mid: !    total energy              =  -10837.91355864 Ry
+Wed Dec 02 21:23:42 skip scf_hop_TaTi_mid (done)
+Wed Dec 02 21:23:42 HOP TaTi COMPLETE
+Wed Dec 02 21:25:00 start scf_TaTi_e_sc_nn5
+Thu Dec 03 01:40:36 done scf_TaTi_e_sc_nn5: !    total energy              =  -10837.89945510 Ry
+Thu Dec 03 01:40:36 skip scf_TaTi_e_sc_nn5 (done)
+Thu Dec 03 01:40:36 NN scf 5 COMPLETE
+Thu Dec 03 01:40:37 start scf_TaTi_e_sc_nn35
