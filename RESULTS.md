@@ -499,3 +499,6 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   hopping (0.106 vs 0.112 eV) are the same as pristine within our resolution. Conductivity gain comes from carrier number.
 - Open risk: all polaron sites tested are 5.1-7.5 A from Ta. The nearest Nb to Ta (Nb5, Nb65 at 3.3 A) could bind the
   electron. Next: polaron relax on Nb5 (3.3 A from Ta) vs its copy Nb35 (far), same protocol, binding = E(Nb5) - E(Nb35).
+- 21:25 started nn_run.py (launchd isef.nn): scf_TaTi_e_sc_nn5 then scf_TaTi_e_sc_nn35. Same start for both (step-A geometry,
+  six O pushed 0.10 A, spin seeded on the site). Screen rule: if both localize and |E(nn5) - E(nn35)| < 0.03 eV -> not bound
+  next to Ta either; if nn5 is lower by > 0.03 eV -> relax both (ta_ti_nn.py inputs ready) to get the real binding.
