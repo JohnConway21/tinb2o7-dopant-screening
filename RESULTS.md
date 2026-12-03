@@ -468,3 +468,8 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
 ### 2026-12-02 15:43 — pristine hop run resumed
 - Stopped cleanly at 14:19 (battery 17%), resumed on AC as scf_hop_pristine_mid_r2 from SCF iteration 9 (restart worked).
   Runner AC gate lowered 20% -> 12% (battery showed 'AC attached; not charging' at 16%; battery guard still stops at 10%).
+
+### 2026-12-02 18:02 — pristine hop barrier (midpoint) done
+- scf_hop_pristine_mid_r2 converged (25 iterations), 721 e, spin shared Nb9 0.47 / Nb39 0.47 (symmetric transition state as expected).
+  E(mid) = -10293.77145485 Ry; E(end) = -10293.77969580 Ry -> pristine hop barrier (linear-path upper bound) = 0.112 eV.
+- scf_hop_TaTi_mid started 18:02 (721 e).
