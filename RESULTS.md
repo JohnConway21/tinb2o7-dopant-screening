@@ -473,3 +473,20 @@ Even weaker trapping is not a conductivity result: carriers come from Ta, hoppin
 - scf_hop_pristine_mid_r2 converged (25 iterations), 721 e, spin shared Nb9 0.47 / Nb39 0.47 (symmetric transition state as expected).
   E(mid) = -10293.77145485 Ry; E(end) = -10293.77969580 Ry -> pristine hop barrier (linear-path upper bound) = 0.112 eV.
 - scf_hop_TaTi_mid started 18:02 (721 e).
+
+### 2026-12-02 20:00 — Analysis and plan if the Ta barrier shows no change
+Order-of-magnitude conductivity from our own numbers (sigma = n e mu, small-polaron hopping):
+- n: composition Ti(1-x)Ta(x)Nb2O7 gives one electron per Ta whichever cation site Ta ends on (Ta5+ replaces Ti4+ in the
+  formula; TNO has Ti/Nb site mixing anyway). Binding 2.4 meV means essentially all are free at room temperature.
+  Our cell, 1 Ta per 90 atoms (x = 1/9): n = 1/1229 A^3 = 8.1e20 cm^-3.
+- mu = (a^2 nu / 6kT) exp(-Ea/kT), a = 3.83 A (Nb9->Nb39), nu = 1e13 Hz (assumed typical optical-phonon frequency),
+  Ea = 0.112 eV (pristine, upper bound) -> mu ~ 1e-3 cm^2/Vs. sigma ~ 0.1-0.2 S/cm.
+- Pristine TNO measured < 1e-9 S/cm (literature; d0 insulator). So the estimate is ~8 orders higher; even 99.9 %
+  compensation or a 10x prefactor error leaves a large gain. Scales linearly with x (x = 0.01 -> ~0.01 S/cm).
+Caveats: compensation by cation vacancies under oxidizing synthesis (not computed; argue reducing/inert synthesis);
+during lithiation Li adds far more electrons than Ta, so the gain matters most in the delithiated/early state;
+nu and the 1/6 factor are assumptions; barrier is a linear-path upper bound (same method for pristine and Ta).
+Literature consistency: pentavalent substitution for Ti is claimed to raise TNO conductivity (Toshiba patents);
+Nb-rich Ti(1-x)Nb(2+x)O7 (same donor mechanism) reported improved performance.
+Next calculations (one at a time, priority order): (1) finish Ta midpoint; (2) hop next to Ta (electron on a Nb
+neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the pristine path to check barrier shape.
