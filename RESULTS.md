@@ -562,3 +562,13 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   - relax_comp_C (about 1 day);
   - relax_comp_D (about 1 day).
 - Note: P.ok() treats vc-relax as an SCF; I will check bfgs convergence by hand.
+
+### 2026-12-03 05:27 — Compensation check, reference step 1 done: TiO2 rutile
+- relax_rutile (vc-relax): bfgs converged in 5 steps; Final enthalpy −534.1887994 Ry (P = 0).
+  - Cell: a = 4.643 Å, c = 3.026 Å, V = 65.24 Å³ (exp. 62.4 Å³; +4.5%, normal for PBE+U).
+  - pw.x segfaulted at the start of the automatic final SCF.
+  - Geometry accepted (relax_rutile.accepted); the energy was redone as an SCF at the final cell.
+- scf_rutile: converged, JOB DONE, 48 electrons. E = −534.18940196 Ry for 2 TiO2.
+  - E(TiO2) = −267.09470098 Ry per formula unit.
+  - Agrees with the relax enthalpy to 0.6 mRy.
+- Next: relax_O2 (running, on battery at 100%), then the two 90-atom relaxes (wait for AC).

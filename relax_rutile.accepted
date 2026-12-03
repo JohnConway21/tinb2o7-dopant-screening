@@ -1,0 +1,1 @@
+vc-relax: bfgs converged in 5 steps (Final enthalpy -534.1887994113 Ry, P=0); pw.x segfaulted at the start of the automatic final SCF. Geometry accepted; energy taken from scf_rutile at the final cell (2026-12-03).

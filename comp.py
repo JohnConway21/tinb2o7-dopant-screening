@@ -65,6 +65,15 @@ K_POINTS automatic
   6 6 9 0 0 0
 """
 
+def rutile_scf():
+    # relax_rutile converged (bfgs) but pw.x segfaulted at the automatic final SCF; redo the SCF at the final cell
+    s = rutile().replace("calculation = 'vc-relax'", "calculation = 'scf'").replace("prefix = 'rutile'", "prefix = 'rutile_scf'")
+    s = s.replace("celldm(1) = 8.6814, celldm(3) = 0.6441", "celldm(1) = 8.774124, celldm(3) = 0.651759")
+    s = s.replace("O  0.3048 0.3048 0.0\n  O  0.6952 0.6952 0.0\n  O  0.8048 0.1952 0.5\n  O  0.1952 0.8048 0.5",
+                  "O  0.3057323945 0.3057323945 0.0\n  O  0.6942676055 0.6942676055 0.0\n  O  0.8057323945 0.1942676055 0.5\n  O  0.1942676055 0.8057323945 0.5")
+    assert "8.774124" in s and "0.3057323945" in s and "'scf'" in s
+    return s
+
 def o2():
     return """&CONTROL
   calculation = 'relax',
@@ -97,6 +106,7 @@ if __name__ == "__main__":
     import time
     # rutile and O2 are small (minutes to ~1 h): allowed on battery when it is above 50%
     T.run("relax_rutile", rutile); T.log("COMP rutile COMPLETE")
+    T.run("scf_rutile", rutile_scf); T.log("COMP rutile scf COMPLETE")
     T.run("relax_O2", o2); T.log("COMP O2 COMPLETE")
     while not T.ac_ok(): time.sleep(120)        # the two 90-atom relaxes wait for the charger
     T.run("relax_comp_C", lambda: tno(True)); T.log("COMP C COMPLETE")
