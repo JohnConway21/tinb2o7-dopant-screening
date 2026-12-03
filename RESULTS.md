@@ -578,3 +578,26 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - O–O bond 1.229 Å (exp. 1.207; PBE typical 1.22–1.23).
 - E(O2) = −83.03921015 Ry.
 - Both references are done. relax_comp_C and relax_comp_D wait for AC (runner polls every 2 min).
+
+### 2026-12-03 16:40 — relax_comp_C progress and PRELIMINARY compensation estimate (comp_analysis.py)
+- relax_comp_C_r2 (89 atoms, 712 e) bfgs steps so far: E = -12284.24642 (step 1, total force 0.957), -12284.62086 (0.437),
+  -12284.68933 (0.152), -12284.70404 Ry (step 4 SCF). Relaxing normally; not converged yet.
+- comp_analysis.py (no pw.x) evaluates dE(dmu_O) = E(C) + E(TiO2) - E(D) - E(O2) - 2 dmu_O. Until relax_comp_D exists it
+  ESTIMATES E(D) = E(P) + 4[E(B) - E(P)] (P = relaxed pristine, B = 1 Ta on Ti neutral delocalized); this ignores Ta-Ta
+  interaction and band filling. C's energy can only go down, so dE can only go down. Labelled PRELIMINARY.
+- dmu_O for synthesis conditions: Reuter & Scheffler (2001) table + kT/2 ln pO2; H2 buffer from H2O/H2 = 1e-3 at 900 C.
+- Result now (eV): dE(0) = -5.87 raw, -5.40 with polaron correction (+4 x 0.116), -6.76 with polaron + O2 correction (-1.36).
+  Crossover dmu_O (electrons survive only below it): -2.93 raw, -2.70 +pol, -3.38 +pol+O2.
+  | condition | dmu_O | dE (+pol) | dE (+pol+O2) |
+  | air 900 C | -1.40 | -2.61 | -3.97 |
+  | air 1100 C | -1.66 | -2.09 | -3.45 |
+  | Ar, pO2 1e-5 atm, 900 C | -1.90 | -1.61 | -2.97 |
+  | 5% H2/Ar, H2O/H2 1e-3, 900 C | -3.84 | +2.27 | +0.91 |
+- **Reading (preliminary): if Ta-doped TNO is made in air or plain Ar, Ti vacancies form and remove Ta's electrons
+  (no conductivity gain). The electrons survive only if it is made or annealed in H2-containing gas.** This is the same
+  behaviour known for Nb-doped TiO2 (conductive only when grown reducing). Not a surprise physically, but it changes the
+  recommendation from "Ar/H2 is advisable" to "a reducing H2 step is required". Final numbers wait for relax_comp_D.
+- Consequence: under H2, O vacancies also form and donate electrons by themselves. To see what Ta adds beyond plain reduction,
+  queued vo.py (launchd isef.vo): waits for COMP D COMPLETE, then 3 unrelaxed SCF screens with one 2-fold O removed
+  (O12 Nb-Nb, O16 Ti-Nb, O26 Ti-Ti; nspin 1, conv_thr 1e-6), then relaxes the lowest. E_f(V_O) = E(VO) + E(O2)/2 + dmu_O - E(P).
+  Same cutoffs/U/k/smearing/pseudopotentials. Starts only when no pw.x is running.
