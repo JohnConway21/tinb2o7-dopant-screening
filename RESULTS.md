@@ -542,3 +542,23 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   - It matters mainly for oxidizing synthesis. The experiment above shows that under reducing (H2) or inert synthesis the electrons survive.
   - Practical recommendation: Ta-substituted TNO made under Ar/H2.
   - A full charged-defect formation-energy calculation would take several days and needs chemical-potential and band-edge choices. It is listed as optional further work.
+
+### 2026-12-03 — Compensation check set up (comp.py, launchd isef.comp; waits for AC before starting)
+- Question: do Ti vacancies form and eat the electrons that Ta donates?
+- Neutral-cell reaction, so no charged-defect corrections and no dielectric constant are needed:
+  D + O2 → C + TiO2(rutile)
+  - D = 90-atom cell with Ta on Ti sites 3, 33, 61, 63; 4 donated electrons, nspin=1 (delocalized).
+  - C = same + Ti vacancy at site 2 (89 atoms); donors fully compensated, no free electrons.
+  - ΔE(Δμ_O) = E(C) + E(TiO2) − E(D) − E(O2) − 2Δμ_O.
+    ΔE < 0 → compensation favoured; ΔE > 0 → the electrons survive.
+- Corrections to apply when reading the result:
+  - polaron localization lowers D by about 4 × 0.12 eV;
+  - PBE O2 overbinding (literature fit about 1.36 eV per O2) shifts the O2 reference.
+  I will report ΔE against Δμ_O, with air at synthesis temperature (Δμ_O ≈ −1.3 eV at ~1100 °C) and Ar/H2 (≈ −2.5 to −3 eV) marked.
+- Caveat: 4 of 9 Ti replaced is far heavier doping than intended. The result gives the sign and a rough crossover, not a precise number.
+- Steps, one at a time:
+  - relax_rutile (vc-relax, 6 atoms, minutes);
+  - relax_O2 (box, about 1 h);
+  - relax_comp_C (about 1 day);
+  - relax_comp_D (about 1 day).
+- Note: P.ok() treats vc-relax as an SCF; I will check bfgs convergence by hand.
