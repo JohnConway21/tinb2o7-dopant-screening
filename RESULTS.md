@@ -510,3 +510,22 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   (For scale: first SCF of the seed9/seed39 relaxes gave 0.36 on the seeded site.)
 - Geometry: neutral Ta-on-Ti relaxed + 0.10 Å outward O push around the site (not relaxed), same as nn35 will use.
 - No conclusion yet: binding = E(nn35) - E(nn5) needs scf_TaTi_e_sc_nn35 (started 01:40).
+
+### 2026-12-03 05:04 — NN screen step 2 done: scf_TaTi_e_sc_nn35 (electron seeded on Nb35, 6.34 Å from Ta) → RESULT
+- Converged in 26 SCF iterations, JOB DONE, 721 electrons, total magnetization 1.00.
+- E = -10837.90004106 Ry.
+- Spin: Nb35 0.42, next largest 0.015 → localized as seeded.
+  This is the same localization as nn5 (0.42), so the comparison is like for like (same geometry recipe).
+- E(nn5) - E(nn35) = +0.00058596 Ry = +0.008 eV.
+  The site next to Ta is 8 meV HIGHER, not lower.
+- Rule set in advance: |ΔE| < 0.03 eV → not bound.
+  Result: the extra electron is NOT bound next to Ta either.
+- Combined with seed9 vs seed39 (binding +2.4 meV at 5.1 vs 7.5 Å): no trapping by Ta at any tested distance (3.3–7.5 Å).
+- Conclusion for Ta on Ti, all computed:
+  - (1) donates one electron per Ta;
+  - (2) the dopant does not hold it;
+  - (3) the polaron trap depth is unchanged (0.115–0.117 vs 0.135 eV);
+  - (4) the hop barrier is unchanged (0.106 vs 0.112 eV).
+  So the electron carrier density rises with Ta content while mobility per carrier is unchanged.
+  Electronic conductivity σ = n e μ rises in proportion to n.
+- No relaxation of nn5/nn35 needed (pre-set rule: only if nn5 were lower by > 0.03 eV).
