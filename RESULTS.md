@@ -624,3 +624,16 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   Uncompensated W at that level would give ~0.1 S/cm by our numbers; 1e-5 means nearly all donor electrons are lost, as our preliminary
   compensation estimate predicts for air synthesis. Other report: vacuum-annealed (O-deficient) TNO ~1e-3 S/cm vs 1e-11 as-made
   (Inada et al., Int. J. Appl. Ceram. Technol. 2019).
+
+### 2026-12-03 16:25 — Compensation at a realistic Ta level (dilute mass action; PRELIMINARY like the energies it uses)
+- Added to comp_analysis.py. Per formula unit: Ta x = 0.05, free polarons n, Ti vacancies v, x = n + 4v.
+  Ideal-solution equilibrium of 4 e + Ti_Ti + O2 -> V_Ti + TiO2: v / (n/2)^4 = exp(-dE/kT) (2 Nb polaron sites, 1 Ti site per f.u.),
+  frozen in at the synthesis temperature. Because 4 electrons go per vacancy, n scales as exp(dE/4kT): compensation is partial, not all-or-nothing.
+- Surviving fraction of Ta electrons / conductivity (mu 1.6e-3 cm^2/Vs), range = with polaron correction ... with polaron + O2 correction:
+  | condition | surviving | sigma (S/cm) |
+  | air 900 C | 2e-2 ... 7e-4 | 2e-3 ... 7e-5 |
+  | air 1100 C | 0.16 ... 9e-3 | 1.5e-2 ... 9e-4 |
+  | Ar pO2 1e-5, 900 C | 0.24 ... 9e-3 | 2e-2 ... 8e-4 |
+  | 5% H2/Ar, 900 C | 1.0 | 0.094 |
+- Air values are upper bounds (slow cooling in air lets more vacancies form at lower T). Measured air-made W-doped TNO 1.1e-5 S/cm (Cui 2023)
+  sits just below the air range: consistent. Reading unchanged: an H2-containing final anneal gives the full ~0.1 S/cm at 5% Ta.

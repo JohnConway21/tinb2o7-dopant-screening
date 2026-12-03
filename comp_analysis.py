@@ -44,3 +44,21 @@ for lab, add in (("raw", 0), ("+polaron", POL), ("+polaron+O2corr", POL - O2C)):
     print(f"  crossover dmu_O ({lab}): {(dE0 + add) / 2:+.2f} eV   (electrons survive only below this)")
 for n, m in conds:
     print(f"  {n:32s} dmu_O = {m:+.2f} eV -> dE = {dE0 - 2*m:+.2f} raw, {dE0 + POL - 2*m:+.2f} +pol, {dE0 + POL - O2C - 2*m:+.2f} +pol+O2")
+
+# --- Dilute-limit mass action (added 2026-12-03): what fraction of Ta electrons survive at a real doping level? ---
+# Per formula unit: Ta x (fixed), free polarons n, Ti vacancies v. Charge balance x = n + 4v.
+# Reaction 4 e(polaron) + Ti_Ti + O2 -> V_Ti + TiO2; ideal-solution equilibrium (polaron sites: 2 Nb per f.u.; V_Ti sites: 1 per f.u.):
+#   v / (n/2)^4 = exp(-dE/kT), dE = supercell reaction energy at that dmu_O (with polaron correction; +/- O2 correction).
+# Frozen in at the synthesis temperature (900 C). Interactions between defects and the 4/9 e-per-f.u. supercell density are ignored.
+def surviving(dE, x=0.05, T=1173):
+    K = np.exp(min(-dE / (KB * T), 700)); lo, hi = 0.0, x
+    for _ in range(200):
+        n = 0.5 * (lo + hi); v = K * (n / 2) ** 4
+        if n + 4 * v > x: hi = n
+        else: lo = n
+    return n / x
+if __name__ == "__main__":
+    print("Fraction of Ta electrons surviving (x = 0.05, frozen at the synthesis temperature) and sigma = n e mu (mu 1.6e-3 cm2/Vs):")
+    for nme, m in conds:
+        for lab, add in (("+pol", POL), ("+pol+O2", POL - O2C)):
+            f = surviving(dE0 + add - 2 * m, T=1373 if "1100" in nme else 1173); print(f"  {nme:32s} {lab:8s} survive {f:8.2e}  sigma {f*0.05*7.32e21*1.602e-19*1.6e-3:8.1e} S/cm")
