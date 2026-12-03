@@ -95,8 +95,9 @@ K_POINTS gamma
 
 if __name__ == "__main__":
     import time
-    while not T.ac_ok(): time.sleep(120)        # wait for the charger
+    # rutile and O2 are small (minutes to ~1 h): allowed on battery when it is above 50%
     T.run("relax_rutile", rutile); T.log("COMP rutile COMPLETE")
     T.run("relax_O2", o2); T.log("COMP O2 COMPLETE")
+    while not T.ac_ok(): time.sleep(120)        # the two 90-atom relaxes wait for the charger
     T.run("relax_comp_C", lambda: tno(True)); T.log("COMP C COMPLETE")
     T.run("relax_comp_D", lambda: tno(False)); T.log("COMP D COMPLETE")
