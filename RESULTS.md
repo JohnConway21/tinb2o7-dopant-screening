@@ -529,3 +529,16 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   So the electron carrier density rises with Ta content while mobility per carrier is unchanged.
   Electronic conductivity σ = n e μ rises in proportion to n.
 - No relaxation of nn5/nn35 needed (pre-set rule: only if nn5 were lower by > 0.03 eV).
+
+### 2026-12-03 — Experimental check of the mechanism (literature) and the compensation question
+- Our computed mechanism: Ta5+ on a Ti4+ site gives one extra electron. That electron forms a mobile Nb4+/Ti3+ polaron, is not trapped by Ta, and hops with an unchanged barrier.
+- Experimental test of the same mechanism (extra electrons in TiNb2O7, introduced by removing O instead of by Ta):
+  - Voskanyan, Jayanthi & Navrotsky, Chem. Mater. 2022, "Vacancy Control in TiNb2O7" (osti.gov/biblio/1909090).
+  - H2 reduction at 900 °C raised the electronic conductivity by almost 10 orders of magnitude.
+  - So the extra electrons in TiNb2O7 do conduct; adding carriers is what raises σ.
+  - This matches our computed picture: polaron hopping barrier ~0.11 eV, so the carriers are mobile at room temperature.
+- Patents US10056615 / US10361429 claim the same donor mechanism for pentavalent substitution on Ti (Ta among the listed elements), with no measured Ta data.
+- Compensation (cation vacancies eating the donated electrons) was not computed.
+  - It matters mainly for oxidizing synthesis. The experiment above shows that under reducing (H2) or inert synthesis the electrons survive.
+  - Practical recommendation: Ta-substituted TNO made under Ar/H2.
+  - A full charged-defect formation-energy calculation would take several days and needs chemical-potential and band-edge choices. It is listed as optional further work.
