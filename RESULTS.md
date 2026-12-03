@@ -579,7 +579,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - E(O2) = −83.03921015 Ry.
 - Both references are done. relax_comp_C and relax_comp_D wait for AC (runner polls every 2 min).
 
-### 2026-12-03 16:40 — relax_comp_C progress and PRELIMINARY compensation estimate (comp_analysis.py)
+### 2026-12-03 16:10 — relax_comp_C progress and PRELIMINARY compensation estimate (comp_analysis.py)
 - relax_comp_C_r2 (89 atoms, 712 e) bfgs steps so far: E = -12284.24642 (step 1, total force 0.957), -12284.62086 (0.437),
   -12284.68933 (0.152), -12284.70404 Ry (step 4 SCF). Relaxing normally; not converged yet.
 - comp_analysis.py (no pw.x) evaluates dE(dmu_O) = E(C) + E(TiO2) - E(D) - E(O2) - 2 dmu_O. Until relax_comp_D exists it
@@ -602,7 +602,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   (O12 Nb-Nb, O16 Ti-Nb, O26 Ti-Ti; nspin 1, conv_thr 1e-6), then relaxes the lowest. E_f(V_O) = E(VO) + E(O2)/2 + dmu_O - E(P).
   Same cutoffs/U/k/smearing/pseudopotentials. Starts only when no pw.x is running.
 
-### 2026-12-03 17:10 — Mobility prefactor from our own data, and checks against measurements (no pw.x)
+### 2026-12-03 16:17 — Mobility prefactor from our own data, and checks against measurements (no pw.x)
 - **Attempt frequency no longer assumed.** Two-parabola (Marcus) picture of the hop Nb9 -> Nb39 using our pristine polaron geometry and its
   1-cell translation: mass-weighted displacement between the two ends sum m_i dr_i^2 = 1.267 amu A^2 (largest atom move 0.115 A);
   reorganization energy lambda = 4 x E_a = 4 x 0.112 = 0.448 eV (non-adiabatic Marcus E_a = lambda/4; our E_a is a linear-path upper bound).
