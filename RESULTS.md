@@ -601,3 +601,26 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   queued vo.py (launchd isef.vo): waits for COMP D COMPLETE, then 3 unrelaxed SCF screens with one 2-fold O removed
   (O12 Nb-Nb, O16 Ti-Nb, O26 Ti-Ti; nspin 1, conv_thr 1e-6), then relaxes the lowest. E_f(V_O) = E(VO) + E(O2)/2 + dmu_O - E(P).
   Same cutoffs/U/k/smearing/pseudopotentials. Starts only when no pw.x is running.
+
+### 2026-12-03 17:10 — Mobility prefactor from our own data, and checks against measurements (no pw.x)
+- **Attempt frequency no longer assumed.** Two-parabola (Marcus) picture of the hop Nb9 -> Nb39 using our pristine polaron geometry and its
+  1-cell translation: mass-weighted displacement between the two ends sum m_i dr_i^2 = 1.267 amu A^2 (largest atom move 0.115 A);
+  reorganization energy lambda = 4 x E_a = 4 x 0.112 = 0.448 eV (non-adiabatic Marcus E_a = lambda/4; our E_a is a linear-path upper bound).
+  omega = sqrt(2 lambda / dQ^2) -> **nu = 13 THz = 1.3e13 Hz** (earlier assumed 1e13: confirmed).
+- Mobility mu = (a^2 nu / 6 kT) exp(-E_a/kT), a = 3.83 A, E_a = 0.112 eV (pristine; Ta 0.106), 298 K: **mu = 1.6e-3 cm^2/Vs**.
+- Carrier density for Ti(1-x)Ta(x)Nb2O7, one electron per Ta, volume 136.6 A^3 per formula unit (our relaxed cell / 9):
+  n = x * 7.32e21 cm^-3. sigma = n e mu: x = 0.01 -> 0.019 S/cm; x = 0.05 -> 0.094; x = 0.11 (our cell) -> 0.21; x = 0.25 -> 0.47 S/cm.
+  This holds only if the electrons are NOT compensated (see the compensation check: requires H2-containing synthesis/anneal).
+- **Check 1: measured conductivity of electron-doped TNO at the same carrier density** (Griffith et al., J. Am. Chem. Soc. 141, 16706 (2019),
+  doi 10.1021/jacs.9b06669, Table 1): Li0.25TiNb2O7 (0.25 extra electrons per formula unit, made by electrochemical lithiation)
+  rho = 5e1 Ohm cm on a cold-pressed pellet -> sigma = 0.02 S/cm; the authors note such pellets read 1-2 orders more resistive than sintered
+  pellets / single crystals -> intrinsic 0.2-2 S/cm. **Our prediction for 0.25 electrons per f.u. is 0.47 S/cm: inside that range.**
+  Pristine TNO: rho ~ 1e9 Ohm cm (sigma 1e-9 S/cm). So "~8 orders of magnitude from one free electron per few formula units" is consistent
+  with experiment when the electrons are present.
+- **Check 2: polaron energy vs an independent DFT+U study**: Griffith et al. (U_Ti 5.2 eV, PBE+U, 1 extra electron in TNO) found the localized
+  polaron 0.101 eV below the delocalized state. Our pristine trap depth 0.135 eV (90-atom cell, U_Ti = U_Nb = 5.2): same size.
+- Check 3 (air-made doped TNO): W-doped TNO by solid-state synthesis reported 1.1e-5 S/cm vs 1e-9 pure (Cui et al., Rare Metals 42, 3364 (2023),
+  composition W0.06Ti0.91Nb2O7, i.e. Ti vacancies built into the formula; full text paywalled, number from the abstract/search snippet).
+  Uncompensated W at that level would give ~0.1 S/cm by our numbers; 1e-5 means nearly all donor electrons are lost, as our preliminary
+  compensation estimate predicts for air synthesis. Other report: vacuum-annealed (O-deficient) TNO ~1e-3 S/cm vs 1e-11 as-made
+  (Inada et al., Int. J. Appl. Ceram. Technol. 2019).
