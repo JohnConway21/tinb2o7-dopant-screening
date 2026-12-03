@@ -572,3 +572,9 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   - E(TiO2) = −267.09470098 Ry per formula unit.
   - Agrees with the relax enthalpy to 0.6 mRy.
 - Next: relax_O2 (running, on battery at 100%), then the two 90-atom relaxes (wait for AC).
+
+### 2026-12-03 05:28 — Compensation check, reference step 2 done: O2 molecule
+- relax_O2: 22-bohr cubic box, triplet (total magnetization 2.00), bfgs converged, JOB DONE.
+- O–O bond 1.229 Å (exp. 1.207; PBE typical 1.22–1.23).
+- E(O2) = −83.03921015 Ry.
+- Both references are done. relax_comp_C and relax_comp_D wait for AC (runner polls every 2 min).

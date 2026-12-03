@@ -1,0 +1,25 @@
+&CONTROL
+  calculation = 'relax',
+  prefix = 'o2',
+  pseudo_dir = './pseudo',
+  outdir = './tmp',
+/
+&SYSTEM
+  ibrav = 1, celldm(1) = 22.0,
+  nat = 2, ntyp = 1,
+  ecutwfc = 60, ecutrho = 240,
+  nspin = 2, starting_magnetization(1) = 0.5, tot_magnetization = 2,
+  occupations = 'smearing', smearing = 'gaussian', degauss = 0.01,
+/
+&ELECTRONS
+  conv_thr = 1.0d-8,
+  mixing_beta = 0.3,
+/
+&IONS
+/
+ATOMIC_SPECIES
+  O   15.9994 O.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS angstrom
+  O 0.0 0.0 0.0
+  O 1.23 0.0 0.0
+K_POINTS gamma
