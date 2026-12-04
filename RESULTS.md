@@ -662,3 +662,21 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   air 900 C: 5e-2...2e-3 / 2e-2...6e-4 / 1e-2...3e-4. Ar 900 C: 0.5...2e-2 / 0.2...7e-3 / 0.1...4e-3. 5% H2/Ar 900 C: 1.0 at all three.
 - The conclusion does not depend on the doping level: in air or Ar most electrons are lost; with an H2 anneal all survive.
 - relax_comp_C_r2 on bfgs step 6 (20:11), running normally.
+
+### 2026-12-04 08:35 — Full text of Voskanyan et al. (Chem. Mater. 2022, doi 10.1021/acs.chemmater.2c01569; OSTI accepted manuscript)
+- Synthesis: TNO made in air at 1300 C (15 h), then reduced in 5% H2/Ar at 900 C for 0-50 h, quenched in H2/Ar.
+- Room-temperature conductivity (pressed pellets): 7.4e-8 S/cm as made -> **13.3 S/cm after 1 h** (TiNb2O6.99 by their table; weight loss
+  0.15 wt% would be about 0.035 O per formula unit, i.e. 0.02-0.07 extra electrons per f.u.) -> 18.2 S/cm for fully reduced TiNb2O6.
+  Longer reduction precipitates rutile TiNb2O6 (from 4 h). Reduced samples stayed dark in air for months (metastable).
+  Thermal reduction in Ar at 1400 C gives TiNb2O6.84 (delta 0.16), refilled by CO2.
+- Comparison with our model (mu 1.6e-3 cm^2/Vs): 0.02-0.07 e per f.u. -> 0.04-0.13 S/cm, i.e. ~100x BELOW this measurement, while for
+  Li0.25TiNb2O7 (Griffith) the model is inside the measured range. The two experiments differ by ~1000x per electron (13 S/cm at ~0.05 e
+  vs 0.02 S/cm pellet at 0.25 e). Possible reasons: reduction concentrated near grain surfaces (percolating, more reduced shell; their
+  1 h sample is not uniform), Wadsley/shear defects, pellet quality. **Reading: our sigma estimate is conservative; measured electron-doped
+  TNO spans 0.02-13 S/cm for 0.02-0.25 extra electrons per f.u., and our numbers sit inside/below that span.**
+- **Important for the project's claim:** 1 h in 5% H2 at 900 C makes undoped TNO conductive by itself. Our compensation estimate says Ta's
+  electrons need about the same H2 step to survive. So "Ta alone" does not beat "H2 anneal alone" on conductivity; the honest framing is
+  Ta + reducing anneal, where Ta adds carriers set by composition (do not depend on how far reduction went, do not need the lattice to lose
+  O or form TiNb2O6). What Ta adds on top is exactly what the queued O-vacancy runs (vo.py) will quantify: at a given dmu_O, how many
+  electrons come from O vacancies vs from Ta. If V_O formation is costly at mild reducing conditions where Ta electrons already survive
+  (window), Ta gives conductivity under milder treatment than plain reduction needs.
