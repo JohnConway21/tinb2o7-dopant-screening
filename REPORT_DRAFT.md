@@ -71,4 +71,4 @@ must be made or annealed under H2-containing gas; made in air, Ti vacancies remo
 - The mobility formula's 1/6 geometric factor and an isotropic average are approximations (factor ~3).
 - Compensation cell has 4 Ta per 9 Ti (heavy doping): gives the sign and an approximate crossover, not an exact one.
 - Ti/Nb site disorder of real TNO is represented by one ordered arrangement.
-- Not measured in a lab by us.
+- Not measured in a lab by us. Experimental support: Ta-doped TNO reported to have improved electrical conductivity (Dong et al., Rare Metals 2025, doi 10.1007/s12598-025-03559-6; numbers not accessible).

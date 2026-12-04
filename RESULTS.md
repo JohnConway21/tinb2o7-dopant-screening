@@ -645,3 +645,14 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   The reaction energy is read to about ±0.5 eV (polaron and O2 corrections), so what is left of the relaxation is negligible.
   accept_watch.sh (launchd isef.acceptwatch, every 5 min) writes NAME.accepted and prefix.EXIT; the last completed SCF energy is used.
   If C's remaining relaxation matters at all, it makes dE more negative (compensation slightly more favoured), not less.
+
+### 2026-12-03 20:00 — Experimental report on Ta-doped TNO found
+- Dong, Liu, Jiang, Liang et al., "A stable fast-charging TiNb2O7 anode material enabled by strong Ta-O bonds", Rare Metals (2025),
+  doi 10.1007/s12598-025-03559-6 (found via Crossref; full text paywalled, abstract only).
+- Abstract: a proper amount of Ta doping "improves the electrical conductivity, being successfully proved by experimental analyses";
+  best sample Ta0.1-TNO; 85% capacity retention after 1500 cycles at 10C.
+- Meaning for us: the direction of our prediction (Ta raises TNO's electronic conductivity) is confirmed by experiment. Their numbers,
+  substitution site and synthesis atmosphere are not available to us, so the size of the gain cannot be compared yet. If they made it
+  in air, our compensation estimate says only a small part of the possible gain was realized, and an H2 anneal should give much more:
+  that is a testable prediction of this project.
+- Earlier statement "no measured Ta-doped TNO data was found" (2026-12-03 literature check) is superseded.
