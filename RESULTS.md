@@ -714,3 +714,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   (1e-5 to 2e-3 S/cm in air, section 3.5/3.6 of the report). With 5% H2 the Ta benefit remains (0.18 -> 0.27 S/cm at x = 0 -> 0.10 here).
 - Not a conclusion yet: dE_Ti still uses the ESTIMATED E(D) and an UNRELAXED-C energy, and E_VO is calibrated, not computed. Both are what relax_comp_C/D and vo.py deliver.
   Decision: once computed, report BOTH models (one-T and two-T) as the bounds for the air case; the H2 result is the robust headline.
+
+## 2026-12-04 11:45 — relax_comp_C accepted; chain paused for low battery
+- relax_comp_C_r2 accepted by the pre-set stop rule at 10:55 (last step dE = -0.94 mRy < 1 mRy; force 0.026 Ry/bohr).
+  **E(C) = -12284.73493355 Ry** (12 BFGS energies in r2). Nothing deleted; the .out ends during the final (unneeded) force step.
+- comp_analysis with this E(C) and the still-ESTIMATED E(D): dE(0) raw -6.29 eV; crossover dmu_O -2.9 to -3.6 eV.
+  Air/Ar: Ti vacancies favoured; 5% H2/Ar 900 C: electrons survive. Same picture as before.
+- Battery at 7% on battery power: I stopped the comp.py controller (this also ended the final C force step) so relax_comp_D would not start and die mid-run.
+  New launchd job isef.resume (resume_after_power.sh, in ~/Library/LaunchAgents, survives a reboot) restarts the chain on AC >= 15%: C skipped (accepted), D starts; vo.py waiter restarted if missing.

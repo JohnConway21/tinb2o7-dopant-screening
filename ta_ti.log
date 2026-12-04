@@ -53,3 +53,5 @@ Thu Dec 03 05:29:25 COMP O2 COMPLETE
 Thu Dec 03 05:29:26 built relax_comp_C.in
 Thu Dec 03 05:29:26 start relax_comp_C
 Thu Dec 03 10:01:11 start relax_comp_C_r2
+Fri Dec  4 10:55:45 EST 2026 relax_comp_C_r2 accepted by stop rule (dE -.00094072 Ry), requested clean stop
+Fri Dec  4 11:39:17 EST 2026 battery 7%: stopped comp.py controller so relax_comp_D does not start on battery; pw.x (C final force step, already accepted) left to exit via comp_C.EXIT; isef.resume restarts chain on AC
