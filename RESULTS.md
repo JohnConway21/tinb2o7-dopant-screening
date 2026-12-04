@@ -690,3 +690,17 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
     at the same condition -> needs the O-vacancy runs (queued).
 - So the claim "Ta improves conductivity over pristine" holds for both treatments (by orders of magnitude in air; by the ratio of carriers
   under H2), and the design rule "a reducing anneal unlocks most of Ta's electrons" is a result, not a weakness.
+
+### 2026-12-04 09:00 — Combined defect model built (defect_model.py); preliminary inputs fail a sanity check -> numbers NOT used
+- Model: Ta x, polarons n, Ti vacancies v (4 e each), O vacancies w (2 e each); n = x + 2w - 4v; ideal dilute mass action at the anneal T.
+  Purpose: Ta-doped vs pristine free electrons under the same treatment, once E(D) and E_VO are computed.
+- Until vo.py runs, E_VO was calibrated to Voskanyan's TGA (Ar, 1400 C, 1 h -> TiNb2O6.84): 3.6 eV (+pol) / 4.0 eV (+pol+O2) at dmu_O = 0.
+- Problems found, so these preliminary outputs are not used for any conclusion:
+  1. With everything frozen at the anneal temperature, the model gives pristine made in air ~1e-3 S/cm; measured is 1e-9. So oxygen
+     must re-equilibrate on cooling (O diffuses fast, cations do not). Two-temperature version added (V_Ti frozen at anneal T, V_O refilled).
+  2. Sanity check: the Schottky-type trio Ti_Ti + 2 O_O -> V_Ti + 2 V_O + TiO2 costs dE_Ti(0) + 2 E_VO = -5.5 + 2 x 3.6 = ~1.7 eV
+     (+pol), i.e. far too cheap (would give V_Ti ~0.2 per f.u. in pristine). Either the estimated E(D) makes dE_Ti too negative, or the
+     TGA calibration measures reduction by extended (Wadsley/shear) defects that are cheaper than an isolated point V_O (Voskanyan
+     themselves describe point + Wadsley defects + shear planes), or both.
+- Action: wait for computed E(D) (relax_comp_D) and computed E_VO (vo.py). Then rerun defect_model.py, and require the Schottky trio
+  energy to be clearly positive (several eV) before trusting any concentration. The script is ready for that.
