@@ -744,3 +744,9 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Relaxation can only lower E(D), which raises dE. So dE0 with this unrelaxed E(D), -6.73 eV raw, is a strict lower bound; the estimate gave -6.29 eV.
   Either way air/Ar favour Ti vacancies and 5% H2 does not (crossover moves by at most ~0.2 eV). Waiting for the relaxed value.
 - Force step running (about 70-80 min per step, as for C). Laptop back on AC.
+
+## 2026-12-04 18:15 — relax_comp_D BFGS step 2 (interim, still relaxing)
+- E(D) step 2 = -12468.37697327 Ry: already 0.66 eV BELOW the 4x(1-Ta) estimate and 1.10 eV below the unrelaxed SCF (large Ta-induced relaxation, force was 0.46).
+- Since E(D) can only go lower, dE0 >= -5.63 eV raw (crossover dmu_O <= -2.6 (+pol) / -3.3 (+pol+O2) eV). These are bounds that keep moving in Ta's favour.
+- Dilute mass action at x = 0.05 with this bound: air 900 C 0.1-4 % of Ta electrons survive (sigma 1e-4 - 4e-3 S/cm); air 1100 C / Ar 900 C 2-40 %;
+  5% H2 all survive (0.09 S/cm). Pristine air-made ~1e-9 S/cm. So the air case is already 5-6 orders above pristine and not yet final.
