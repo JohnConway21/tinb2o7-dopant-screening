@@ -738,3 +738,9 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Dev plugged in; chain restarted by hand (flag .resume_comp -> .resume_comp.done), comp.py waited for 12% then started relax_comp_D at 13:08.
 - Checked: 724 electrons (4 Ta on Ti, +4 vs pristine), 90 atoms, ortho-atomic U (Ti/Nb 5.2, Ta 3.1), 4 k-points, smearing 0.01 Ry. Same settings as C.
 - Same 1 mRy acceptance rule as C (accept_watch.sh covers relax_comp_D). vo.py waiter alive, starts after "COMP D COMPLETE".
+
+## 2026-12-04 16:15 — relax_comp_D first SCF done
+- First (unrelaxed) SCF: E = -12468.29626250 Ry, 37 SCF iterations, no errors. 0.44 eV ABOVE the 4x(1-Ta) estimate (Ta-Ta interaction / band filling in the 4-Ta cell).
+- Relaxation can only lower E(D), which raises dE. So dE0 with this unrelaxed E(D), -6.73 eV raw, is a strict lower bound; the estimate gave -6.29 eV.
+  Either way air/Ar favour Ti vacancies and 5% H2 does not (crossover moves by at most ~0.2 eV). Waiting for the relaxed value.
+- Force step running (about 70-80 min per step, as for C). Laptop back on AC.
