@@ -663,7 +663,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - The conclusion does not depend on the doping level: in air or Ar most electrons are lost; with an H2 anneal all survive.
 - relax_comp_C_r2 on bfgs step 6 (20:11), running normally.
 
-### 2026-12-04 08:35 — Full text of Voskanyan et al. (Chem. Mater. 2022, doi 10.1021/acs.chemmater.2c01569; OSTI accepted manuscript)
+### 2026-12-04 08:25 — Full text of Voskanyan et al. (Chem. Mater. 2022, doi 10.1021/acs.chemmater.2c01569; OSTI accepted manuscript)
 - Synthesis: TNO made in air at 1300 C (15 h), then reduced in 5% H2/Ar at 900 C for 0-50 h, quenched in H2/Ar.
 - Room-temperature conductivity (pressed pellets): 7.4e-8 S/cm as made -> **13.3 S/cm after 1 h** (TiNb2O6.99 by their table; weight loss
   0.15 wt% would be about 0.035 O per formula unit, i.e. 0.02-0.07 extra electrons per f.u.) -> 18.2 S/cm for fully reduced TiNb2O6.
@@ -681,7 +681,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   electrons come from O vacancies vs from Ta. If V_O formation is costly at mild reducing conditions where Ta electrons already survive
   (window), Ta gives conductivity under milder treatment than plain reduction needs.
 
-### 2026-12-04 08:45 — Framing decision: compare Ta-doped vs pristine under the SAME synthesis condition
+### 2026-12-04 08:27 — Framing decision: compare Ta-doped vs pristine under the SAME synthesis condition
 - The goal is "improves conductivity over pristine". The fair comparison is same treatment, different composition:
   - made in air: pristine ~1e-9 S/cm (measured). Ta-doped (x = 0.05-0.1): most electrons compensated but 0.03-2% survive (preliminary
     mass action) -> ~1e-5 to 2e-3 S/cm, i.e. 4-6 orders above pristine. Consistent with air-made W-doped TNO 1.1e-5 S/cm (Cui 2023) and with
@@ -691,7 +691,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - So the claim "Ta improves conductivity over pristine" holds for both treatments (by orders of magnitude in air; by the ratio of carriers
   under H2), and the design rule "a reducing anneal unlocks most of Ta's electrons" is a result, not a weakness.
 
-### 2026-12-04 09:00 — Combined defect model built (defect_model.py); preliminary inputs fail a sanity check -> numbers NOT used
+### 2026-12-04 08:31 — Combined defect model built (defect_model.py); preliminary inputs fail a sanity check -> numbers NOT used
 - Model: Ta x, polarons n, Ti vacancies v (4 e each), O vacancies w (2 e each); n = x + 2w - 4v; ideal dilute mass action at the anneal T.
   Purpose: Ta-doped vs pristine free electrons under the same treatment, once E(D) and E_VO are computed.
 - Until vo.py runs, E_VO was calibrated to Voskanyan's TGA (Ar, 1400 C, 1 h -> TiNb2O6.84): 3.6 eV (+pol) / 4.0 eV (+pol+O2) at dmu_O = 0.
