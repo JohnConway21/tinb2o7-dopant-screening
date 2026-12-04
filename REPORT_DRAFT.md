@@ -43,6 +43,8 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
   x = 0.01 → 0.02 S/cm; 0.05 → 0.09 S/cm; 0.11 → 0.2 S/cm. Pristine ~1e-9 S/cm.
 - **Check against experiment at the same electron count:** Li0.25TiNb2O7 (0.25 e per formula unit, electrochemical)
   measured 0.02 S/cm on a cold-pressed pellet, i.e. ~0.2–2 S/cm intrinsic (Griffith 2019). Our model gives 0.47 S/cm. Agreement.
+- Second measurement: TNO reduced 1 h in 5% H2 at 900 °C (~0.02–0.07 e per formula unit) gave 13 S/cm (Voskanyan 2022), ~100x above
+  our model for that electron count. Measured electron-doped TNO thus spans 0.02–13 S/cm; our estimate is at the conservative end.
 
 ### 3.5 The catch: compensation by Ti vacancies (synthesis atmosphere)
 - Reaction tested (neutral cells): [4 Ta in 90-atom cell] + O2 → [same + 1 Ti vacancy] + TiO2.
@@ -55,15 +57,23 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
   W would give ~0.1 S/cm by our numbers; H2-reduced or vacuum-annealed TNO rises by 8–10 orders (Voskanyan 2022; Inada 2019).
   Same known behaviour as Nb-doped TiO2 (conductive only when grown reducing).
 
-### 3.6 What does Ta add beyond plain reduction? **[PENDING: O-vacancy runs queued after the compensation check]**
-- Under H2, O vacancies also form and donate electrons. The O-vacancy formation energy tells us whether there is a
-  window of conditions where Ta's electrons survive but the lattice is not yet reduced, and how many carriers each route gives.
+- Compensation is partial, not all-or-nothing (4 electrons per vacancy): at 5–10% Ta made in air, ~0.03–2% of the electrons survive
+  (dilute mass-action estimate) → ~1e-5–2e-3 S/cm, still 4–6 orders above pristine made the same way.
+
+### 3.6 Fair comparison: same treatment, with and without Ta
+- **Made in air:** pristine ~1e-9 S/cm; Ta-doped ~1e-5–2e-3 S/cm (compensated but far higher). Matches air-made W-doped TNO (1e-5) and
+  Dong 2025 (Ta-doped TNO, improved conductivity).
+- **With an H2 anneal:** pristine already becomes conductive by losing oxygen (13 S/cm after 1 h, Voskanyan 2022). Ta then adds a fixed
+  number of electrons on top, set by composition rather than by how far the reduction went.
+  **[PENDING: O-vacancy runs]** will give how many electrons come from O loss vs from Ta at the same condition, and whether a milder
+  anneal is enough with Ta (a window where Ta electrons survive but the lattice does not yet need to lose much oxygen).
 
 ## 4. Conclusion (current)
 Ta⁵⁺ on Ti⁴⁺ is the only screened dopant whose extra electron goes to the host; that electron is a mobile small
 polaron, not held by Ta, with unchanged trap depth and hop barrier. Predicted conductivity ~0.1 S/cm at 5% Ta
-(about 8 orders above pristine), consistent with measurements on electron-doped TNO. Design rule: the material
-must be made or annealed under H2-containing gas; made in air, Ti vacancies remove the electrons.
+(about 8 orders above pristine) if the electrons survive, consistent with measurements on electron-doped TNO.
+Made in air, Ti vacancies remove most of them, but the remainder still puts Ta-doped TNO orders of magnitude above
+pristine made the same way. Design rule: a reducing (H2-containing) final anneal unlocks Ta's full effect.
 
 ## 5. Limits
 - DFT+U values depend on U (checked for Ta), small k-mesh (2x1x2), one supercell size.
