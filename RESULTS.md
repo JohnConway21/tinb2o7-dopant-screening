@@ -656,3 +656,9 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   in air, our compensation estimate says only a small part of the possible gain was realized, and an H2 anneal should give much more:
   that is a testable prediction of this project.
 - Earlier statement "no measured Ta-doped TNO data was found" (2026-12-03 literature check) is superseded.
+
+### 2026-12-03 20:15 — Mass-action estimate vs Ta level (C at step 5 energy; D still estimated: PRELIMINARY)
+- Surviving fraction of Ta electrons (polaron corr. ... polaron + O2 corr.), x = 0.01 / 0.05 / 0.10:
+  air 900 C: 5e-2...2e-3 / 2e-2...6e-4 / 1e-2...3e-4. Ar 900 C: 0.5...2e-2 / 0.2...7e-3 / 0.1...4e-3. 5% H2/Ar 900 C: 1.0 at all three.
+- The conclusion does not depend on the doping level: in air or Ar most electrons are lost; with an H2 anneal all survive.
+- relax_comp_C_r2 on bfgs step 6 (20:11), running normally.
