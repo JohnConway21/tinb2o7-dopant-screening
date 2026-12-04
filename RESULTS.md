@@ -704,3 +704,13 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
      themselves describe point + Wadsley defects + shear planes), or both.
 - Action: wait for computed E(D) (relax_comp_D) and computed E_VO (vo.py). Then rerun defect_model.py, and require the Schottky trio
   energy to be clearly positive (several eV) before trusting any concentration. The script is ready for that.
+
+## 2026-12-04 10:30 — Defect model: two-temperature (cooling) step added (PRELIMINARY inputs, not used for conclusions)
+- `defect_model.solve2`: Ti vacancies frozen at the anneal T (900 C); O vacancies re-equilibrate with the same gas down to 900 K, then frozen.
+- Effect (calibrated E_VO, preliminary dE_Ti): pristine made in air drops from ~3e-5 S/cm (one-temperature) to ~6e-8 S/cm, much closer to the measured insulator (~1e-9).
+  So refilling of O vacancies on cooling explains most of the earlier sanity-check failure.
+- **Flag (surprising, reported to Dev):** with these inputs, Ta-doped made in air ends at about the same value as pristine. The Ti vacancies frozen at 900 C
+  (formed when O-vacancy electrons were present at high T) eat the Ta electrons once the O vacancies refill. This contradicts the "Ta-only" mass-action estimate
+  (1e-5 to 2e-3 S/cm in air, section 3.5/3.6 of the report). With 5% H2 the Ta benefit remains (0.18 -> 0.27 S/cm at x = 0 -> 0.10 here).
+- Not a conclusion yet: dE_Ti still uses the ESTIMATED E(D) and an UNRELAXED-C energy, and E_VO is calibrated, not computed. Both are what relax_comp_C/D and vo.py deliver.
+  Decision: once computed, report BOTH models (one-T and two-T) as the bounds for the air case; the H2 result is the robust headline.

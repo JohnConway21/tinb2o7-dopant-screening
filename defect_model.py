@@ -20,6 +20,22 @@ def solve(x, dmu, T, dE_Ti, E_VO, gO=1.0):
     n = np.sqrt(lo * hi); return n, b / (n / 2) ** 2, a * (n / 2) ** 4        # n, w, v
 def sigma(n): return n * 7.32e21 * 1.602e-19 * MU
 
+# Two-temperature version (added 2026-12-04): V_Ti (cation diffusion, slow) frozen at the anneal T_a; V_O (fast O diffusion)
+# re-equilibrates with the same gas down to a lower quench temperature T_q (default 900 K), then frozen. Electrons follow.
+#   step 1: v = solve(x, dmu(T_a), T_a, ...)[2];  step 2: n = x + 2 w(T_q) - 4 v  with  w (n/2)^2 = g_O exp(-(E_VO + dmu(T_q))/kT_q)
+# If 4v > x the Ta electrons are fully compensated and only V_O electrons remain (n set by step 2 alone).
+def solve2(x, T_a, T_q, p, dE_Ti, E_VO, gO=1.0, mu_of=None):
+    mu_of = mu_of or C.mu
+    v = solve(x, mu_of(T_a, p), T_a, dE_Ti, E_VO, gO)[2]
+    kT = KB * T_q; b = gO * np.exp(-(E_VO + mu_of(T_q, p)) / kT)
+    f = lambda n: x + 2 * b / (n / 2) ** 2 - 4 * v - n
+    lo, hi = 1e-30, 10.0
+    for _ in range(300):
+        m = np.sqrt(lo * hi)
+        if f(m) > 0: lo = m
+        else: hi = m
+    n = np.sqrt(lo * hi); return n, b / (n / 2) ** 2, v
+
 if __name__ == "__main__":
     dE_Ti_pol = C.dE0 + C.POL; dE_Ti_O2 = C.dE0 + C.POL - C.O2C
     # calibrate E_VO on Ar 1400 C (pO2 ~1e-5 atm assumed for flowing Ar) -> w = 0.16, pristine
@@ -45,3 +61,11 @@ if __name__ == "__main__":
                 for x in (0.0, 0.05, 0.10):
                     n, w, v = solve(x, dmu, T, dE, E_VO); row.append(f"x={x:.2f}: n {n:7.1e} sig {sigma(n):7.1e}")
                 print(f"     {nme:30s} " + " | ".join(row))
+        print(f"   two-temperature (V_Ti frozen at anneal, V_O re-equilibrated to 900 K), E_VO = {E_cal:.2f} eV:")
+        for nme, T, p in (("air 900 C", 1173, 0.21), ("Ar 1e-5 900 C", 1173, 1e-5), ("5% H2 900 C", 1173, C.p_H2(1173))):
+            row = []
+            for x in (0.0, 0.05, 0.10):
+                pq = p if "H2" not in nme else C.p_H2(900)
+                n, w, v = solve2(x, T, 900, p, dE, E_cal, mu_of=lambda TT, pp, nme=nme: C.mu(TT, C.p_H2(TT) if "H2" in nme else pp))
+                row.append(f"x={x:.2f}: n {n:7.1e} sig {sigma(n):7.1e}")
+            print(f"     {nme:30s} " + " | ".join(row))
