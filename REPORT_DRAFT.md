@@ -49,7 +49,7 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
 ### 3.5 The catch: compensation by Ti vacancies (synthesis atmosphere)
 - Reaction tested (neutral cells): [4 Ta in 90-atom cell] + O2 → [same + 1 Ti vacancy] + TiO2.
   The vacancy takes the 4 donated electrons, which are then lost for conduction.
-- **Preliminary** (vacancy cell still relaxing; Ta cell estimated from the 1-Ta cell): the vacancy is favoured
+- **Preliminary** (vacancy cell relaxed and accepted 2026-12-04; Ta cell still estimated from the 1-Ta cell, relax_comp_D running; crossover now dmu_O ≈ −2.9 to −3.6 eV): the vacancy is favoured
   in air (dE ≈ −2 to −4 eV per vacancy) and in plain Ar; the electrons survive only below dmu_O ≈ −2.7 to −3.4 eV,
   i.e. with an **H2-containing anneal** (5% H2/Ar at 900 °C: dmu_O ≈ −3.8 eV → electrons survive).
   **[PENDING: final numbers after relax_comp_C and relax_comp_D.]**
