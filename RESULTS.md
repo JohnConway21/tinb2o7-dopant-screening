@@ -680,3 +680,13 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   O or form TiNb2O6). What Ta adds on top is exactly what the queued O-vacancy runs (vo.py) will quantify: at a given dmu_O, how many
   electrons come from O vacancies vs from Ta. If V_O formation is costly at mild reducing conditions where Ta electrons already survive
   (window), Ta gives conductivity under milder treatment than plain reduction needs.
+
+### 2026-12-04 08:45 — Framing decision: compare Ta-doped vs pristine under the SAME synthesis condition
+- The goal is "improves conductivity over pristine". The fair comparison is same treatment, different composition:
+  - made in air: pristine ~1e-9 S/cm (measured). Ta-doped (x = 0.05-0.1): most electrons compensated but 0.03-2% survive (preliminary
+    mass action) -> ~1e-5 to 2e-3 S/cm, i.e. 4-6 orders above pristine. Consistent with air-made W-doped TNO 1.1e-5 S/cm (Cui 2023) and with
+    Dong 2025 (Ta-doped TNO, improved conductivity).
+  - with an H2 anneal: both conduct; Ta adds x electrons per f.u. on top of those from O vacancies. Size of the gain = x vs 2*delta(V_O)
+    at the same condition -> needs the O-vacancy runs (queued).
+- So the claim "Ta improves conductivity over pristine" holds for both treatments (by orders of magnitude in air; by the ratio of carriers
+  under H2), and the design rule "a reducing anneal unlocks most of Ta's electrons" is a result, not a weakness.
