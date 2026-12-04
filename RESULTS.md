@@ -722,3 +722,14 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   Air/Ar: Ti vacancies favoured; 5% H2/Ar 900 C: electrons survive. Same picture as before.
 - Battery at 7% on battery power: I stopped the comp.py controller (this also ended the final C force step) so relax_comp_D would not start and die mid-run.
   New launchd job isef.resume (resume_after_power.sh, in ~/Library/LaunchAgents, survives a reboot) restarts the chain on AC >= 15%: C skipped (accepted), D starts; vo.py waiter restarted if missing.
+
+## 2026-12-04 11:55 — Decision: which model to trust for the air case
+- The two-temperature model (preliminary inputs) predicts almost no donor benefit in air-made TNO. Experiment says otherwise:
+  air-made W-doped TNO 1.1e-5 S/cm vs 1e-9 S/cm pure in the same report (Cui 2023), and Ta-doped TNO reported more conductive (Dong 2025).
+  A donor made in air therefore does raise conductivity by about 4 orders in practice. The two-T model with these inputs is too pessimistic
+  (likely causes: estimated E(D), calibrated E_VO, ideal-dilute statistics, and V_Ti frozen at full 900 C equilibrium, which overstates V_Ti because cation
+  vacancies need long anneals to equilibrate).
+- Decision for the final write-up: the air case is anchored on experiment plus the Ti-vacancy-only estimate (1e-5 to 2e-3 S/cm, matching Cui's 1.1e-5);
+  the two-T model is reported as a pessimistic bound. The headline claim (Ta's electron is a free, mobile polaron; a reducing anneal unlocks the full effect)
+  does not depend on this choice. Final numbers after relax_comp_D and vo.py.
+- Status: chain paused at 6% battery (no pw.x); isef.resume restarts relax_comp_D on AC.
