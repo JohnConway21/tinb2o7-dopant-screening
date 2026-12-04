@@ -637,3 +637,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   | 5% H2/Ar, 900 C | 1.0 | 0.094 |
 - Air values are upper bounds (slow cooling in air lets more vacancies form at lower T). Measured air-made W-doped TNO 1.1e-5 S/cm (Cui 2023)
   sits just below the air range: consistent. Reading unchanged: an H2-containing final anneal gives the full ~0.1 S/cm at 5% Ta.
+
+### 2026-12-03 19:50 — relax_comp_C step 5; stop rule for both compensation relaxes (set before D starts)
+- relax_comp_C_r2: step 5 E = -12284.71198032 Ry, total force 0.069 (steps: 0.957, 0.437, 0.152, 0.093, 0.069). Energy drops per step now
+  0.0147 then 0.0079 Ry; each step ~2 h. Reaching QE's default thresholds could take 6-10 more steps.
+- Stop rule (mine, under Dev's delegation; same for C and D): accept the geometry once a BFGS step lowers the energy by < 1e-3 Ry (0.014 eV).
+  The reaction energy is read to about ±0.5 eV (polaron and O2 corrections), so what is left of the relaxation is negligible.
+  accept_watch.sh (launchd isef.acceptwatch, every 5 min) writes NAME.accepted and prefix.EXIT; the last completed SCF energy is used.
+  If C's remaining relaxation matters at all, it makes dE more negative (compensation slightly more favoured), not less.

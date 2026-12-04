@@ -19,7 +19,7 @@ def last_E(name):
     if not fs: return None, None
     t = open(fs[-1], errors="ignore").read()
     e = re.findall(r"^!\s+total energy\s+=\s+(-[\d.]+)", t, re.M)
-    return (float(e[-1]) if e else None), ("bfgs converged" in t, fs[-1])
+    return (float(e[-1]) if e else None), ("bfgs converged" in t or os.path.exists(fs[-1][:-4] + ".accepted"), fs[-1])
 
 E_TiO2, E_O2 = -267.09470098, -83.03921015
 E_P, E_B = -10294.44101131, -10837.91282668
