@@ -61,7 +61,8 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
   (dilute mass-action estimate) → ~1e-5–2e-3 S/cm, still 4–6 orders above pristine made the same way.
 
 ### 3.6 Fair comparison: same treatment, with and without Ta
-- **Made in air:** pristine ~1e-9 S/cm; Ta-doped ~1e-5–2e-3 S/cm (compensated but far higher). Matches air-made W-doped TNO (1e-5) and
+- **Made in air:** pristine ~1e-9 S/cm; Ta-doped ~1e-5–2e-3 S/cm if only Ti vacancies are counted, but a model that also lets O vacancies
+  refill on cooling (Ti vacancies frozen at 900 °C) gives little or no gain in air. **[PENDING: decided by computed V_Ti and V_O energies.]** Matches air-made W-doped TNO (1e-5) and
   Dong 2025 (Ta-doped TNO, improved conductivity).
 - **With an H2 anneal:** pristine already becomes conductive by losing oxygen (13 S/cm after 1 h, Voskanyan 2022). Ta then adds a fixed
   number of electrons on top, set by composition rather than by how far the reduction went.
@@ -73,7 +74,7 @@ Ta⁵⁺ on Ti⁴⁺ is the only screened dopant whose extra electron goes to th
 polaron, not held by Ta, with unchanged trap depth and hop barrier. Predicted conductivity ~0.1 S/cm at 5% Ta
 (about 8 orders above pristine) if the electrons survive, consistent with measurements on electron-doped TNO.
 Made in air, Ti vacancies remove most of them, but the remainder still puts Ta-doped TNO orders of magnitude above
-pristine made the same way. Design rule: a reducing (H2-containing) final anneal unlocks Ta's full effect.
+pristine made the same way. Design rule: a reducing (H2-containing) final anneal unlocks Ta's full effect; whether Ta helps much in air-made material is still model-dependent.
 
 ## 5. Limits
 - DFT+U values depend on U (checked for Ta), small k-mesh (2x1x2), one supercell size.

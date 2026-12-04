@@ -29,3 +29,27 @@ Thu Dec 03 01:40:37 start scf_TaTi_e_sc_nn35
 Thu Dec 03 05:04:52 done scf_TaTi_e_sc_nn35: !    total energy              =  -10837.90004106 Ry
 Thu Dec 03 05:04:52 skip scf_TaTi_e_sc_nn35 (done)
 Thu Dec 03 05:04:52 NN scf 35 COMPLETE
+Thu Dec 03 05:18:52 built relax_rutile.in
+Thu Dec 03 05:18:52 start relax_rutile
+Thu Dec 03 05:26:14 STOP: relax_rutile unfinished or failed, needs a look
+Thu Dec 03 05:27:01 skip relax_rutile (done)
+Thu Dec 03 05:27:01 COMP rutile COMPLETE
+Thu Dec 03 05:27:01 built scf_rutile.in
+Thu Dec 03 05:27:01 start scf_rutile
+Thu Dec 03 05:27:53 done scf_rutile: !    total energy              =    -534.18940196 Ry
+Thu Dec 03 05:27:53 skip scf_rutile (done)
+Thu Dec 03 05:27:53 COMP rutile scf COMPLETE
+Thu Dec 03 05:27:53 built relax_O2.in
+Thu Dec 03 05:27:53 start relax_O2
+Thu Dec 03 05:28:22 done relax_O2: !    total energy              =     -83.03921015 Ry
+Thu Dec 03 05:28:22 skip relax_O2 (done)
+Thu Dec 03 05:28:22 COMP O2 COMPLETE
+Thu Dec 03 05:29:25 skip relax_rutile (done)
+Thu Dec 03 05:29:25 COMP rutile COMPLETE
+Thu Dec 03 05:29:25 skip scf_rutile (done)
+Thu Dec 03 05:29:25 COMP rutile scf COMPLETE
+Thu Dec 03 05:29:25 skip relax_O2 (done)
+Thu Dec 03 05:29:25 COMP O2 COMPLETE
+Thu Dec 03 05:29:26 built relax_comp_C.in
+Thu Dec 03 05:29:26 start relax_comp_C
+Thu Dec 03 10:01:11 start relax_comp_C_r2

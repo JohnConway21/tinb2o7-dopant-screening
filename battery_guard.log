@@ -42,3 +42,4 @@ started isef.pipeline
 Sat Nov 28 23:03:52 EST 2026 battery 10%: requested clean stop of relax_Ta9_e_sc_seed9_rlx_r3.out (created Ta9_e_sc_seed9_rlx.EXIT)
 Sun Nov 29 02:33:07 EST 2026 on AC: auto-resuming relax_Ta9_e_sc_seed9_rlx_r3 as relax_Ta9_e_sc_seed9_rlx_r4
 started isef.pipeline
+Thu Dec  3 09:37:59 EST 2026 battery 10%: requested clean stop of relax_comp_C.out (created comp_C.EXIT)
