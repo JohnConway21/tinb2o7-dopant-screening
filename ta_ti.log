@@ -56,3 +56,14 @@ Thu Dec 03 10:01:11 start relax_comp_C_r2
 Fri Dec  4 10:55:45 EST 2026 relax_comp_C_r2 accepted by stop rule (dE -.00094072 Ry), requested clean stop
 Fri Dec  4 11:39:17 EST 2026 battery 7%: stopped comp.py controller so relax_comp_D does not start on battery; pw.x (C final force step, already accepted) left to exit via comp_C.EXIT; isef.resume restarts chain on AC
 Fri Dec  4 11:41:20 EST 2026 correction: stopping comp.py also ended pw.x (C final force step); C energy unaffected (accepted). No pw.x running.
+Fri Dec  4 13:04:47 EST 2026 on AC (7%, charging), Dev plugged in: restarting comp chain manually (relax_comp_D)
+Fri Dec 04 13:04:48 skip relax_rutile (done)
+Fri Dec 04 13:04:48 COMP rutile COMPLETE
+Fri Dec 04 13:04:48 skip scf_rutile (done)
+Fri Dec 04 13:04:48 COMP rutile scf COMPLETE
+Fri Dec 04 13:04:48 skip relax_O2 (done)
+Fri Dec 04 13:04:48 COMP O2 COMPLETE
+Fri Dec 04 13:08:49 skip relax_comp_C_r2 (done)
+Fri Dec 04 13:08:49 COMP C COMPLETE
+Fri Dec 04 13:08:49 built relax_comp_D.in
+Fri Dec 04 13:08:49 start relax_comp_D

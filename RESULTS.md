@@ -733,3 +733,8 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   the two-T model is reported as a pessimistic bound. The headline claim (Ta's electron is a free, mobile polaron; a reducing anneal unlocks the full effect)
   does not depend on this choice. Final numbers after relax_comp_D and vo.py.
 - Status: chain paused at 6% battery (no pw.x); isef.resume restarts relax_comp_D on AC.
+
+## 2026-12-04 13:10 — relax_comp_D started (charger connected)
+- Dev plugged in; chain restarted by hand (flag .resume_comp -> .resume_comp.done), comp.py waited for 12% then started relax_comp_D at 13:08.
+- Checked: 724 electrons (4 Ta on Ti, +4 vs pristine), 90 atoms, ortho-atomic U (Ti/Nb 5.2, Ta 3.1), 4 k-points, smearing 0.01 Ry. Same settings as C.
+- Same 1 mRy acceptance rule as C (accept_watch.sh covers relax_comp_D). vo.py waiter alive, starts after "COMP D COMPLETE".
