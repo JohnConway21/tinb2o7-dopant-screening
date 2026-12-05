@@ -910,3 +910,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-05 12:25 — scf_vo16 done (unrelaxed, O between Nb and Ti): E = -10252.49985856 Ry, 714 e, JOB DONE -> E_VO(0) raw 5.74 eV (0.24 eV below O12 Nb-Nb). scf_vo26 (Ti-Ti) started 12:23. Still unrelaxed screen values.
 
 ## 2026-12-05 12:27 — Project page published (private artifact): https://claude.ai/artifact/ALywAqZ5eZEvLnjSzDWxru, source site/index.html + figures. Marked pending for the O-vacancy relax; republish to the same URL when final.
+
+## 2026-12-05 12:46 — Input check: oxygen chemical potential vs NIST-JANAF (Shomate, Chase 1998)
+- Δμ_O(T, 1 atm) = ½[H(T)−H(0) − T S(T)] for O2 from the NIST Shomate fit (H(298)−H(0) = 8.683 kJ/mol) vs our Reuter–Scheffler table + linear extrapolation:
+  800 K −0.851 vs −0.850; 1000 K −1.100 vs −1.100; 1173 K −1.321 vs −1.316; 1373 K −1.582 vs −1.566; 1673 K −1.984 vs −1.941 eV.
+  Our values are within 0.005 eV at 900 C and 0.016 eV at 1100 C (0.04 eV at 1400 C): negligible against the 0.5 eV sensitivity band.
+- H2/H2O buffer: ΔfG(H2O, g) from NIST Shomate (H2O, H2, O2) = −182.9 kJ/mol at 1173 K (we used −176) and −171.6 at 1373 K.
+  Effect on Δμ_O at H2O/H2 = 1e-3: −3.91 vs our −3.84 eV (900 C), −4.16 vs −4.21 (1100 C). ≤ 0.07 eV; all Ta electrons are kept under H2 either way.
+- Decision: keep the code values (differences far below other uncertainties); this entry documents the check.
