@@ -815,3 +815,13 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   so the honest claim is "Ta removes the electronic bottleneck", not "Ta makes charging 1e6x faster". (3) Lithiation self-dopes TNO (7 orders, Griffith 2019):
   Ta acts as a permanent "pre-lithiation" level of electrons that is present even in the fully delithiated (charged-anode-empty) state.
 - Caveat: GITT D values already include some electronic limitation; a factor-of-few gain is in line with reported rate improvements of donor-doped TNO.
+
+## 2026-12-05 12:30 — Can Ta be put into TNO? Solubility evidence + the key recipe detail
+- US 9,806,338 B2 (UT-Battelle/ORNL): TiNb1.8Ta0.2O7 (Ta for 10 % of Nb, sol-gel, 700 C) is single-phase, XRD "assigned to TiNb2O7 with no impurity phase";
+  245 mAh/g at 1C, 88 % retention after 1000 cycles at 5C. Ti2Nb10-xTaxO29 (0 < x < 2) also made. Nominal TiNb(2-y)Ta(y)O7 for y up to 1.9 claimed.
+- Shannon radii (CN 6): Ta5+ 0.64 Å = Nb5+ 0.64 Å, Ti4+ 0.605 Å. Ta fits the TNO cation sites; Ti/Nb are already disordered over the same sites in TNO.
+- **Key distinction:** the patent's Ta-for-Nb is ISOVALENT (5+ for 5+) -> no extra electrons, and it performs "similar to TNO" (consistent with our picture).
+  Our donor is Ta-for-TI (5+ for 4+): the electrons come from the cation STOICHIOMETRY Ti(1-x)Ta(x)Nb2O7, not from a particular crystallographic site.
+  Recipe: replace TiO2 by Ta2O5 in the precursor mix (Ti:Ta:Nb = 1-x : x : 2), not Nb2O5 by Ta2O5.
+- Our DFT cell has Ta on a Ti-labelled site of the ordered model; with Ti/Nb disorder the same count of electrons results (one per Ta), and screening showed
+  the electron goes to host Nb/Ti either way (Ta spin share 0.085).
