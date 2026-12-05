@@ -781,3 +781,8 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - COMP D COMPLETE 09:36; scf_vo12 started 09:40. Checked: 89 atoms, 714 electrons (720 pristine - 6 for one O), ortho-atomic U, 4 k-points, smearing 0.01 Ry, nspin 1.
 - Site labels verified from the relaxed pristine geometry: O12 Nb(1.82)/Nb(2.06 Å), O16 Nb(1.79)/Ti(2.07), O26 Ti(1.75)/Ti(1.92). Then scf_vo16, scf_vo26, relax of the lowest.
 - accept_watch.sh extended to relax_vo* (same 1 mRy stop rule), before the O-vacancy relax starts.
+
+## 2026-12-05 10:00 — Design map figure (figures/fig_design_map.png, make_design_map.py)
+- Predicted sigma of Ta-doped TNO vs anneal pO2 at 900 C, x = 0.01/0.05/0.10, with the full sensitivity band for x = 0.05.
+- Reading: the whole band lies >= 3.5 orders above air-made pristine at every pO2; Ta electrons are fully kept below pO2 ~1e-12 atm (median) and mostly kept in Ar.
+  Pristine under reducing conditions (O-vacancy electrons) is added once vo.py gives E_VO.
