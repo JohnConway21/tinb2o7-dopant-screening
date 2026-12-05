@@ -55,8 +55,7 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
   The vacancy takes the 4 donated electrons, which are then lost for conduction.
 - **Final (both cells relaxed, same stop rule):** dE(dmu_O = 0) = −5.29 eV raw (−4.83 with polaron gain, −6.19 with O2 correction).
   Ta electrons are fully safe only below dmu_O ≈ −2.4 to −3.1 eV (H2-containing anneal). In air or Ar part of them is compensated.
-- Experiment agrees in direction: air-made W-doped TNO reaches only ~1e-5 S/cm (Cui 2023) although uncompensated
-  W would give ~0.1 S/cm by our numbers; H2-reduced or vacuum-annealed TNO rises by 8–10 orders (Voskanyan 2022; Inada 2019).
+- Experiment agrees in direction: H2-reduced or vacuum-annealed TNO rises by 8–10 orders (Voskanyan 2022; Inada 2019).
   Same known behaviour as Nb-doped TiO2 (conductive only when grown reducing).
 
 - Compensation is partial (4 electrons per vacancy). At 5 % Ta made in air (900 °C) 0.3–8 % of the electrons survive → 3e-4–8e-3 S/cm;
@@ -71,7 +70,8 @@ one temperature (everything frozen at the 900 °C anneal), or two temperatures (
 - **Sanity check passed:** the two-temperature model gives air-made pristine TNO 3e-10–6e-9 S/cm; the measured value is ~1e-9 S/cm.
   Schottky-type check (dE_Ti + 2E_VO = +6.7 eV) is positive, as it must be.
 - **Made in air or Ar:** Ta-doped (5 %) is 500× to 2,000,000× more conductive than pristine made the same way, in all four model variants.
-  Matches air-made donor-doped TNO (W: 1.1e-5 vs 1e-9 S/cm, Cui 2023) and Dong 2025 (Ta-TNO, conductivity improved, measured).
+  Agrees with Dong 2025 (Ta-doped TNO, conductivity improved, measured).
+  Side note, not used as support: air-made W-doped TNO measured 1.1e-5 vs 1e-9 S/cm (Cui 2023), but its formula W0.06Ti0.91Nb2O7 is charge-balanced by built-in Ti vacancies and our screening finds W electrons trapped on W, so the origin of that gain is unclear.
 - **After a strong H2 anneal:** pristine itself becomes conductive by losing oxygen (13 S/cm measured, Voskanyan 2022). Ta's electrons all survive, but
   how much they add on top depends on the relaxed O-vacancy energy. **[PENDING]**
 
@@ -105,7 +105,7 @@ Ta⁵⁺ replacing Ti⁴⁺ is the only screened dopant whose extra electron goe
 Ta does not hold it (binding < 10 meV), and the trap depth and hop barrier are unchanged. Missing-Ti defects formed during synthesis eat part of
 these electrons. The remainder still makes Ta-doped TNO 500× to 2,000,000× more conductive than pristine TNO made the same way in air or argon,
 which is enough to remove the electronic bottleneck for lithium uptake. The prediction is robust to every uncertain input we varied and agrees with
-three independent experiments (Griffith 2019, Cui 2023, Dong 2025). Design rules: (1) replace Ti, not Nb; (2) 1–2 % Ta is enough;
+three independent experiments (Griffith 2019 and Voskanyan 2022 for electron mobility at known electron count; Dong 2025 for Ta raising the conductivity). Design rules: (1) replace Ti, not Nb; (2) 1–2 % Ta is enough;
 (3) calcine in argon (or another inert gas) rather than air: the missing-Ti defects form during the long high-temperature step, and fewer form without oxygen.
 
 ## 5. Limits
@@ -122,7 +122,7 @@ three independent experiments (Griffith 2019, Cui 2023, Dong 2025). Design rules
 ## References
 - Griffith et al., J. Am. Chem. Soc. 141, 16706 (2019): ionic and electronic conduction in TiNb2O7; Li0.25TiNb2O7 conductivity; DFT+U polaron 0.101 eV.
 - Voskanyan et al., Chem. Mater. (2022), "Vacancy control in TiNb2O7": H2-reduced TNO 13.3 S/cm; TGA in Ar.
-- Cui et al., Rare Metals 42, 3364 (2023): W-doped TNO 1.1e-5 S/cm vs 1e-9 S/cm pure.
+- Cui et al., Rare Metals 42, 3364 (2023): W0.06Ti0.91Nb2O7 1.1e-5 S/cm vs 1e-9 S/cm pure (side note only; see 3.6).
 - Dong et al., Rare Metals 44, 9822 (2025), doi 10.1007/s12598-025-03559-6: Ta-doped TNO, improved conductivity, 85 % retention after 1500 cycles at 10C.
 - Reuter & Scheffler, Phys. Rev. B 65, 035406 (2001): oxygen chemical potential.
 - Wang, Maxisch, Ceder, Phys. Rev. B 73, 195107 (2006): O2 overbinding correction.

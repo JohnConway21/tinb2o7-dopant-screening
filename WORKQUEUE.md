@@ -20,4 +20,4 @@
 - [x] Report consistency pass: numbers traced (NN 8 meV, Inada, gains 520x-2.1e6x), stale lines fixed, 3.10 testing added
 - [x] Alternatives: no F-TNO literature; anion donors untested (future work); compensation is dopant-independent
 - [x] Why Ta: 5d level above host Nb 4d band; Mo/W 6+ levels pulled down; extra Nb trapped by local charge (report 3.2)
-- [ ] Compare our predicted sigma for W-doped (if W electrons were free) vs Cui 2023 — consistency of the compensation picture for W too
+- [x] W consistency: Cui 2023 composition charge-balanced + W electrons trapped -> removed as support (CORRECTION in RESULTS)

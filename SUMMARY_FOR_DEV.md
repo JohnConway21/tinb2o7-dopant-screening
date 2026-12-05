@@ -23,7 +23,7 @@ Swap a few titanium atoms for tantalum. Tantalum carries one more electron than 
 ## Does real-world data agree?
 Yes, in three independent ways:
 - Plain TiNb₂O₇ given extra electrons in other ways conducts at about the level we predict (Griffith 2019).
-- TiNb₂O₇ with a similar dopant made in air (tungsten) is about ten thousand times more conductive than plain (Cui 2023), the same pattern we predict.
+- Plain TiNb₂O₇ treated with hydrogen conducts at a level that fits our electron-mobility estimate, which, if anything, is too cautious (Voskanyan 2022).
 - A 2025 lab study measured that tantalum doping improves the conductivity of TiNb₂O₇ (Dong 2025).
 
 ## The recipe we predict works best

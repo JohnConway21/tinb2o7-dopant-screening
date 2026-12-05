@@ -22,7 +22,8 @@ Written 2026-12-05 by Claude as delegated researcher. Every objection a careful 
 ### 4. "Ti vacancies will eat all the Ta electrons, like in Nb-doped TiO2."
 - That is the catch, and we computed it rather than ignoring it. In air, missing-Ti defects are favoured and take part of the electrons. The part that survives
   (0.3–8 % at 5 % Ta) still gives 1e-4–1e-2 S/cm.
-- Experiment agrees: air-made W-doped TNO reaches 1.1e-5 S/cm vs 1e-9 for pure TNO (Cui 2023), and Ta-doped TNO is measured more conductive (Dong 2025).
+- Experiment agrees: Ta-doped TNO is measured more conductive than pristine (Dong 2025). (Air-made W-doped TNO is also ~1e4× above pristine, Cui 2023, but that
+  composition is charge-balanced by design and W traps its electrons in our screening, so we do not count it as support.)
 - We assume equilibrium at 900 °C. Cation vacancies are slow to form, so real compensation is likely smaller: equilibrium is the worst case.
 
 ### 5. "Pristine TNO becomes conductive in H2 anyway (Voskanyan 2022). Why bother with Ta?"

@@ -896,3 +896,13 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   * Extra Nb on a Ti site: its 4d level equals the host's, plus the local +1 charge of Nb5+ on a Ti4+ site attracts the electron -> trapped (0.66).
   * Same trend is known in TiO2-based conductors: Ta and Nb are effective n-type dopants there because Ti 3d is the lower band.
 - So the dopant rule is "pentavalent with a d level above the host band": Ta is the natural choice for a Nb-based host. This explains the screening result physically.
+
+## 2026-12-05 12:15 — CORRECTION: Cui 2023 (W-doped TNO) removed as supporting evidence
+- Cui's composition W0.06Ti0.91Nb2O7 is charge-balanced by built-in Ti vacancies (0.06x6 + 0.91x4 + 2x5 = 14.00), so nominally it has NO free donor electrons;
+  and our own screening finds W electrons trapped on W (share 0.54-0.73). Its 1e4x gain over pristine therefore does not test our partial-compensation picture
+  (origin unclear: O loss during synthesis, deviation from nominal composition, or W-related states). Earlier entries (2026-12-03, 12-04 11:55) used it as support;
+  that was not justified.
+- The three independent experiments now cited: Griffith 2019 (Li0.25TiNb2O7 conductivity at known electron count, matches our mobility), Voskanyan 2022
+  (H2-reduced TNO, our mobility is conservative), Dong 2025 (Ta doping raises TNO conductivity, measured). Cui kept as a side note with the caveat.
+  Updated REPORT_DRAFT (3.5, 3.6, conclusion, refs), WEAK_POINTS, SUMMARY_FOR_DEV. Conclusions unchanged; the air-case support is now the model's
+  reproduction of air-made pristine (1e-9) plus Dong 2025.
