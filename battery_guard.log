@@ -44,3 +44,8 @@ Sun Nov 29 02:33:07 EST 2026 on AC: auto-resuming relax_Ta9_e_sc_seed9_rlx_r3 as
 started isef.pipeline
 Thu Dec  3 09:37:59 EST 2026 battery 10%: requested clean stop of relax_comp_C.out (created comp_C.EXIT)
 Fri Dec  4 11:22:15 EST 2026 battery 10%: requested clean stop of relax_comp_C_r2.out (created comp_C.EXIT)
+Fri Dec  4 21:13:06 EST 2026 battery 10%: requested clean stop of relax_comp_D.out (created comp_D.EXIT)
+Fri Dec  4 21:36:07 EST 2026 battery 4%: saving relax_comp_D.out
+saved 90 atoms to relax_comp_D_last_positions.txt
+last energy: !    total energy              =  -12468.39207876 Ry
+last force: Total force =     0.190607     Total SCF correction =     0.000263
