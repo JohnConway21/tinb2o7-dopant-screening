@@ -82,3 +82,8 @@ Sat Dec 05 12:23:09 done scf_vo16: !    total energy              =  -10252.4998
 Sat Dec 05 12:23:09 skip scf_vo16 (done)
 Sat Dec 05 12:23:09 built scf_vo26.in
 Sat Dec 05 12:23:11 start scf_vo26
+Sat Dec 05 13:56:18 done scf_vo26: !    total energy              =  -10252.54341779 Ry
+Sat Dec 05 13:56:18 skip scf_vo26 (done)
+Sat Dec 05 13:56:19 VO screen: O12 -10252.481978, O16 -10252.499859, O26 -10252.543418 -> relax O26
+Sat Dec 05 13:56:19 built relax_vo26.in
+Sat Dec 05 13:56:20 start relax_vo26

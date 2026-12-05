@@ -942,3 +942,15 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Reading: for micron particles, cooling in air keeps 20-100 % (much better than the 900 C bound); cooling in Ar keeps essentially all.
   Nanoparticles (good for rate) freeze lower and lose more in air: for nano-TNO, Ar cooling matters most. Fast cooling raises T_f and helps in either gas.
 - Proxy diffusion coefficient (rutile, Nb tracer) carries a factor ~10 uncertainty -> T_f shifts by ~50-80 C; the qualitative ranking (Ar > fast air > slow air, big > small) is robust.
+
+## 2026-12-05 14:00 — O-vacancy screen complete: Ti-Ti bridging O (O26) is the easiest; relax_vo26 started 13:56
+- Unrelaxed E_VO(0) raw: O12 (Nb-Nb) 5.98, O16 (Nb-Ti) 5.74, **O26 (Ti-Ti) 5.14 eV** (scf_vo26 E = -10252.54341779 Ry, 714 e, JOB DONE). relax_vo26 started 13:56 (same 1 mRy stop rule).
+- With O26 (still unrelaxed, upper bound): Schottky check +5.0 eV (passes).
+  * Two-temperature model (V_O refills to 900 K): pristine air-made 1e-8 - 2e-7 S/cm (measured ~1e-9: model ~10-200x high); Ta 5 % 3e-4 - 8e-3 -> gain 2.5e4 - 6e4 in air/Ar.
+  * One-temperature model: pristine air-made 4e-6 - 4e-5 S/cm, i.e. 1e3-1e4x above the measured insulator -> this variant FAILS the reality check and is discarded.
+    (Even there, Ta gain is 50-380x in air/Ar.)
+  * H2 900 C: pristine 2e-4 - 0.1 S/cm (model) vs 13 S/cm measured; Ta adds x1.4-x400. Strong-reduction limit of the point-defect model (shear structures) as noted.
+- The relaxed O26 energy will be lower -> pristine values rise. If the two-T model then overshoots the measured 1e-9 for air-made pristine, the V_O quench temperature
+  (900 K assumed) is too high: O diffusion is fast, so refilling continues lower. Plan: treat the quench T as the one parameter fixed by the measured pristine value,
+  then report the Ta gain at that calibration (stated as calibration, not prediction).
+- Report wording to change: lower bound of the air/Ar gain "500x" -> state per model: two-T (passes the pristine check) >= 2.5e4x; all variants >= 50x.
