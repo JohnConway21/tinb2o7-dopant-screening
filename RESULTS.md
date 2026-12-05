@@ -980,3 +980,9 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Host d occupation gain D - P: Nb +0.94 e over 18 sites (max +0.11 per site), Ti +0.16 e over 5 sites. The rest of the 4 e is in O-hybridized band states that
   the ortho-atomic d projectors only partly capture (delocalized, nspin 1, as intended for cell D).
 - (Ta vs the Ti it replaced, +0.8 per site, is NOT an electron count: different elements have different covalent baselines; the ionized-cell Ta is the correct baseline.)
+
+## 2026-12-05 15:25 — Input check: polaron attempt frequency vs TNO Raman modes
+- Our nu = 13 THz (= 434 cm-1, two-parabola model of our own polaron distortion).
+- Measured TNO Raman bands (MRS Fall 2024 abstract CH04.15.02, provisional): 538 and 647 cm-1 (TiO6 corner/edge sharing) = 16.1 and 19.4 THz; 884 and 998 cm-1 (NbO6) = 26.5 and 29.9 THz.
+- Our effective frequency lies just below the metal-oxygen stretching region, as expected for an effective polaron frequency that also includes softer modes.
+  Using the stretching modes instead would raise nu (and mobility) by x1.2-x2.3, inside the x3 mobility band of the sensitivity analysis and in the conservative direction.

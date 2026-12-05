@@ -30,3 +30,4 @@
 - [x] SUMMARY_FOR_DEV synced (recipe: hot calcination, Ar/fast cooling); ABSTRACT ok (re-sync after vo)
 - [ ] (optional, if Dev wants) presentation deck from the report: 8-10 slides
 - [x] Check: D-cell electrons not on Ta (Ta occ = ionized baseline 2.82); occ_check.py
+- [x] Input check: attempt frequency 13 THz vs Raman 16-30 THz -> consistent, conservative (RESULTS)
