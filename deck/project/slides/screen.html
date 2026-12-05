@@ -1,0 +1,16 @@
+<section id="screen" class="withfoot">
+<p class="eyebrow">Step 1 · Screening four donors</p>
+<h2>Only tantalum frees its electron</h2>
+<div class="cards">
+<div class="card pass rise" style="--i:0;"><p class="tag">Ta · pass</p><p class="num">0.085</p><p>of the spare electron stays on Ta</p></div>
+<div class="card rise" style="--i:1;"><p class="tag">W · fail</p><p class="num">0.54–0.73</p><p>stays on W</p></div>
+<div class="card rise" style="--i:2;"><p class="tag">Extra Nb · fail</p><p class="num">0.66</p><p>stays on Nb</p></div>
+<div class="card rise" style="--i:3;"><p class="tag">Mo · fail</p><p class="num">0.80</p><p>stays on Mo</p></div>
+</div>
+<div class="row" style="gap:64px;">
+<div class="col"><h3>Rule set before the runs</h3><p>Pass if less than 0.25 of the electron stays on the dopant. Ta passed at two Hubbard U values, two cutoffs and two starting states.</p></div>
+<div class="col"><h3>Why Ta</h3><p>An electron sits in the lowest empty d level. Ta 5d lies above the host’s Nb 4d band, so the electron leaves. Mo⁶⁺ and W⁶⁺ pull their levels below it and keep it.</p></div>
+</div>
+<p class="source">30-atom cells, DFT+U (Quantum ESPRESSO, PAW, ortho-atomic U)</p>
+<aside>We set the pass rule before seeing any result. Tantalum is the clear outlier. The physical reason is the energy of the empty d orbitals: tantalum’s are higher than niobium’s, so the electron prefers the host. Tungsten and molybdenum have a higher charge, which pulls their orbitals down and traps the electron.</aside>
+</section>

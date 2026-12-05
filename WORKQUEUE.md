@@ -28,6 +28,6 @@
 - [x] Cooling model: micron particles freeze ~1150-1300 C (air 20-100 % kept, Ar ~100 %); nano needs Ar cooling (cooling.py)
 - [x] PLAN.md: compute + writing schedule to Dec 25
 - [x] SUMMARY_FOR_DEV synced (recipe: hot calcination, Ar/fast cooling); ABSTRACT ok (re-sync after vo)
-- [ ] (optional, if Dev wants) presentation deck from the report: 8-10 slides
+- [x] Presentation deck (10 slides): https://claude.ai/artifact/S34cwbErsgcfSBNKDRNQ8Y (source deck/project); update after vo
 - [x] Check: D-cell electrons not on Ta (Ta occ = ionized baseline 2.82); occ_check.py
 - [x] Input check: attempt frequency 13 THz vs Raman 16-30 THz -> consistent, conservative (RESULTS)

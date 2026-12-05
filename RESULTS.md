@@ -990,3 +990,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-05 15:45 — Summary figure panel c: pristine bars now from the calibrated two-temperature model with the best computed O-vacancy energy (air = 1e-9 by construction, Ar ~6e-9-8e-9). Project page republished.
 
 ## 2026-12-05 16:28 — relax_vo26 resumed as relax_vo26_r2 at 16:26 on AC (restart_mode 'restart', 714 e, 89 atoms). Stop rule covers it (accept_watch relax_vo*).
+
+## 2026-12-05 17:09 — Presentation deck (10 slides, speaker notes) published as private artifact https://claude.ai/artifact/S34cwbErsgcfSBNKDRNQ8Y; source copied to deck/project. Numbers as in REPORT_DRAFT; update after relax_vo26.
