@@ -750,3 +750,8 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Since E(D) can only go lower, dE0 >= -5.63 eV raw (crossover dmu_O <= -2.6 (+pol) / -3.3 (+pol+O2) eV). These are bounds that keep moving in Ta's favour.
 - Dilute mass action at x = 0.05 with this bound: air 900 C 0.1-4 % of Ta electrons survive (sigma 1e-4 - 4e-3 S/cm); air 1100 C / Ar 900 C 2-40 %;
   5% H2 all survive (0.09 S/cm). Pristine air-made ~1e-9 S/cm. So the air case is already 5-6 orders above pristine and not yet final.
+
+## 2026-12-04 22:15 — relax_comp_D stopped cleanly at low battery (step 3), waiting for charge
+- Step 3: E(D) = -12468.39207876 Ry, force 0.068 (from 0.46 -> 0.19 -> 0.068). Another -0.21 eV vs step 2 -> dE0 >= -5.43 eV raw.
+- 21:13 battery_guard requested the clean stop (comp_D.EXIT); pw.x finished the step and wrote restart files, JOB DONE 21:51. Snapshot + last positions saved and pushed by the guard.
+- Charger reported "AC attached; not charging" at 1% (45 W adapter); charging resumed by 22:14. comp.py resumes as relax_comp_D_r2 (restart_mode) at >= 12%.
