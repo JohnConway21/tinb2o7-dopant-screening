@@ -4,9 +4,10 @@
 # to ~0.5 eV (corrections), so the remaining relaxation is negligible. Creates NAME.accepted (P.ok() then counts the step
 # as done) and prefix.EXIT (QE stops cleanly). The energy used is the last completed SCF ("!" line). Never deletes anything.
 # Runs every 5 min via launchd (isef.acceptwatch).
+# 2026-12-05: extended to relax_vo* (O-vacancy relax), same rule, set before that relax started.
 REPO=/Users/devb/isef_project/stage1_validation; cd $REPO || exit 0
 pgrep -x pw.x >/dev/null || exit 0
-run=$(ls -t relax_comp_[CD]*.out 2>/dev/null | head -1); [[ -z $run ]] && exit 0
+run=$(ls -t relax_comp_[CD]*.out(N) relax_vo*.out(N) 2>/dev/null | head -1); [[ -z $run ]] && exit 0
 name=${run%.out}; [[ -e $name.accepted ]] && exit 0
 grep -q "bfgs converged" $run && exit 0
 E=($(grep '^!' $run | awk '{print $5}')); n=${#E}

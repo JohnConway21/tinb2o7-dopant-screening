@@ -780,3 +780,4 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-05 09:45 — O-vacancy screen started (vo.py)
 - COMP D COMPLETE 09:36; scf_vo12 started 09:40. Checked: 89 atoms, 714 electrons (720 pristine - 6 for one O), ortho-atomic U, 4 k-points, smearing 0.01 Ry, nspin 1.
 - Site labels verified from the relaxed pristine geometry: O12 Nb(1.82)/Nb(2.06 Å), O16 Nb(1.79)/Ti(2.07), O26 Ti(1.75)/Ti(1.92). Then scf_vo16, scf_vo26, relax of the lowest.
+- accept_watch.sh extended to relax_vo* (same 1 mRy stop rule), before the O-vacancy relax starts.
