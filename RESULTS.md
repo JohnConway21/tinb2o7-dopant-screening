@@ -786,3 +786,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Predicted sigma of Ta-doped TNO vs anneal pO2 at 900 C, x = 0.01/0.05/0.10, with the full sensitivity band for x = 0.05.
 - Reading: the whole band lies >= 3.5 orders above air-made pristine at every pO2; Ta electrons are fully kept below pO2 ~1e-12 atm (median) and mostly kept in Ar.
   Pristine under reducing conditions (O-vacancy electrons) is added once vo.py gives E_VO.
+
+## 2026-12-05 10:30 — vo_analysis.py ready (computed E_VO -> Ta vs pristine, one-T and two-T, Schottky check). Tested only with a FAKE energy (code path check, no result).
