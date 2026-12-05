@@ -26,6 +26,9 @@ TiNb2O7 (TNO) is a fast-charging, safe Li-ion anode, but its electronic conducti
 Does the dopant's extra electron go to the host (good: free to conduct) or stay on the dopant (bad)?
 Share of the extra spin on the dopant: **Ta 0.085 (pass)**, W 0.54–0.73, extra Nb 0.66, Mo 0.80 (fail).
 Ta pass robust to U(Ta) 3.1→5.2, cutoff 240→480 Ry and starting state (0.080–0.086).
+**Why Ta:** an extra electron goes to the lowest empty d level. Ta 5d lies above the host's Nb 4d band (Ta2O5's gap, ~4.0 eV, is wider than Nb2O5's, ~3.4 eV, mostly
+from a higher conduction band), so the electron leaves Ta for the host. Mo⁶⁺/W⁶⁺ have higher charge, which pulls their d levels below the host band, and an
+extra Nb on a Ti site has the host's own level plus a local positive charge: both keep the electron. Rule: a pentavalent donor whose d level is above the host band.
 
 ### 3.3 Ta on Ti in the 90-atom cell (all computed)
 | Quantity | Pristine | Ta on Ti | Reading (bands set beforehand) |

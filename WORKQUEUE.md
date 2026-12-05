@@ -18,6 +18,6 @@
 - [x] Abstract: ABSTRACT.md (draft; update after vo)
 - [x] METHODS.md (settings table + derived quantities + scripts)
 - [x] Report consistency pass: numbers traced (NN 8 meV, Inada, gains 520x-2.1e6x), stale lines fixed, 3.10 testing added
-- [ ] Alternatives check: anion donors (F on O) or other cation donors in literature for TNO — is Ta still the best-justified choice? (backup plan)
-- [ ] Why does Ta release its electron but W/Mo/Nb don't? Physical explanation (5d vs 4d level positions, U, relaxation) for the report
+- [x] Alternatives: no F-TNO literature; anion donors untested (future work); compensation is dopant-independent
+- [x] Why Ta: 5d level above host Nb 4d band; Mo/W 6+ levels pulled down; extra Nb trapped by local charge (report 3.2)
 - [ ] Compare our predicted sigma for W-doped (if W electrons were free) vs Cui 2023 — consistency of the compensation picture for W too

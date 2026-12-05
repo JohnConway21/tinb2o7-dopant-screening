@@ -882,3 +882,17 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-05 11:45 — ABSTRACT.md drafted (all numbers from entries above; H2 statement pending vo relax).
 
 ## 2026-12-05 12:06 — Report consistency pass: all numbers in REPORT_DRAFT.md traced to RESULTS.md; fixed: screening atoms fixed (not relaxed), median/worst wording, O-vacancy status, calcination-in-Ar rule, shear/kinetics limits; added 3.10 (tests).
+
+## 2026-12-05 12:14 — Alternatives (anion donors) and the physical reason Ta works
+- Literature: no F-doped TNO study found (searched). Anion donors (F on O) were NOT screened by us: listed as future work.
+  Note: compensation by Ti vacancies is set by the electron count / oxygen chemical potential, not by the dopant's chemistry, so any donor (F included) faces the
+  same atmosphere dependence. What distinguishes donors is whether the electron goes to the host: Ta passes, W/Mo/extra Nb do not.
+- Why Ta and not the others (qualitative, consistent with the computed spin shares):
+  * An extra electron sits wherever the empty d level is LOWEST. Host conduction band = Nb 4d (and Ti 3d).
+  * Ta 5d lies HIGHER than Nb 4d (5d orbitals are more extended -> stronger antibonding with O; experimental gaps Ta2O5 ~4.0 eV vs Nb2O5 ~3.4 eV, mostly a higher
+    conduction band). So the electron leaves Ta for the host: shallow donor (share 0.085).
+  * Mo6+ and W6+ (for Mo/W on Ti: 2 extra electrons nominally; one in our neutral cell) have a higher ionic charge, which pulls their d levels DOWN below the host band:
+    the electron stays (Mo 0.80, W 0.54-0.73). W 5d is higher than Mo 4d, matching W's lower share (0.54-0.73 < 0.80).
+  * Extra Nb on a Ti site: its 4d level equals the host's, plus the local +1 charge of Nb5+ on a Ti4+ site attracts the electron -> trapped (0.66).
+  * Same trend is known in TiO2-based conductors: Ta and Nb are effective n-type dopants there because Ti 3d is the lower band.
+- So the dopant rule is "pentavalent with a d level above the host band": Ta is the natural choice for a Nb-based host. This explains the screening result physically.
