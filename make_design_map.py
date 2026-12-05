@@ -20,10 +20,11 @@ try:
     if ev:
         E_raw, site, final = ev; band = []
         for a_ti, a_vo in ((C.POL, -2 * 0.116), (C.POL - C.O2C, -2 * 0.116 + 0.68)):
-            band.append([M.sigma(M.solve2(0.0, T, 900, 10.0**l, C.dE0 + a_ti, E_raw + a_vo)[0]) for l in lp])
+            Tq = V.calibrate_Tq(E_raw + a_vo, C.dE0 + a_ti)   # O-vacancy quench T fixed by measured air-made pristine (1e-9 S/cm)
+            band.append([M.sigma(M.solve2(0.0, T, Tq, 10.0**l, C.dE0 + a_ti, E_raw + a_vo)[0]) for l in lp])
         lo, hi = np.minimum(*band), np.maximum(*band)
         ax.fill_between(lp, lo, hi, color="#eb6834", alpha=0.3, lw=0)
-        ax.plot(lp, np.sqrt(lo * hi), color="#eb6834", lw=2, label="pristine (model, O vacancies" + ("" if final else "; E_VO PRELIMINARY") + ")")
+        ax.plot(lp, np.sqrt(lo * hi), color="#eb6834", lw=2, label="pristine (model, O vacancies, calibrated to air value" + ("" if final else "; E_VO prelim.") + ")")
 except Exception as e: print("pristine line skipped:", e)
 for lab, p in (("air", 0.21), ("Ar", 1e-5), ("5% H2", C.p_H2(T))):
     ax.axvline(np.log10(p), color="0.6", lw=0.8, ls=":"); ax.text(np.log10(p) + 0.2, 2e-10, lab, fontsize=8, color="0.35")
