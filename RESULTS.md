@@ -878,3 +878,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   reduction (H2), but is the right picture at small delta (air, Ar at 900 C), where it reproduces the measured 1e-9 S/cm.
 - Consequence for the claims: air/Ar comparison stands; the H2 case is described from experiment (pristine 13 S/cm, Voskanyan) plus "Ta electrons all kept",
   and we do not claim a large Ta advantage after strong H2 reduction.
+
+## 2026-12-05 11:45 — ABSTRACT.md drafted (all numbers from entries above; H2 statement pending vo relax).

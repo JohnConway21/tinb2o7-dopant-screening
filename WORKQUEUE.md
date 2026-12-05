@@ -4,7 +4,7 @@
 - [x] Ta solubility: Ta in TNO single-phase (US9806338, Ta-for-Nb); recipe must replace Ti, not Nb (RESULTS 11:28)
 - [x] Synthesis recipe page: SYNTHESIS_RECIPE.md (masses, steps, falsifiable prediction table)
 - [x] Dong 2025: abstract via Crossref, Ta0.1-TNO conductivity improved experimentally (RESULTS 11:29)
-- [~] Final report: REPORT_DRAFT.md rewritten (3.6-3.9, conclusion, limits, refs) 13:15; finalize after vo; then publish shareable version
+- [~] Final report: REPORT_DRAFT.md rewritten (3.6-3.9, conclusion, limits, refs) 11:30; finalize after vo; then publish shareable version
 - [x] Summary figure: figures/fig_summary.png (screening, compensation vs atmosphere, same-treatment sigma); update panel c pristine + H2 after vo
 - [x] Polaron method cross-check: DFT+U and linear path both conservative (RESULTS 11:30)
 - [ ] After vo runs: vo_analysis final, design map with pristine line, report H2 section
@@ -15,3 +15,6 @@
 - [x] Testable fingerprints: Seebeck -400 to -1000 uV/K and Ea ~0.1 eV, added to recipe (fingerprints.py)
 - [x] final_analysis.sh regenerates all numbers + figures (vo_analysis.best_EVO feeds design map pristine band)
 - [ ] Publish a shareable version of the final report (artifact) once vo is final
+- [x] Abstract: ABSTRACT.md (draft; update after vo)
+- [ ] Methods/parameters table for reproducibility (all QE settings, cells, k-mesh, convergence, corrections) -> METHODS.md
+- [ ] Report consistency pass: every number in REPORT_DRAFT.md traced to a RESULTS.md entry; fix stale ones
