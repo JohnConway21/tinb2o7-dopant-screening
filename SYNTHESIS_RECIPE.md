@@ -24,7 +24,9 @@ That loss is exactly where the donor electrons come from, so the final anneal mu
 1. Dry the oxides (TiO2 anatase or rutile, Nb2O5, Ta2O5, ≥99.9 %) at 200 °C for 2 h, then weigh them.
 2. Ball-mill in ethanol for 6–12 h (ZrO2 media). Dry, then press into pellets.
 3. Calcine in air at 1100–1200 °C for 12–24 h. Regrind and repeat once. Check the XRD: it should be single-phase TNO (C2/m) with no Nb2O5, TiO2 or Ta2O5 peaks.
-4. **Split each batch into two halves for the fair comparison:**
+   *Kinetics note (RESULTS 2026-12-05 14:00): the missing-Ti defects are set during this long high-temperature step. A later short anneal at 900 °C only
+   reaches the outer ~0.3 µm of each particle. For the strongest effect, do step 3 in flowing Ar (variant 3b) rather than in air.*
+4. **Split each batch into two halves for the fair comparison** (plus, if possible, a third: step 3 done entirely in Ar):
    - (a) As made in air: cool in air.
    - (b) Final anneal in flowing Ar (or N2) at 900 °C for 4 h, then cool in Ar.
 5. Measure on dense pellets (≥90 % density, sputtered Au contacts): 4-probe DC conductivity at 25 °C, plus the colour (pristine is white; electron-doped TNO is blue/grey).

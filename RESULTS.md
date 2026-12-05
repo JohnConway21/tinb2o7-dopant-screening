@@ -841,3 +841,12 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   likely within ~5-20 % of NEB. Both effects push the true mobility up, i.e. our conductivity estimates are on the low side (consistent with Voskanyan's 13 S/cm being ~100x above our model).
 
 ## 2026-12-05 13:40 — Summary figure figures/fig_summary.png (make_summary_fig.py): (a) dopant share vs pre-set 0.25 rule, (b) fraction of Ta electrons kept vs dmu_O, (c) pristine vs 1 %/5 % Ta, air and Ar 900 C (Ta: sensitivity range; pristine Ar from preliminary E_VO).
+
+## 2026-12-05 14:00 — Kinetics: when are the Ti vacancies set? (order of magnitude)
+- Proxy for cation diffusion: 93Nb tracer in rutile, D = 4.7e-7 m2/s exp(-244 kJ/mol / RT) (Sheppard et al., J. Phys. Chem. B 2007; interstitialcy, compared with 44Ti self-diffusion).
+  Diffusion length sqrt(Dt): 900 C 4 h ~0.3 um; 1100 C 12 h ~3 um; 1200 C 24 h ~10 um (see printed values).
+- Reading: in a standard solid-state calcination (1100-1200 C, 12-24 h) cation defects equilibrate through micron-size particles; a later few-hour 900 C anneal
+  changes them only in the outer ~0.3 um. So the Ti-vacancy content is set at the CALCINATION temperature and atmosphere and frozen on cooling.
+- Consequences: (1) compensation should be evaluated at 1100-1200 C (fewer vacancies than at 900 C in the same gas: 3-47 % of Ta electrons kept in air at 1100 C
+  vs 0.3-8 % at 900 C) -> our 900 C air numbers are pessimistic. (2) To keep the most Ta electrons, do the high-temperature calcination itself in Ar/N2,
+  not only a final anneal. (3) TNO is not rutile; this is a proxy, factor-10 uncertainty in D changes lengths by ~3x, conclusion unchanged.

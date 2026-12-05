@@ -9,6 +9,6 @@
 - [x] Polaron method cross-check: DFT+U and linear path both conservative (RESULTS 13:05)
 - [ ] After vo runs: vo_analysis final, design map with pristine line, report H2 section
 - [x] Weak points & answers: WEAK_POINTS.md (10 objections)
-- [ ] Kinetics: are Ti vacancies really at equilibrium after a few-hour 900 C anneal? (cation diffusion in Nb/Ti oxides) -> equilibrium = worst case?
+- [x] Kinetics: V_Ti set at calcination T (cation diffusion ~um at 1100 C, 0.3 um at 900 C 4 h); calcine in Ar (RESULTS 14:00)
 - [ ] Ta-Ta interaction: relaxed 4-Ta cell 1.43 eV below 4x(1-Ta) -> clustering tendency? does it matter for 1-2 % Ta?
 - [ ] Plain-language one-page summary for Dev (what we found, why it matters, what's left)
