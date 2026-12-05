@@ -988,3 +988,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   Using the stretching modes instead would raise nu (and mobility) by x1.2-x2.3, inside the x3 mobility band of the sensitivity analysis and in the conservative direction.
 
 ## 2026-12-05 15:45 — Summary figure panel c: pristine bars now from the calibrated two-temperature model with the best computed O-vacancy energy (air = 1e-9 by construction, Ar ~6e-9-8e-9). Project page republished.
+
+## 2026-12-05 16:28 — relax_vo26 resumed as relax_vo26_r2 at 16:26 on AC (restart_mode 'restart', 714 e, 89 atoms). Stop rule covers it (accept_watch relax_vo*).
