@@ -825,3 +825,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   Recipe: replace TiO2 by Ta2O5 in the precursor mix (Ti:Ta:Nb = 1-x : x : 2), not Nb2O5 by Ta2O5.
 - Our DFT cell has Ta on a Ti-labelled site of the ordered model; with Ti/Nb disorder the same count of electrons results (one per Ta), and screening showed
   the electron goes to host Nb/Ti either way (Ta spin share 0.085).
+
+## 2026-12-05 12:55 — Dong et al. 2025 abstract obtained (Crossref)
+- Dong, Liu, Jiang, Liang, Chu, Ma, Sun, Xie, "A stable fast-charging TiNb2O7 anode material enabled by strong Ta-O bonds", Rare Metals 44, 9822 (2025), doi 10.1007/s12598-025-03559-6.
+- Abstract: Ta doping "improves the electrical conductivity, being successfully proved by experimental analyses", increases interlayer spacing, relieves volume strain
+  (in-situ XRD); optimum "Ta0.1-TNO": 85.12 % capacity retention after 1500 cycles at 10C. Substitution site / conductivity numbers not in the abstract (paywalled).
+- Relation to our work: independent experimental confirmation of the direction (Ta raises TNO conductivity). Their optimum x = 0.1 is set by cycling stability;
+  our conductivity-vs-capacity optimum is x ~ 0.01-0.02 for conduction alone. Our work supplies the mechanism (free small polaron, not bound to Ta) and the
+  synthesis-atmosphere condition (compensation by Ti vacancies), which the abstract does not address.
