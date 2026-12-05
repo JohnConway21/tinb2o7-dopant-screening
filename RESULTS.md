@@ -986,3 +986,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Measured TNO Raman bands (MRS Fall 2024 abstract CH04.15.02, provisional): 538 and 647 cm-1 (TiO6 corner/edge sharing) = 16.1 and 19.4 THz; 884 and 998 cm-1 (NbO6) = 26.5 and 29.9 THz.
 - Our effective frequency lies just below the metal-oxygen stretching region, as expected for an effective polaron frequency that also includes softer modes.
   Using the stretching modes instead would raise nu (and mobility) by x1.2-x2.3, inside the x3 mobility band of the sensitivity analysis and in the conservative direction.
+
+## 2026-12-05 15:45 — Summary figure panel c: pristine bars now from the calibrated two-temperature model with the best computed O-vacancy energy (air = 1e-9 by construction, Ar ~6e-9-8e-9). Project page republished.

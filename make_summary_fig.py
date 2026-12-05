@@ -28,7 +28,14 @@ POLS = (0.0, 4*0.101, 4*0.116, 4*0.135); O2CS = (0.0, 1.36); MUS = (1.6e-3/3, 1.
 def ta(x, p):
     m = C.mu(1173, p); s = [C.surviving(C.dE0 + a - o + dd - 2*m, x=x) * x * 7.32e21 * 1.602e-19 * mu for a, o, mu, dd in itertools.product(POLS, O2CS, MUS, DS)]
     return min(s), float(np.median(s)), max(s)
-groups = [("air, 900 °C", 0.21, (3.3e-10, 1e-9, 6.2e-9)), ("Ar, 900 °C", 1e-5, (1.7e-9, 1e-8, 3.2e-8))]   # pristine: measured 1e-9 (air); model range (two-T, prelim. E_VO)
+# pristine: calibrated two-temperature model (vo_analysis.calibrate_Tq) with the best computed O-vacancy energy; air fixed at the measured 1e-9 by construction
+import vo_analysis as V, defect_model as M
+def pristine(p):
+    E_raw = V.best_EVO()[0]; vals = []
+    for a_ti, a_vo in ((C.POL, -2*0.116), (C.POL - C.O2C, -2*0.116 + 0.68)):
+        Tq = V.calibrate_Tq(E_raw + a_vo, C.dE0 + a_ti); vals.append(M.sigma(M.solve2(0.0, 1173, Tq, p, C.dE0 + a_ti, E_raw + a_vo)[0]))
+    return min(vals), float(np.sqrt(min(vals) * max(vals))), max(vals)
+groups = [("air, 900 °C", 0.21, pristine(0.21)), ("Ar, 900 °C", 1e-5, pristine(1e-5))]
 for g, (gl, p, pr) in enumerate(groups):
     vals = [("pristine", pr, ORANGE), ("1 % Ta", ta(0.01, p), BLUE), ("5 % Ta", ta(0.05, p), "#1c5cab")]
     for k, (lab, (lo, med, hi), col) in enumerate(vals):
@@ -37,6 +44,6 @@ for g, (gl, p, pr) in enumerate(groups):
         ax[2].errorbar(xpos, med, yerr=[[med - lo], [hi - med]], color=INK, lw=1, capsize=3)
 ax[2].set_yscale("log"); ax[2].set_ylim(1e-11, 10); ax[2].set_xticks([1, 4.6], [g[0] for g in groups]); ax[2].set_ylabel("conductivity at 25 °C (S/cm)")
 ax[2].set_title("c  Same synthesis, with and without Ta", loc="left", fontsize=9.5, color=INK); ax[2].legend(frameon=False, fontsize=7.5, loc="upper left", ncol=3, bbox_to_anchor=(0, 1.0))
-fig.text(0.995, 0.01, "bars: median; whiskers: range over all uncertain inputs (Ta) / model and measurement (pristine). H2 case pending (O-vacancy relax).",
+fig.text(0.995, 0.01, "bars: median; whiskers: range over all uncertain inputs (Ta) / both corrections (pristine; model calibrated to the measured air value). O-vacancy energy: easiest site, relax pending.",
          ha="right", fontsize=7, color=MUTED)
 fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig("figures/fig_summary.png", dpi=220); print("saved figures/fig_summary.png")
