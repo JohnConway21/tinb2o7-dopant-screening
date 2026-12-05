@@ -11,4 +11,4 @@
 - [x] Weak points & answers: WEAK_POINTS.md (10 objections)
 - [x] Kinetics: V_Ti set at calcination T (cation diffusion ~um at 1100 C, 0.3 um at 900 C 4 h); calcine in Ar (RESULTS 11:33)
 - [x] Ta-Ta interaction: 1.43 eV is reference (B unrelaxed with electron), not clustering; pol corr may double count, raw = cautious, covered by sensitivity
-- [ ] Plain-language one-page summary for Dev (what we found, why it matters, what's left)
+- [x] Plain-language summary: SUMMARY_FOR_DEV.md

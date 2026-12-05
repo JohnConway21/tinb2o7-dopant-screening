@@ -1,0 +1,39 @@
+# The project in plain words (updated 2026-12-05)
+
+## The problem
+TiNb₂O₇ is a promising battery anode: it charges fast and safely. But it barely conducts electricity: it is an electrical insulator.
+Electrons have to get in and out for the battery to work, so this slows it down.
+
+## The idea
+Swap a few titanium atoms for tantalum. Tantalum carries one more electron than titanium, so each swap adds one spare electron that can carry current.
+
+## What we found (by simulating the atoms on this computer)
+1. **Tantalum is the only one of four candidates that works.** With tungsten, molybdenum or extra niobium, the spare electron stays stuck on the dopant atom.
+   With tantalum it moves into the crystal and is free to carry current.
+2. **The freed electron moves just as easily as in plain TiNb₂O₇.** Tantalum does not slow it down or hold onto it.
+3. **The catch:** when the material is made by heating in air, some titanium atoms go missing, and each gap eats four of the spare electrons.
+   We calculated how many survive. In air, a few percent survive. In argon gas, many more. In hydrogen, all of them.
+4. **Even so, tantalum wins by a huge margin.** Made the same way, tantalum-doped TiNb₂O₇ conducts roughly a thousand to a million times better than plain.
+   This holds even when every uncertain assumption is pushed to its worst case.
+5. **A little is enough.** Because the gaps eat electrons, adding more tantalum helps less and less, while each extra bit costs a little battery capacity.
+   The sweet spot is about 1–2 % of the titanium replaced. That costs less than 2 % of capacity.
+6. **It helps charging speed, within limits.** With tantalum, electrons are no longer the slow part. Lithium ions become the limit,
+   so charging gets faster at the start (somewhere between 1.5× and a few hundred times, depending on lab data), not a million times faster.
+
+## Does real-world data agree?
+Yes, in three independent ways:
+- Plain TiNb₂O₇ given extra electrons in other ways conducts at about the level we predict (Griffith 2019).
+- TiNb₂O₇ with a similar dopant made in air (tungsten) is about ten thousand times more conductive than plain (Cui 2023), the same pattern we predict.
+- A 2025 lab study measured that tantalum doping improves the conductivity of TiNb₂O₇ (Dong 2025).
+
+## The recipe we predict works best
+Replace titanium (not niobium) with tantalum, at about 1–2 %, and do the high-temperature heating in argon instead of air.
+The exact powder amounts and steps are in SYNTHESIS_RECIPE.md.
+
+## What's still running
+One last simulation: how easily plain TiNb₂O₇ loses oxygen. That settles how plain TiNb₂O₇ behaves in hydrogen, where it starts to conduct on its own.
+The air and argon conclusions above no longer depend on it.
+
+## Honest limits
+These are computer predictions, not lab measurements. The model simplifies some things (one crystal arrangement, a medium-size simulation box).
+WEAK_POINTS.md lists every objection we could think of, with our answer to each.
