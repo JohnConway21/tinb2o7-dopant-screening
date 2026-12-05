@@ -27,5 +27,5 @@
 - [~] V-on-Ti screen: inputs ready (screen_V_Ti.in, _rho640.in), prediction stated (deep); run after VO COMPLETE
 - [x] Cooling model: micron particles freeze ~1150-1300 C (air 20-100 % kept, Ar ~100 %); nano needs Ar cooling (cooling.py)
 - [x] PLAN.md: compute + writing schedule to Dec 25
-- [ ] Keep ABSTRACT/SUMMARY_FOR_DEV in sync with latest results (calcination/cooling insight, calibrated range)
+- [x] SUMMARY_FOR_DEV synced (recipe: hot calcination, Ar/fast cooling); ABSTRACT ok (re-sync after vo)
 - [ ] (optional, if Dev wants) presentation deck from the report: 8-10 slides

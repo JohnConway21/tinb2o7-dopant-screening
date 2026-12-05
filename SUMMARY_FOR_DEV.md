@@ -27,11 +27,12 @@ Yes, in three independent ways:
 - A 2025 lab study measured that tantalum doping improves the conductivity of TiNb₂O₇ (Dong 2025).
 
 ## The recipe we predict works best
-Replace titanium (not niobium) with tantalum, at about 1–2 %, and do the high-temperature heating in argon instead of air.
+Replace titanium (not niobium) with tantalum, at about 1–2 %. Heat it hot (the usual 1200–1350 °C) and let it cool in argon, or cool it quickly.
+The missing-titanium gaps that eat electrons mostly form while the material is hot and cooling slowly in air, so this keeps most of tantalum's electrons.
 The exact powder amounts and steps are in SYNTHESIS_RECIPE.md.
 
 ## What's still running
-One last simulation: how easily plain TiNb₂O₇ loses oxygen. That settles how plain TiNb₂O₇ behaves in hydrogen, where it starts to conduct on its own.
+One last simulation: the fine-tuned version of how easily plain TiNb₂O₇ loses oxygen (the rough version is done and already fits real data). That settles how plain TiNb₂O₇ behaves in hydrogen, where it starts to conduct on its own.
 The air and argon conclusions above no longer depend on it.
 
 ## Honest limits
