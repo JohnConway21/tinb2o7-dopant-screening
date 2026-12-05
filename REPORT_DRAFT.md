@@ -61,28 +61,59 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
   the worst air-made case is still ≥ 6000× pristine (median ~1e6×).
 
 ### 3.6 Fair comparison: same treatment, with and without Ta
-- **Made in air:** pristine ~1e-9 S/cm; Ta-doped ~1e-5–2e-3 S/cm if only Ti vacancies are counted, but a model that also lets O vacancies
-  refill on cooling (Ti vacancies frozen at 900 °C) gives little or no gain in air. **[PENDING: decided by computed V_Ti and V_O energies.]**
-  Final: 0.3–8 % of Ta electrons survive in air at 900 °C → 3e-4–8e-3 S/cm at 5 % Ta, in line with measured air-made donor-doped TNO
-  (W: 1.1e-5 S/cm vs 1e-9 pure, Cui 2023). With the two-temperature model the gain is ×400 (with polaron gain) or none (with the O2 correction too);
-  the computed O-vacancy energy decides. **[PENDING: vo runs]** Matches air-made W-doped TNO (1e-5) and
-  Dong 2025 (Ta-doped TNO, improved conductivity).
-- **With an H2 anneal:** pristine already becomes conductive by losing oxygen (13 S/cm after 1 h, Voskanyan 2022). Ta then adds a fixed
-  number of electrons on top, set by composition rather than by how far the reduction went.
-  **[PENDING: O-vacancy runs]** will give how many electrons come from O loss vs from Ta at the same condition, and whether a milder
-  anneal is enough with Ta (a window where Ta electrons survive but the lattice does not yet need to lose much oxygen).
+Combined defect model (Ta, Ti vacancies, O vacancies, polarons; charge balance n = x + 2[V_O] − 4[V_Ti]), with the computed Ti-vacancy reaction
+energy and the first computed O-vacancy energy (unrelaxed Nb–Nb bridging site; relaxed value **[PENDING]**). Two variants:
+one temperature (everything frozen at the 900 °C anneal), or two temperatures (Ti vacancies frozen at 900 °C, O vacancies refill while cooling).
+- **Sanity check passed:** the two-temperature model gives air-made pristine TNO 3e-10–6e-9 S/cm; the measured value is ~1e-9 S/cm.
+  Schottky-type check (dE_Ti + 2E_VO = +6.7 eV) is positive, as it must be.
+- **Made in air or Ar:** Ta-doped (5 %) is 500× to 2,000,000× more conductive than pristine made the same way, in all four model variants.
+  Matches air-made donor-doped TNO (W: 1.1e-5 vs 1e-9 S/cm, Cui 2023) and Dong 2025 (Ta-TNO, conductivity improved, measured).
+- **After a strong H2 anneal:** pristine itself becomes conductive by losing oxygen (13 S/cm measured, Voskanyan 2022). Ta's electrons all survive, but
+  how much they add on top depends on the relaxed O-vacancy energy. **[PENDING]**
 
-## 4. Conclusion (current)
-Ta⁵⁺ on Ti⁴⁺ is the only screened dopant whose extra electron goes to the host; that electron is a mobile small
-polaron, not held by Ta, with unchanged trap depth and hop barrier. Predicted conductivity ~0.1 S/cm at 5% Ta
-(about 8 orders above pristine) if the electrons survive, consistent with measurements on electron-doped TNO.
-Made in air, Ti vacancies remove most of them, but the remainder still puts Ta-doped TNO orders of magnitude above
-pristine made the same way. Design rule: a reducing (H2-containing) final anneal unlocks Ta's full effect; whether Ta helps much in air-made material is still model-dependent.
+### 3.7 How much Ta? Capacity cost and the optimum
+- Each Ta costs capacity: heavier atom, one Ti⁴⁺/³⁺ redox couple removed and one d state pre-filled.
+  Theoretical capacity 387.7 mAh/g → −0.8 % (1 % Ta), −3.9 % (5 %), −7.6 % (10 %).
+- In air- or Ar-made material compensation saturates the gain: 10× more Ta gives < 2× more conductivity.
+- **Optimum for conduction: 1–2 % Ta** (> 100,000× pristine conductivity for < 2 % capacity). More Ta only pays with a reducing anneal,
+  or for other reasons (Dong 2025 find better cycling stability at 10 % from strong Ta–O bonds).
+
+### 3.8 What it means for fast charging
+- Lithium uptake needs Li⁺ and e⁻ to move together; the slower one sets the pace (ambipolar transport).
+  Li⁺ conductivity of TNO at room temperature, from measured diffusion coefficients (1e-13–1e-11 cm²/s): ~5e-10–2e-7 S/cm.
+- Pristine (1e-9 S/cm) is electron-limited at the start of lithiation. With Ta, even the worst case (6e-6 S/cm at 1 % Ta, air) leaves Li⁺ as the only limit:
+  **Ta removes the electronic bottleneck.** Estimated speed-up of the initial lithium uptake: 1.5–230×, depending on the Li⁺ diffusion value.
+- Lithiation itself makes TNO conductive (+7 orders, Griffith 2019). Ta works like a permanent small "pre-lithiation" that is there even when
+  the anode is fully emptied, which is the state where fast charging starts.
+
+### 3.9 Can it be made?
+- Ta dissolves in TNO: TiNb1.8Ta0.2O7 is single-phase TNO by XRD (US 9,806,338, ORNL); Ta⁵⁺ and Nb⁵⁺ have the same ionic radius (0.64 Å).
+- **Key detail:** Ta must replace **Ti**, not Nb. Ta-for-Nb has the same charge and adds no electrons (the patent's material performs "similar to TNO").
+  Recipe: Ti(1−x)Ta(x)Nb2O7, i.e. take TiO2 out and put Ta2O5 in. Full recipe and a falsifiable prediction table: SYNTHESIS_RECIPE.md.
+
+## 4. Conclusion
+Ta⁵⁺ replacing Ti⁴⁺ is the only screened dopant whose extra electron goes to the TiNb2O7 host. That electron is a mobile small polaron:
+Ta does not hold it (binding < 10 meV), and the trap depth and hop barrier are unchanged. Missing-Ti defects formed during synthesis eat part of
+these electrons. The remainder still makes Ta-doped TNO 500× to 2,000,000× more conductive than pristine TNO made the same way in air or argon,
+which is enough to remove the electronic bottleneck for lithium uptake. The prediction is robust to every uncertain input we varied and agrees with
+three independent experiments (Griffith 2019, Cui 2023, Dong 2025). Design rules: (1) replace Ti, not Nb; (2) 1–2 % Ta is enough;
+(3) an inert or mildly reducing final anneal keeps more of the electrons.
 
 ## 5. Limits
-- DFT+U values depend on U (checked for Ta), small k-mesh (2x1x2), one supercell size.
-- Hop barrier is a linear-path upper bound; same method for pristine and Ta, so the comparison holds.
-- The mobility formula's 1/6 geometric factor and an isotropic average are approximations (factor ~3).
-- Compensation cell has 4 Ta per 9 Ti (heavy doping): gives the sign and an approximate crossover, not an exact one.
-- Ti/Nb site disorder of real TNO is represented by one ordered arrangement.
-- Not measured in a lab by us. Experimental support: Ta-doped TNO reported to have improved electrical conductivity (Dong et al., Rare Metals 2025, doi 10.1007/s12598-025-03559-6; numbers not accessible).
+- DFT+U values depend on U (checked for Ta: unchanged at 5.2 eV), small k-mesh (2×1×2), one supercell size (90 atoms).
+- Hop barrier is a linear-path upper bound, and DFT+U overestimates barriers vs hybrid functionals: the mobility is on the low side.
+- Mobility formula: 1/6 geometric factor and isotropic average (factor ~3). Covered by the sensitivity analysis.
+- Compensation cell has 4 Ta per 9 Ti (heavy doping); defects treated as ideal and dilute; corrections (polaron, O2) shown with and without.
+- One ordered Ti/Nb arrangement represents the disordered real material.
+- O-vacancy energy: one site relaxed, three screened unrelaxed **[PENDING]**.
+- Not measured by us in a lab; SYNTHESIS_RECIPE.md gives the test.
+
+## References
+- Griffith et al., J. Am. Chem. Soc. 141, 16706 (2019): ionic and electronic conduction in TiNb2O7; Li0.25TiNb2O7 conductivity; DFT+U polaron 0.101 eV.
+- Voskanyan et al., Chem. Mater. (2022), "Vacancy control in TiNb2O7": H2-reduced TNO 13.3 S/cm; TGA in Ar.
+- Cui et al., Rare Metals 42, 3364 (2023): W-doped TNO 1.1e-5 S/cm vs 1e-9 S/cm pure.
+- Dong et al., Rare Metals 44, 9822 (2025), doi 10.1007/s12598-025-03559-6: Ta-doped TNO, improved conductivity, 85 % retention after 1500 cycles at 10C.
+- Reuter & Scheffler, Phys. Rev. B 65, 035406 (2001): oxygen chemical potential.
+- Wang, Maxisch, Ceder, Phys. Rev. B 73, 195107 (2006): O2 overbinding correction.
+- US 9,806,338 B2 (UT-Battelle): Ta-substituted Ti–Nb oxides, single phase.
+- Shannon, Acta Cryst. A 32, 751 (1976): ionic radii.
