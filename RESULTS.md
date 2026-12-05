@@ -973,3 +973,10 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   U(V 3d) = 3.25 eV (common PBE+U value for V, e.g. Materials Project; choice stated beforehand), plus screen_V_Ti_rho640.in (ecutrho 640 Ry: the V PAW file suggests ~645 Ry).
 - Pseudopotential: V.pbe-spnl-kjpaw_psl.1.0.0.UPF (pslibrary 1.0.0, PAW, PBE, Z_val 13, A. Dal Corso 2018) from pseudopotentials.quantum-espresso.org, copied to pseudo/.
   Electron count: same as Ta (13 valence) -> 241.
+
+## 2026-12-05 15:06 — Check: in the relaxed 4-Ta cell D, the 4 extra electrons are not on Ta (occ_check.py, Hubbard Tr[ns])
+- Ta 5d occupation in D: 2.79-2.85 (4 sites). Ta in the ionized-donor cell relax_TaTi_ion_sc (tot_charge +1, no extra electron): 2.818.
+  So each Ta holds <= 0.03 e of the extra charge: the donated electrons left Ta, consistent with the 30-atom screen (share 0.085) and the 90-atom polaron runs.
+- Host d occupation gain D - P: Nb +0.94 e over 18 sites (max +0.11 per site), Ti +0.16 e over 5 sites. The rest of the 4 e is in O-hybridized band states that
+  the ortho-atomic d projectors only partly capture (delocalized, nspin 1, as intended for cell D).
+- (Ta vs the Ti it replaced, +0.8 per site, is NOT an electron count: different elements have different covalent baselines; the ionized-cell Ta is the correct baseline.)
