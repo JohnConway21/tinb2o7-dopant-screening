@@ -1,5 +1,5 @@
 # Report figures from computed numbers (RESULTS.md). Re-run after relax_comp_D finishes (compensation figure reads comp_analysis.py).
-import subprocess, re, numpy as np, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+import sys, subprocess, re, numpy as np, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "axes.spines.right": False})
 C1, C2, C3 = "#2b6cb0", "#c05621", "#718096"
 
@@ -22,7 +22,7 @@ ax.set_xlabel("extra electrons per formula unit (= Ta content x)"); ax.set_ylabe
 ax.legend(frameon=False, fontsize=8, loc="center right"); fig.tight_layout(); fig.savefig("figures/fig_sigma.png", dpi=200)
 
 # 3 compensation energy vs oxygen chemical potential
-out = subprocess.run(["python", "comp_analysis.py"], capture_output=True, text=True).stdout
+out = subprocess.run([sys.executable, "comp_analysis.py"], capture_output=True, text=True).stdout
 dE0 = float(re.search(r"dE\(dmu_O=0\): raw ([-+\d.]+)", out).group(1)); prelim = "PRELIMINARY" in out or "STILL RELAXING" in out
 mu_ = np.linspace(-4.5, 0, 100); fig, ax = plt.subplots(figsize=(5.4, 3.6))
 for add, lab, st in ((0.464, "with polaron correction", "-"), (0.464 - 1.36, "+ O$_2$ correction", "--")):

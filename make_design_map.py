@@ -12,7 +12,19 @@ for x, col in ((0.01, "#9bb8d3"), (0.05, "#2f6ea5"), (0.10, "#14365c")):
         lo.append(min(s)); med.append(np.median(s)); hi.append(max(s))
     if x == 0.05: ax.fill_between(lp, lo, hi, color=col, alpha=0.2, lw=0, label="x = 0.05: range over all uncertain inputs")
     ax.plot(lp, med, color=col, lw=2, label=f"Ta x = {x:.2f} (median)")
-ax.axhline(1e-9, color="#b5452f", ls="--", lw=1.3); ax.text(-25.5, 1.6e-9, "pristine, air-made (~1e-9 S/cm)", color="#b5452f", fontsize=8)
+ax.axhline(1e-9, color="#b5452f", ls="--", lw=1.0); ax.text(-25.5, 1.6e-9, "pristine, air-made, measured (~1e-9 S/cm)", color="#b5452f", fontsize=8)
+# pristine from the combined defect model (O vacancies refill on cooling to 900 K), with the computed E_VO (vo_analysis.best_EVO), both corrections
+try:
+    import vo_analysis as V, defect_model as M
+    ev = V.best_EVO()
+    if ev:
+        E_raw, site, final = ev; band = []
+        for a_ti, a_vo in ((C.POL, -2 * 0.116), (C.POL - C.O2C, -2 * 0.116 + 0.68)):
+            band.append([M.sigma(M.solve2(0.0, T, 900, 10.0**l, C.dE0 + a_ti, E_raw + a_vo)[0]) for l in lp])
+        lo, hi = np.minimum(*band), np.maximum(*band)
+        ax.fill_between(lp, lo, hi, color="#eb6834", alpha=0.3, lw=0)
+        ax.plot(lp, np.sqrt(lo * hi), color="#eb6834", lw=2, label="pristine (model, O vacancies" + ("" if final else "; E_VO PRELIMINARY") + ")")
+except Exception as e: print("pristine line skipped:", e)
 for lab, p in (("air", 0.21), ("Ar", 1e-5), ("5% H2", C.p_H2(T))):
     ax.axvline(np.log10(p), color="0.6", lw=0.8, ls=":"); ax.text(np.log10(p) + 0.2, 2e-10, lab, fontsize=8, color="0.35")
 ax.set_yscale("log"); ax.set_ylim(1e-10, 2); ax.set_xlabel("log10 pO2 during 900 °C anneal (atm)"); ax.set_ylabel("predicted σ at 298 K (S/cm)")

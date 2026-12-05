@@ -866,3 +866,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Temperature dependence for Ta-doped (frozen carriers): sigma T ~ exp(-Ea/kT), Ea ~ 0.11 eV (polaron hop): sigma(400 K)/sigma(298 K) ~ 2.1, sigma(200 K)/sigma(298 K) ~ 0.2.
   Pristine (no donors): carriers across the ~3 eV gap or from unknown defects -> much steeper (Ea ~ 1 eV or more). A ~0.1 eV activation energy in Ta-doped samples
   would confirm hopping polarons as the carriers.
+
+## 2026-12-05 11:37 — final_analysis.sh now regenerates everything; design map shows pristine (combined model, computed E_VO, prelim.): passes through measured 1e-9 S/cm in air, ≥1e5 below Ta-doped up to Ar; H2 end still too low vs 13 S/cm measured (unrelaxed E_VO). make_figures.py fixed to use the env python; fig_compensation now final (no PRELIMINARY).

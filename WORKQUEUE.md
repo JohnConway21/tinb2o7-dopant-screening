@@ -13,5 +13,5 @@
 - [x] Ta-Ta interaction: 1.43 eV is reference (B unrelaxed with electron), not clustering; pol corr may double count, raw = cautious, covered by sensitivity
 - [x] Plain-language summary: SUMMARY_FOR_DEV.md
 - [x] Testable fingerprints: Seebeck -400 to -1000 uV/K and Ea ~0.1 eV, added to recipe (fingerprints.py)
-- [ ] One-command regenerate-everything script after vo (vo_analysis -> RESULTS block, design map with pristine line, summary fig panel c, report tables)
+- [x] final_analysis.sh regenerates all numbers + figures (vo_analysis.best_EVO feeds design map pristine band)
 - [ ] Publish a shareable version of the final report (artifact) once vo is final
