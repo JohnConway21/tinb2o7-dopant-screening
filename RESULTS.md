@@ -796,3 +796,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Ta gain over pristine, air/Ar, all four model variants (one-T/two-T x +pol/+pol+O2): x500 to x2e6. **The air/inert-case conclusion no longer depends on the model choice.**
 - H2 case not yet reliable: predicted pristine 1e-4 - 7e-3 S/cm vs 13 S/cm measured, i.e. this unrelaxed E_VO is too high for strong reduction
   (relaxation, polaron localisation, vacancy clustering / Magneli-type shear at large delta). Wait for the relaxed value before quoting an H2 Ta gain.
+
+## 2026-12-05 11:45 — Capacity cost of Ta and the optimum Ta content (capacity.py)
+- Theoretical capacity (5 Li per f.u. pristine = 387.7 mAh/g). Each Ta removes one Ti4+/3+ couple and pre-fills one d state (Ta5+/4+ inactive in 1-3 V):
+  x = 0.01: -0.8 %, 0.02: -1.6 %, 0.05: -3.9 %, 0.10: -7.6 % (if Ta5+/4+ is active: -0.6/-1.2/-2.9/-5.6 %).
+- Conductivity in air-made material (sensitivity.py medians, 900 C): x = 0.01 6e-4, 0.05 1e-3, 0.10 1e-3 S/cm. Compensation saturates the gain:
+  10x more Ta gives < 2x more conductivity but 10x the capacity cost.
+- **Design conclusion: x ~ 0.01-0.02 Ta is the optimum for air/inert synthesis (>1e5x pristine conductivity for < 2 % capacity).**
+  Higher Ta only pays off with a reducing anneal (where all Ta electrons survive and sigma scales with x).
