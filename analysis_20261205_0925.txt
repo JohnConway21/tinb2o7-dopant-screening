@@ -1,0 +1,71 @@
+== comp_analysis 20261205_0925
+E(C) = -12284.73493355 Ry (converged, relax_comp_C_r2.out)
+E(D) = -12468.40128592 Ry (computed, relax_comp_D_r2.out)
+dE(dmu_O=0): raw -5.29 eV | +polaron -4.83 | +polaron +O2 corr -6.19
+  crossover dmu_O (raw): -2.65 eV   (electrons survive only below this)
+  crossover dmu_O (+polaron): -2.42 eV   (electrons survive only below this)
+  crossover dmu_O (+polaron+O2corr): -3.10 eV   (electrons survive only below this)
+  air, 900 C                       dmu_O = -1.40 eV -> dE = -2.50 raw, -2.04 +pol, -3.40 +pol+O2
+  air, 1100 C                      dmu_O = -1.66 eV -> dE = -1.98 raw, -1.51 +pol, -2.87 +pol+O2
+  Ar (pO2 1e-5 atm), 900 C         dmu_O = -1.90 eV -> dE = -1.50 raw, -1.03 +pol, -2.39 +pol+O2
+  5% H2/Ar (H2O/H2 1e-3), 900 C    dmu_O = -3.84 eV -> dE = +2.38 raw, +2.85 +pol, +1.49 +pol+O2
+Fraction of Ta electrons surviving (x = 0.05, frozen at the synthesis temperature) and sigma = n e mu (mu 1.6e-3 cm2/Vs):
+  air, 900 C                       +pol     survive 8.42e-02  sigma  7.9e-03 S/cm
+  air, 900 C                       +pol+O2  survive 2.98e-03  sigma  2.8e-04 S/cm
+  air, 1100 C                      +pol     survive 4.67e-01  sigma  4.4e-02 S/cm
+  air, 1100 C                      +pol+O2  survive 3.06e-02  sigma  2.9e-03 S/cm
+  Ar (pO2 1e-5 atm), 900 C         +pol     survive 7.40e-01  sigma  6.9e-02 S/cm
+  Ar (pO2 1e-5 atm), 900 C         +pol+O2  survive 3.55e-02  sigma  3.3e-03 S/cm
+  5% H2/Ar (H2O/H2 1e-3), 900 C    +pol     survive 1.00e+00  sigma  9.4e-02 S/cm
+  5% H2/Ar (H2O/H2 1e-3), 900 C    +pol+O2  survive 1.00e+00  sigma  9.4e-02 S/cm
+== defect_model
+E(C) = -12284.73493355 Ry (converged, relax_comp_C_r2.out)
+E(D) = -12468.40128592 Ry (computed, relax_comp_D_r2.out)
+dE(dmu_O=0): raw -5.29 eV | +polaron -4.83 | +polaron +O2 corr -6.19
+  crossover dmu_O (raw): -2.65 eV   (electrons survive only below this)
+  crossover dmu_O (+polaron): -2.42 eV   (electrons survive only below this)
+  crossover dmu_O (+polaron+O2corr): -3.10 eV   (electrons survive only below this)
+  air, 900 C                       dmu_O = -1.40 eV -> dE = -2.50 raw, -2.04 +pol, -3.40 +pol+O2
+  air, 1100 C                      dmu_O = -1.66 eV -> dE = -1.98 raw, -1.51 +pol, -2.87 +pol+O2
+  Ar (pO2 1e-5 atm), 900 C         dmu_O = -1.90 eV -> dE = -1.50 raw, -1.03 +pol, -2.39 +pol+O2
+  5% H2/Ar (H2O/H2 1e-3), 900 C    dmu_O = -3.84 eV -> dE = +2.38 raw, +2.85 +pol, +1.49 +pol+O2
+[+pol] E_VO calibrated to Ar/1400C delta=0.16 (dmu_O -2.77): 3.56 eV  (pO2 1e-6: 3.73 eV)
+   E_VO = 3.06 eV
+     air, 900 C                     x=0.00: n 3.9e-03 sig 7.2e-03 | x=0.05: n 4.7e-03 sig 8.8e-03 | x=0.10: n 5.3e-03 sig 9.9e-03
+     air, 1100 C                    x=0.00: n 2.7e-02 sig 5.1e-02 | x=0.05: n 3.1e-02 sig 5.7e-02 | x=0.10: n 3.4e-02 sig 6.3e-02
+     Ar (pO2 1e-5 atm), 900 C       x=0.00: n 3.8e-02 sig 7.2e-02 | x=0.05: n 4.8e-02 sig 9.0e-02 | x=0.10: n 5.6e-02 sig 1.1e-01
+     5% H2/Ar (H2O/H2 1e-3), 900 C  x=0.00: n 1.0e+01 sig 1.9e+01 | x=0.05: n 1.0e+01 sig 1.9e+01 | x=0.10: n 1.0e+01 sig 1.9e+01
+   E_VO = 3.56 eV
+     air, 900 C                     x=0.00: n 1.4e-03 sig 2.6e-03 | x=0.05: n 4.2e-03 sig 7.9e-03 | x=0.10: n 5.1e-03 sig 9.5e-03
+     air, 1100 C                    x=0.00: n 9.1e-03 sig 1.7e-02 | x=0.05: n 2.4e-02 sig 4.4e-02 | x=0.10: n 3.0e-02 sig 5.6e-02
+     Ar (pO2 1e-5 atm), 900 C       x=0.00: n 8.2e-03 sig 1.5e-02 | x=0.05: n 3.7e-02 sig 7.0e-02 | x=0.10: n 5.1e-02 sig 9.7e-02
+     5% H2/Ar (H2O/H2 1e-3), 900 C  x=0.00: n 5.0e+00 sig 9.3e+00 | x=0.05: n 5.0e+00 sig 9.3e+00 | x=0.10: n 5.0e+00 sig 9.4e+00
+   E_VO = 4.06 eV
+     air, 900 C                     x=0.00: n 3.0e-04 sig 5.6e-04 | x=0.05: n 4.2e-03 sig 7.9e-03 | x=0.10: n 5.1e-03 sig 9.5e-03
+     air, 1100 C                    x=0.00: n 2.3e-03 sig 4.3e-03 | x=0.05: n 2.3e-02 sig 4.4e-02 | x=0.10: n 3.0e-02 sig 5.6e-02
+     Ar (pO2 1e-5 atm), 900 C       x=0.00: n 1.6e-03 sig 3.0e-03 | x=0.05: n 3.7e-02 sig 6.9e-02 | x=0.10: n 5.1e-02 sig 9.6e-02
+     5% H2/Ar (H2O/H2 1e-3), 900 C  x=0.00: n 9.5e-01 sig 1.8e+00 | x=0.05: n 9.7e-01 sig 1.8e+00 | x=0.10: n 9.9e-01 sig 1.9e+00
+   two-temperature (V_Ti frozen at anneal, V_O re-equilibrated to 900 K), E_VO = 3.56 eV:
+     air 900 C                      x=0.00: n 1.0e-05 sig 1.9e-05 | x=0.05: n 4.0e-03 sig 7.5e-03 | x=0.10: n 4.9e-03 sig 9.2e-03
+     Ar 1e-5 900 C                  x=0.00: n 1.9e-04 sig 3.7e-04 | x=0.05: n 3.7e-02 sig 6.9e-02 | x=0.10: n 5.1e-02 sig 9.6e-02
+     5% H2 900 C                    x=0.00: n 7.6e-01 sig 1.4e+00 | x=0.05: n 7.8e-01 sig 1.5e+00 | x=0.10: n 8.0e-01 sig 1.5e+00
+[+pol+O2] E_VO calibrated to Ar/1400C delta=0.16 (dmu_O -2.77): 3.64 eV  (pO2 1e-6: 3.75 eV)
+   E_VO = 3.14 eV
+     air, 900 C                     x=0.00: n 3.7e-04 sig 6.9e-04 | x=0.05: n 3.7e-04 sig 6.9e-04 | x=0.10: n 3.7e-04 sig 6.9e-04
+     air, 1100 C                    x=0.00: n 3.8e-03 sig 7.2e-03 | x=0.05: n 3.9e-03 sig 7.2e-03 | x=0.10: n 3.9e-03 sig 7.3e-03
+     Ar (pO2 1e-5 atm), 900 C       x=0.00: n 4.4e-03 sig 8.3e-03 | x=0.05: n 4.4e-03 sig 8.3e-03 | x=0.10: n 4.4e-03 sig 8.3e-03
+     5% H2/Ar (H2O/H2 1e-3), 900 C  x=0.00: n 1.0e+01 sig 1.9e+01 | x=0.05: n 1.0e+01 sig 1.9e+01 | x=0.10: n 1.0e+01 sig 1.9e+01
+   E_VO = 3.64 eV
+     air, 900 C                     x=0.00: n 1.6e-04 sig 3.0e-04 | x=0.05: n 1.8e-04 sig 3.4e-04 | x=0.10: n 1.9e-04 sig 3.7e-04
+     air, 1100 C                    x=0.00: n 1.9e-03 sig 3.6e-03 | x=0.05: n 2.0e-03 sig 3.8e-03 | x=0.10: n 2.1e-03 sig 4.0e-03
+     Ar (pO2 1e-5 atm), 900 C       x=0.00: n 1.9e-03 sig 3.6e-03 | x=0.05: n 2.1e-03 sig 4.0e-03 | x=0.10: n 2.3e-03 sig 4.4e-03
+     5% H2/Ar (H2O/H2 1e-3), 900 C  x=0.00: n 3.8e+00 sig 7.1e+00 | x=0.05: n 3.8e+00 sig 7.2e+00 | x=0.10: n 3.8e+00 sig 7.2e+00
+   E_VO = 4.14 eV
+     air, 900 C                     x=0.00: n 7.0e-05 sig 1.3e-04 | x=0.05: n 1.5e-04 sig 2.8e-04 | x=0.10: n 1.8e-04 sig 3.3e-04
+     air, 1100 C                    x=0.00: n 9.2e-04 sig 1.7e-03 | x=0.05: n 1.6e-03 sig 2.9e-03 | x=0.10: n 1.8e-03 sig 3.4e-03
+     Ar (pO2 1e-5 atm), 900 C       x=0.00: n 8.0e-04 sig 1.5e-03 | x=0.05: n 1.8e-03 sig 3.3e-03 | x=0.10: n 2.1e-03 sig 4.0e-03
+     5% H2/Ar (H2O/H2 1e-3), 900 C  x=0.00: n 7.3e-01 sig 1.4e+00 | x=0.05: n 7.5e-01 sig 1.4e+00 | x=0.10: n 7.7e-01 sig 1.4e+00
+   two-temperature (V_Ti frozen at anneal, V_O re-equilibrated to 900 K), E_VO = 3.64 eV:
+     air 900 C                      x=0.00: n 5.6e-07 sig 1.1e-06 | x=0.05: n 6.2e-07 sig 1.2e-06 | x=0.10: n 6.8e-07 sig 1.3e-06
+     Ar 1e-5 900 C                  x=0.00: n 6.8e-06 sig 1.3e-05 | x=0.05: n 7.6e-06 sig 1.4e-05 | x=0.10: n 8.3e-06 sig 1.6e-05
+     5% H2 900 C                    x=0.00: n 5.4e-01 sig 1.0e+00 | x=0.05: n 5.6e-01 sig 1.0e+00 | x=0.10: n 5.8e-01 sig 1.1e+00

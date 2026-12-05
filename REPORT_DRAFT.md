@@ -49,22 +49,23 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
 ### 3.5 The catch: compensation by Ti vacancies (synthesis atmosphere)
 - Reaction tested (neutral cells): [4 Ta in 90-atom cell] + O2 → [same + 1 Ti vacancy] + TiO2.
   The vacancy takes the 4 donated electrons, which are then lost for conduction.
-- **Preliminary** (vacancy cell relaxed and accepted 2026-12-04; Ta cell still estimated from the 1-Ta cell, relax_comp_D running; crossover now dmu_O ≈ −2.9 to −3.6 eV): the vacancy is favoured
-  in air (dE ≈ −2 to −4 eV per vacancy) and in plain Ar; the electrons survive only below dmu_O ≈ −2.7 to −3.4 eV,
-  i.e. with an **H2-containing anneal** (5% H2/Ar at 900 °C: dmu_O ≈ −3.8 eV → electrons survive).
-  **[PENDING: final numbers after relax_comp_C and relax_comp_D.]**
+- **Final (both cells relaxed, same stop rule):** dE(dmu_O = 0) = −5.29 eV raw (−4.83 with polaron gain, −6.19 with O2 correction).
+  Ta electrons are fully safe only below dmu_O ≈ −2.4 to −3.1 eV (H2-containing anneal). In air or Ar part of them is compensated.
 - Experiment agrees in direction: air-made W-doped TNO reaches only ~1e-5 S/cm (Cui 2023) although uncompensated
   W would give ~0.1 S/cm by our numbers; H2-reduced or vacuum-annealed TNO rises by 8–10 orders (Voskanyan 2022; Inada 2019).
   Same known behaviour as Nb-doped TiO2 (conductive only when grown reducing).
 
-- Compensation is partial, not all-or-nothing (4 electrons per vacancy): at 5–10% Ta made in air, ~0.03–2% of the electrons survive
-  (dilute mass-action estimate) → ~1e-5–2e-3 S/cm, still 4–6 orders above pristine made the same way.
+- Compensation is partial (4 electrons per vacancy). At 5 % Ta made in air (900 °C) 0.3–8 % of the electrons survive → 3e-4–8e-3 S/cm;
+  in Ar or air at 1100 °C 3–74 % survive → 3e-3–7e-2 S/cm. Pristine made the same way: ~1e-9 S/cm.
+- **Robustness:** varying every uncertain input (polaron gain, O2 correction, mobility ×3, ±0.5 eV on the reaction energy, 1–10 % Ta),
+  the worst air-made case is still ≥ 6000× pristine (median ~1e6×).
 
 ### 3.6 Fair comparison: same treatment, with and without Ta
 - **Made in air:** pristine ~1e-9 S/cm; Ta-doped ~1e-5–2e-3 S/cm if only Ti vacancies are counted, but a model that also lets O vacancies
   refill on cooling (Ti vacancies frozen at 900 °C) gives little or no gain in air. **[PENDING: decided by computed V_Ti and V_O energies.]**
-  Interim (2026-12-04, Ta cell partly relaxed, bound that only improves): 0.1–4 % of Ta electrons survive in air at 900 °C → 1e-4–4e-3 S/cm at 5 % Ta,
-  in line with measured air-made donor-doped TNO (W: 1.1e-5 S/cm vs 1e-9 pure, Cui 2023). Matches air-made W-doped TNO (1e-5) and
+  Final: 0.3–8 % of Ta electrons survive in air at 900 °C → 3e-4–8e-3 S/cm at 5 % Ta, in line with measured air-made donor-doped TNO
+  (W: 1.1e-5 S/cm vs 1e-9 pure, Cui 2023). With the two-temperature model the gain is ×400 (with polaron gain) or none (with the O2 correction too);
+  the computed O-vacancy energy decides. **[PENDING: vo runs]** Matches air-made W-doped TNO (1e-5) and
   Dong 2025 (Ta-doped TNO, improved conductivity).
 - **With an H2 anneal:** pristine already becomes conductive by losing oxygen (13 S/cm after 1 h, Voskanyan 2022). Ta then adds a fixed
   number of electrons on top, set by composition rather than by how far the reduction went.

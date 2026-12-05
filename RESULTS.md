@@ -755,3 +755,24 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Step 3: E(D) = -12468.39207876 Ry, force 0.068 (from 0.46 -> 0.19 -> 0.068). Another -0.21 eV vs step 2 -> dE0 >= -5.43 eV raw.
 - 21:13 battery_guard requested the clean stop (comp_D.EXIT); pw.x finished the step and wrote restart files, JOB DONE 21:51. Snapshot + last positions saved and pushed by the guard.
 - Charger reported "AC attached; not charging" at 1% (45 W adapter); charging resumed by 22:14. comp.py resumes as relax_comp_D_r2 (restart_mode) at >= 12%.
+
+## 2026-12-05 09:30 — relax_comp_D ACCEPTED; FINAL compensation result (both cells computed)
+- relax_comp_D_r2 accepted by the same stop rule as C at 08:21 (last step dE -0.98 mRy, force 0.026). **E(D) = -12468.40128592 Ry**, 724 electrons.
+  The final force step is still running and then exits; vo.py starts automatically after "COMP D COMPLETE".
+- **Reaction D + O2 -> C + TiO2 at dmu_O = 0: dE = -5.29 eV raw, -4.83 eV +polaron, -6.19 eV +polaron +O2 corr.**
+  The relaxed 4-Ta cell is 1.43 eV lower than the 4x(1-Ta) estimate, so compensation is weaker than the preliminary numbers said.
+- Crossover (Ta electrons survive below): dmu_O = -2.4 (+pol) to -3.1 (+pol+O2) eV.
+- Surviving Ta electrons, x = 0.05 (Ti-vacancy-only mass action, frozen at anneal T), sigma with mu = 1.6e-3:
+  | condition | survive | sigma (S/cm) | pristine same condition |
+  |---|---|---|---|
+  | air 900 C | 0.3-8 % | 3e-4 - 8e-3 | ~1e-9 |
+  | air 1100 C | 3-47 % | 3e-3 - 4e-2 | ~1e-9 |
+  | Ar (1e-5 atm) 900 C | 4-74 % | 3e-3 - 7e-2 | (insulating; V_O run pending) |
+  | 5% H2 900 C | 100 % | 0.09 | 13 S/cm measured (O vacancies) |
+- **Sensitivity (sensitivity.py; polaron gain 0/0.101/0.116/0.135 eV per e, O2 corr 0/1.36, mobility x1/3-x3, extra dE +-0.5 eV, x = 0.01-0.10):**
+  air 900 C worst case 6e-6 S/cm (x = 0.01) to 1e-5 (x = 0.10), median ~1e-3; every combination is >= 6000x pristine made the same way.
+- Combined defect model with the final dE_Ti: Schottky check dE_Ti(0)+2E_VO(cal) = +2.3 to 2.5 eV (+pol), +0.9 to 1.1 eV (+pol+O2).
+  Two-temperature model: +pol: air pristine 2e-5, Ta 5% 7.5e-3 S/cm (x400); +pol+O2: both ~1e-6 (no gain). The air gain in the two-T variant still depends on the O2 correction
+  and on the CALIBRATED E_VO; the computed E_VO (vo.py, next) decides it. The earlier flag (2026-12-04 10:30) is thus resolved in Ta's favour for 3 of 4 model variants.
+- H2-annealed: Ta electrons all survive, but O vacancies give pristine ~1-13 S/cm by themselves; Ta adds ~0.1 S/cm (5 %). So the Ta advantage is largest in air/inert
+  synthesis, small after a strong H2 reduction. Practical design window: inert-gas or mildly reducing anneal, where pristine stays insulating and most Ta electrons survive.
