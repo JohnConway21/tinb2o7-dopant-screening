@@ -16,5 +16,5 @@
 - [x] final_analysis.sh regenerates all numbers + figures (vo_analysis.best_EVO feeds design map pristine band)
 - [ ] Publish a shareable version of the final report (artifact) once vo is final
 - [x] Abstract: ABSTRACT.md (draft; update after vo)
-- [ ] Methods/parameters table for reproducibility (all QE settings, cells, k-mesh, convergence, corrections) -> METHODS.md
+- [x] METHODS.md (settings table + derived quantities + scripts)
 - [ ] Report consistency pass: every number in REPORT_DRAFT.md traced to a RESULTS.md entry; fix stale ones
