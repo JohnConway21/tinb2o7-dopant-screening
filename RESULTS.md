@@ -804,3 +804,14 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   10x more Ta gives < 2x more conductivity but 10x the capacity cost.
 - **Design conclusion: x ~ 0.01-0.02 Ta is the optimum for air/inert synthesis (>1e5x pristine conductivity for < 2 % capacity).**
   Higher Ta only pays off with a reducing anneal (where all Ta electrons survive and sigma scales with x).
+
+## 2026-12-05 12:10 — Does Ta remove the electronic bottleneck? (ambipolar.py, order of magnitude)
+- Li uptake into a particle needs Li+ and e- together: sigma_amb = sigma_e sigma_i/(sigma_e + sigma_i).
+  sigma_i from Nernst-Einstein with room-T D_Li = 1e-13 - 1e-11 cm2/s (GITT on TNO/C and single crystals ~1.4e-13; nano/rGO composites ~1e-11)
+  and 0.1-0.5 Li per f.u. -> sigma_i ~ 5e-10 - 2e-7 S/cm.
+- Pristine (sigma_e 1e-9) is electron-limited or co-limited; with Ta, even the WORST-case air-made value (6e-6 S/cm at 1 % Ta) makes sigma_e >> sigma_i,
+  so transport becomes purely ion-limited. Estimated speed-up of the ambipolar (chemical) diffusion at the insulating start of lithiation: x1.5 - x230.
+- Readings: (1) 1 % Ta already removes the electronic limit -> agrees with the capacity optimum (x ~ 0.01-0.02). (2) Beyond that, rate is set by Li+ motion,
+  so the honest claim is "Ta removes the electronic bottleneck", not "Ta makes charging 1e6x faster". (3) Lithiation self-dopes TNO (7 orders, Griffith 2019):
+  Ta acts as a permanent "pre-lithiation" level of electrons that is present even in the fully delithiated (charged-anode-empty) state.
+- Caveat: GITT D values already include some electronic limitation; a factor-of-few gain is in line with reported rate improvements of donor-doped TNO.
