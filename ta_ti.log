@@ -69,3 +69,8 @@ Fri Dec 04 13:08:49 built relax_comp_D.in
 Fri Dec 04 13:08:49 start relax_comp_D
 Fri Dec 04 22:18:57 start relax_comp_D_r2
 Sat Dec  5 08:21:15 EST 2026 relax_comp_D_r2 accepted by stop rule (dE -.00098313 Ry), requested clean stop
+Sat Dec 05 09:36:38 done relax_comp_D_r2: !    total energy              =  -12468.40128592 Ry
+Sat Dec 05 09:36:38 skip relax_comp_D_r2 (done)
+Sat Dec 05 09:36:38 COMP D COMPLETE
+Sat Dec 05 09:40:58 built scf_vo12.in
+Sat Dec 05 09:40:58 start scf_vo12

@@ -776,3 +776,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   and on the CALIBRATED E_VO; the computed E_VO (vo.py, next) decides it. The earlier flag (2026-12-04 10:30) is thus resolved in Ta's favour for 3 of 4 model variants.
 - H2-annealed: Ta electrons all survive, but O vacancies give pristine ~1-13 S/cm by themselves; Ta adds ~0.1 S/cm (5 %). So the Ta advantage is largest in air/inert
   synthesis, small after a strong H2 reduction. Practical design window: inert-gas or mildly reducing anneal, where pristine stays insulating and most Ta electrons survive.
+
+## 2026-12-05 09:45 — O-vacancy screen started (vo.py)
+- COMP D COMPLETE 09:36; scf_vo12 started 09:40. Checked: 89 atoms, 714 electrons (720 pristine - 6 for one O), ortho-atomic U, 4 k-points, smearing 0.01 Ry, nspin 1.
+- Site labels verified from the relaxed pristine geometry: O12 Nb(1.82)/Nb(2.06 Å), O16 Nb(1.79)/Ti(2.07), O26 Ti(1.75)/Ti(1.92). Then scf_vo16, scf_vo26, relax of the lowest.
