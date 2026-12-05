@@ -850,3 +850,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Consequences: (1) compensation should be evaluated at 1100-1200 C (fewer vacancies than at 900 C in the same gas: 3-47 % of Ta electrons kept in air at 1100 C
   vs 0.3-8 % at 900 C) -> our 900 C air numbers are pessimistic. (2) To keep the most Ta electrons, do the high-temperature calcination itself in Ar/N2,
   not only a final anneal. (3) TNO is not rutile; this is a proxy, factor-10 uncertainty in D changes lengths by ~3x, conclusion unchanged.
+
+## 2026-12-05 11:34 — "Ta-Ta interaction": the 1.43 eV is mostly a reference effect, not clustering
+- E(B), the 1-Ta reference, is an SCF at geometry A (relaxed for the Ta donor WITHOUT its electron), nspin 2. E(D) is fully relaxed WITH its 4 electrons.
+  So E(D) - [E(P) + 4(E(B) - E(P))] = -1.43 eV (-0.36 eV per Ta) mainly contains the electron-induced lattice relaxation that B lacks. No evidence for Ta clustering
+  from this; a direct test would need two Ta cells at different separations (not planned).
+- Consequence: the relaxed D already contains part of the polaron-like lattice relaxation, so the "+polaron" correction (+4 x 0.116 eV) may partly double count.
+  The "raw" values (no polaron correction) are then the cautious bound. Electrons kept at x = 0.05: raw, no O2 corr: air 900 C ~1e-2, Ar ~0.2 (printed above);
+  raw + O2 corr is the most pessimistic. The sensitivity analysis already included polaron gain = 0, so the robustness statement (>= 6000x pristine in air) stands.
