@@ -965,3 +965,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Will be rerun automatically with the relaxed O26 energy (final_analysis.sh includes vo_analysis).
 
 ## 2026-12-05 14:14 — Report 3.6 rewritten with the O-vacancy screen, model reality check (one-T discarded), calibrated two-T result; headline range unified to 10^3-10^6x in all documents.
+
+## 2026-12-05 14:26 — V-on-Ti screen PREPARED (not run; starts only after vo.py finishes, one pw.x at a time)
+- Why: V5+-doped TNO reported ~1e-3 S/cm (CEJ 2021, snippet). V is pentavalent like Ta, but by our level argument V 3d lies LOW (V2O5 gap ~2.3 eV), so we expect V to keep its electron (deep).
+  Prediction stated before running: dopant spin share > 0.5 (fail). If V passes, the "d level above host band" rule is wrong and V becomes a candidate.
+- Inputs: screen_V_Ti.in (copy of screen_Ta_Ti.in with V on the same site, same 30-atom cell, k 3x3x3, nspin 2, same rule share < 0.25),
+  U(V 3d) = 3.25 eV (common PBE+U value for V, e.g. Materials Project; choice stated beforehand), plus screen_V_Ti_rho640.in (ecutrho 640 Ry: the V PAW file suggests ~645 Ry).
+- Pseudopotential: V.pbe-spnl-kjpaw_psl.1.0.0.UPF (pslibrary 1.0.0, PAW, PBE, Z_val 13, A. Dal Corso 2018) from pseudopotentials.quantum-espresso.org, copied to pseudo/.
+  Electron count: same as Ta (13 valence) -> 241.
