@@ -954,3 +954,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   (900 K assumed) is too high: O diffusion is fast, so refilling continues lower. Plan: treat the quench T as the one parameter fixed by the measured pristine value,
   then report the Ta gain at that calibration (stated as calibration, not prediction).
 - Report wording to change: lower bound of the air/Ar gain "500x" -> state per model: two-T (passes the pristine check) >= 2.5e4x; all variants >= 50x.
+
+## 2026-12-05 14:05 — relax_vo26 stopped cleanly at 10 % battery (guard 14:00, 'stopped by user request', restart files written); vo.py waits for AC >= 12 % and resumes as relax_vo26_r2.
