@@ -26,3 +26,6 @@
 - [x] Heat treatment: literature 1000-1350 C; at 1200-1350 C most Ta electrons kept even in air; recipe: calcine hot, cool in Ar (RESULTS)
 - [~] V-on-Ti screen: inputs ready (screen_V_Ti.in, _rho640.in), prediction stated (deep); run after VO COMPLETE
 - [x] Cooling model: micron particles freeze ~1150-1300 C (air 20-100 % kept, Ar ~100 %); nano needs Ar cooling (cooling.py)
+- [x] PLAN.md: compute + writing schedule to Dec 25
+- [ ] Keep ABSTRACT/SUMMARY_FOR_DEV in sync with latest results (calcination/cooling insight, calibrated range)
+- [ ] (optional, if Dev wants) presentation deck from the report: 8-10 slides
