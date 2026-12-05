@@ -856,5 +856,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   So E(D) - [E(P) + 4(E(B) - E(P))] = -1.43 eV (-0.36 eV per Ta) mainly contains the electron-induced lattice relaxation that B lacks. No evidence for Ta clustering
   from this; a direct test would need two Ta cells at different separations (not planned).
 - Consequence: the relaxed D already contains part of the polaron-like lattice relaxation, so the "+polaron" correction (+4 x 0.116 eV) may partly double count.
-  The "raw" values (no polaron correction) are then the cautious bound. Electrons kept at x = 0.05: raw, no O2 corr: air 900 C ~1e-2, Ar ~0.2 (printed above);
+  The "raw" values (no polaron correction) are then the cautious bound. Electrons kept at x = 0.05: raw, no O2 corr: air 900 C 2.7e-2, Ar 0.30; raw + O2 corr: air 9.5e-4, Ar 1.1e-2; H2 always 1.0;
   raw + O2 corr is the most pessimistic. The sensitivity analysis already included polaron gain = 0, so the robustness statement (>= 6000x pristine in air) stands.
