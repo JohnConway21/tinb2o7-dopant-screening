@@ -62,7 +62,9 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
 
 ### 3.6 Fair comparison: same treatment, with and without Ta
 - **Made in air:** pristine ~1e-9 S/cm; Ta-doped ~1e-5–2e-3 S/cm if only Ti vacancies are counted, but a model that also lets O vacancies
-  refill on cooling (Ti vacancies frozen at 900 °C) gives little or no gain in air. **[PENDING: decided by computed V_Ti and V_O energies.]** Matches air-made W-doped TNO (1e-5) and
+  refill on cooling (Ti vacancies frozen at 900 °C) gives little or no gain in air. **[PENDING: decided by computed V_Ti and V_O energies.]**
+  Interim (2026-12-04, Ta cell partly relaxed, bound that only improves): 0.1–4 % of Ta electrons survive in air at 900 °C → 1e-4–4e-3 S/cm at 5 % Ta,
+  in line with measured air-made donor-doped TNO (W: 1.1e-5 S/cm vs 1e-9 pure, Cui 2023). Matches air-made W-doped TNO (1e-5) and
   Dong 2025 (Ta-doped TNO, improved conductivity).
 - **With an H2 anneal:** pristine already becomes conductive by losing oxygen (13 S/cm after 1 h, Voskanyan 2022). Ta then adds a fixed
   number of electrons on top, set by composition rather than by how far the reduction went.
