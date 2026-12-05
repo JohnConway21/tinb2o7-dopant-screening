@@ -12,6 +12,6 @@
 - [x] Kinetics: V_Ti set at calcination T (cation diffusion ~um at 1100 C, 0.3 um at 900 C 4 h); calcine in Ar (RESULTS 11:33)
 - [x] Ta-Ta interaction: 1.43 eV is reference (B unrelaxed with electron), not clustering; pol corr may double count, raw = cautious, covered by sensitivity
 - [x] Plain-language summary: SUMMARY_FOR_DEV.md
-- [ ] Testable fingerprints: sigma(T) Arrhenius slope (polaron hop 0.11 eV) and Seebeck coefficient (Heikes) for pristine vs Ta-doped -> add to recipe table
+- [x] Testable fingerprints: Seebeck -400 to -1000 uV/K and Ea ~0.1 eV, added to recipe (fingerprints.py)
 - [ ] One-command regenerate-everything script after vo (vo_analysis -> RESULTS block, design map with pristine line, summary fig panel c, report tables)
 - [ ] Publish a shareable version of the final report (artifact) once vo is final

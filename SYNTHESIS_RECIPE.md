@@ -41,4 +41,9 @@ That loss is exactly where the donor electrons come from, so the final anneal mu
 | x = 0.02, Ar 900 °C | ~1e-4 – 6e-2 | |
 | x = 0.05, air | ~9e-6 – 9e-2 (median 1e-3) | |
 
+Also measure (fingerprints.py):
+- **Seebeck coefficient**: it counts the electrons that survive, whatever their mobility. Predicted for Ta 1 % made in air: −630 to −1010 µV/K. Ta 1 % in Ar: −520 to −800 µV/K.
+  If all Ta electrons survived it would be ≈ −520 µV/K (1 %) or −375 µV/K (5 %). A negative sign means electrons.
+- **σ vs temperature** (200–400 K): Ta-doped should show an activation energy ≈ 0.1 eV (σ roughly doubles from 25 °C to 125 °C), the signature of hopping polarons.
+
 Falsification: if Ta-for-Ti samples made in air are not at least ~1000× more conductive than the pristine control, the compensation model is wrong.

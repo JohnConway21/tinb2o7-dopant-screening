@@ -858,3 +858,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Consequence: the relaxed D already contains part of the polaron-like lattice relaxation, so the "+polaron" correction (+4 x 0.116 eV) may partly double count.
   The "raw" values (no polaron correction) are then the cautious bound. Electrons kept at x = 0.05: raw, no O2 corr: air 900 C 2.7e-2, Ar 0.30; raw + O2 corr: air 9.5e-4, Ar 1.1e-2; H2 always 1.0;
   raw + O2 corr is the most pessimistic. The sensitivity analysis already included polaron gain = 0, so the robustness statement (>= 6000x pristine in air) stands.
+
+## 2026-12-05 11:36 — Lab-testable fingerprints (fingerprints.py)
+- Seebeck (Heikes, small polarons on 2 Nb sites per f.u., spin factor 2): S = -(k/e) ln[2(1-c)/c], c = n/2. Independent of mobility -> tests the compensation
+  prediction directly. Predicted room-T S: Ta 1 % air-made -630 to -1010 uV/K; Ta 5 % air -590 to -980; Ta 1 % Ar -520 to -800; Ta 5 % Ar -400 to -760;
+  Ta 5 % H2 (all kept) -375 uV/K. Check value Li0.25TiNb2O7: -227 uV/K. Negative sign = electrons (n-type).
+- Temperature dependence for Ta-doped (frozen carriers): sigma T ~ exp(-Ea/kT), Ea ~ 0.11 eV (polaron hop): sigma(400 K)/sigma(298 K) ~ 2.1, sigma(200 K)/sigma(298 K) ~ 0.2.
+  Pristine (no donors): carriers across the ~3 eV gap or from unknown defects -> much steeper (Ea ~ 1 eV or more). A ~0.1 eV activation energy in Ta-doped samples
+  would confirm hopping polarons as the carriers.
