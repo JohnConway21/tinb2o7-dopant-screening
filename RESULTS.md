@@ -918,3 +918,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - H2/H2O buffer: ΔfG(H2O, g) from NIST Shomate (H2O, H2, O2) = −182.9 kJ/mol at 1173 K (we used −176) and −171.6 at 1373 K.
   Effect on Δμ_O at H2O/H2 = 1e-3: −3.91 vs our −3.84 eV (900 C), −4.16 vs −4.21 (1100 C). ≤ 0.07 eV; all Ta electrons are kept under H2 either way.
 - Decision: keep the code values (differences far below other uncertainties); this entry documents the check.
+
+## 2026-12-05 13:06 — LIT_TABLE.md: reported conductivities of modified TNO vs our Ta prediction. Our air-made Ta median (~1e-3) is at the level of vacuum-annealed and V-doped TNO (~1e-3, both vs ~1e-11 pristine), below H2-reduced (13 S/cm): plausible, not extreme. New lead: V5+-doped TNO reported ~1e-3 S/cm (CEJ 2021, snippet only); V was not screened by us.

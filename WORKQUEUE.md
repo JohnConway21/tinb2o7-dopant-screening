@@ -22,5 +22,6 @@
 - [x] Why Ta: 5d level above host Nb 4d band; Mo/W 6+ levels pulled down; extra Nb trapped by local charge (report 3.2)
 - [x] W consistency: Cui 2023 composition charge-balanced + W electrons trapped -> removed as support (CORRECTION in RESULTS)
 - [x] Input check: Δμ_O vs NIST-JANAF (≤0.016 eV at 900-1100 C) and H2/H2O ΔG (≤0.07 eV) — RESULTS
-- [ ] Literature table: reported conductivities of doped/reduced TNO (with composition + synthesis atmosphere), to place Ta's prediction (careful: charge-balanced formulas)
+- [x] LIT_TABLE.md: Ta prediction (~1e-3 median, air) at the level of vacuum-annealed and V-doped TNO; plausible
 - [ ] Check heat-treatment numbers in recipe vs typical TNO solid-state literature (1100-1350 C, times), cite a source
+- [ ] (after vo, optional pw.x, ~hours) Screen V on Ti in the 30-atom cell with the same rule: is V a shallow donor like Ta? (V-TNO reported ~1e-3 S/cm)
