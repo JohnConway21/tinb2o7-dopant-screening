@@ -1,6 +1,6 @@
 # Ta-substituted TiNb2O7: a donor that adds mobile electrons — and the synthesis condition it needs
 
-Draft written 2026-12-03 from RESULTS.md (the lab notebook; every number below is traced there).
+Draft written 2026-12-03, updated 2026-12-05, from RESULTS.md (the lab notebook; every number below is traced there).
 Items marked **[PENDING]** wait for calculations that are running now.
 
 ## 1. Question
@@ -10,7 +10,8 @@ TiNb2O7 (TNO) is a fast-charging, safe Li-ion anode, but its electronic conducti
 ## 2. Method (one line each)
 - DFT+U, Quantum ESPRESSO 7.5/7.6, PBE, PAW (pslibrary 1.0.0), ecutwfc 60 Ry / ecutrho 240 Ry, Gaussian smearing 0.01 Ry.
 - Hubbard U (ortho-atomic): Ti 5.2, Nb 5.2, Ta 3.1 eV (Ta result checked at 5.2: unchanged).
-- 90-atom supercell (Ti9Nb18O63, 3 x the 30-atom cell), k-mesh 2x1x2, all atoms relaxed.
+- Screening: 30-atom cell, k-mesh 3x3x3, atoms fixed. Main results: 90-atom supercell (Ti9Nb18O63, 3 x the 30-atom cell), k-mesh 2x1x2, all atoms relaxed.
+- Full settings and formulas: METHODS.md.
 - Extra electrons treated spin-polarized so they can localize as small polarons (seeded by a small local distortion).
 - Neutral cells for the dopant (no charged-cell corrections needed for the dopant results).
 
@@ -75,7 +76,7 @@ one temperature (everything frozen at the 900 °C anneal), or two temperatures (
 - Each Ta costs capacity: heavier atom, one Ti⁴⁺/³⁺ redox couple removed and one d state pre-filled.
   Theoretical capacity 387.7 mAh/g → −0.8 % (1 % Ta), −3.9 % (5 %), −7.6 % (10 %).
 - In air- or Ar-made material compensation saturates the gain: 10× more Ta gives < 2× more conductivity.
-- **Optimum for conduction: 1–2 % Ta** (> 100,000× pristine conductivity for < 2 % capacity). More Ta only pays with a reducing anneal,
+- **Optimum for conduction: 1–2 % Ta** (median > 100,000×, worst case ~6000× pristine conductivity, for < 2 % capacity). More Ta only pays with a reducing anneal,
   or for other reasons (Dong 2025 find better cycling stability at 10 % from strong Ta–O bonds).
 
 ### 3.8 What it means for fast charging
@@ -91,13 +92,18 @@ one temperature (everything frozen at the 900 °C anneal), or two temperatures (
 - **Key detail:** Ta must replace **Ti**, not Nb. Ta-for-Nb has the same charge and adds no electrons (the patent's material performs "similar to TNO").
   Recipe: Ti(1−x)Ta(x)Nb2O7, i.e. take TiO2 out and put Ta2O5 in. Full recipe and a falsifiable prediction table: SYNTHESIS_RECIPE.md.
 
+### 3.10 How to test it
+- Seebeck coefficient counts the surviving electrons whatever their mobility. Predicted −630 to −1010 µV/K for 1 % Ta made in air; ≈ −520 µV/K if every Ta electron survived.
+- Conductivity vs temperature: activation energy ≈ 0.1 eV (hopping polarons). σ roughly doubles from 25 °C to 125 °C.
+- Falsifiable: Ta-for-Ti made in air that is not ≥ 1000× more conductive than the pristine control would disprove the compensation model.
+
 ## 4. Conclusion
 Ta⁵⁺ replacing Ti⁴⁺ is the only screened dopant whose extra electron goes to the TiNb2O7 host. That electron is a mobile small polaron:
 Ta does not hold it (binding < 10 meV), and the trap depth and hop barrier are unchanged. Missing-Ti defects formed during synthesis eat part of
 these electrons. The remainder still makes Ta-doped TNO 500× to 2,000,000× more conductive than pristine TNO made the same way in air or argon,
 which is enough to remove the electronic bottleneck for lithium uptake. The prediction is robust to every uncertain input we varied and agrees with
 three independent experiments (Griffith 2019, Cui 2023, Dong 2025). Design rules: (1) replace Ti, not Nb; (2) 1–2 % Ta is enough;
-(3) an inert or mildly reducing final anneal keeps more of the electrons.
+(3) calcine in argon (or another inert gas) rather than air: the missing-Ti defects form during the long high-temperature step, and fewer form without oxygen.
 
 ## 5. Limits
 - DFT+U values depend on U (checked for Ta: unchanged at 5.2 eV), small k-mesh (2×1×2), one supercell size (90 atoms).
@@ -105,7 +111,9 @@ three independent experiments (Griffith 2019, Cui 2023, Dong 2025). Design rules
 - Mobility formula: 1/6 geometric factor and isotropic average (factor ~3). Covered by the sensitivity analysis.
 - Compensation cell has 4 Ta per 9 Ti (heavy doping); defects treated as ideal and dilute; corrections (polaron, O2) shown with and without.
 - One ordered Ti/Nb arrangement represents the disordered real material.
-- O-vacancy energy: one site relaxed, three screened unrelaxed **[PENDING]**.
+- O-vacancy energy: three sites screened unrelaxed, the lowest is being relaxed **[PENDING]**. Isolated vacancies are the right picture for small
+  O loss (air, Ar); large O loss in Wadsley–Roth oxides is taken up by crystallographic shear, which our model does not include (affects only the strong-H2 case).
+- Ti-vacancy content assumed in equilibrium at the anneal temperature; cation diffusion estimates say it is set during the high-temperature calcination.
 - Not measured by us in a lab; SYNTHESIS_RECIPE.md gives the test.
 
 ## References

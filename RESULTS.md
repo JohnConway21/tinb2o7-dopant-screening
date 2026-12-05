@@ -880,3 +880,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   and we do not claim a large Ta advantage after strong H2 reduction.
 
 ## 2026-12-05 11:45 — ABSTRACT.md drafted (all numbers from entries above; H2 statement pending vo relax).
+
+## 2026-12-05 12:06 — Report consistency pass: all numbers in REPORT_DRAFT.md traced to RESULTS.md; fixed: screening atoms fixed (not relaxed), median/worst wording, O-vacancy status, calcination-in-Ar rule, shear/kinetics limits; added 3.10 (tests).

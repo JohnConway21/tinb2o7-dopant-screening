@@ -17,4 +17,4 @@
 - [ ] Publish a shareable version of the final report (artifact) once vo is final
 - [x] Abstract: ABSTRACT.md (draft; update after vo)
 - [x] METHODS.md (settings table + derived quantities + scripts)
-- [ ] Report consistency pass: every number in REPORT_DRAFT.md traced to a RESULTS.md entry; fix stale ones
+- [x] Report consistency pass: numbers traced (NN 8 meV, Inada, gains 520x-2.1e6x), stale lines fixed, 3.10 testing added
