@@ -868,3 +868,13 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   would confirm hopping polarons as the carriers.
 
 ## 2026-12-05 11:37 — final_analysis.sh now regenerates everything; design map shows pristine (combined model, computed E_VO, prelim.): passes through measured 1e-9 S/cm in air, ≥1e5 below Ta-doped up to Ar; H2 end still too low vs 13 S/cm measured (unrelaxed E_VO). make_figures.py fixed to use the env python; fig_compensation now final (no PRELIMINARY).
+
+## 2026-12-05 11:38 — O-vacancy energy vs literature; why the isolated-vacancy model fails only for strong reduction
+- Literature (no TNO value found): neutral V_O in rutile TiO2, screened-exchange hybrid, +5.7 eV O-rich (arXiv 1207.2579). Our unrelaxed TNO value 5.98 eV raw
+  (5.75 with polaron gain) is consistent; relaxation lowers it, and Nb5+ is easier to reduce than Ti4+, so a relaxed TNO value somewhat below 5.7 eV is expected.
+- Calibration to Voskanyan's Ar/1400 C delta = 0.16 needed E_VO ~3.6 eV, i.e. much easier O loss at LARGE delta than isolated vacancies give.
+  Physical reason (known for Wadsley-Roth / Nb oxides): large O deficiency is taken up by crystallographic shear (block-size change, e.g. towards Ti2Nb10O29-type
+  structures and reduced shear phases), not by isolated vacancies. Our dilute point-defect model therefore underestimates pristine conductivity under strong
+  reduction (H2), but is the right picture at small delta (air, Ar at 900 C), where it reproduces the measured 1e-9 S/cm.
+- Consequence for the claims: air/Ar comparison stands; the H2 case is described from experiment (pristine 13 S/cm, Voskanyan) plus "Ta electrons all kept",
+  and we do not claim a large Ta advantage after strong H2 reduction.
