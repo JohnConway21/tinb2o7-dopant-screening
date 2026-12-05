@@ -14,7 +14,7 @@
 - [x] Plain-language summary: SUMMARY_FOR_DEV.md
 - [x] Testable fingerprints: Seebeck -400 to -1000 uV/K and Ea ~0.1 eV, added to recipe (fingerprints.py)
 - [x] final_analysis.sh regenerates all numbers + figures (vo_analysis.best_EVO feeds design map pristine band)
-- [ ] Publish a shareable version of the final report (artifact) once vo is final
+- [~] Project page published (prelim): https://claude.ai/artifact/ALywAqZ5eZEvLnjSzDWxru (site/index.html); republish same path after vo final
 - [x] Abstract: ABSTRACT.md (draft; update after vo)
 - [x] METHODS.md (settings table + derived quantities + scripts)
 - [x] Report consistency pass: numbers traced (NN 8 meV, Inada, gains 520x-2.1e6x), stale lines fixed, 3.10 testing added

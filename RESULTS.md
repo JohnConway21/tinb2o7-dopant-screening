@@ -908,3 +908,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   reproduction of air-made pristine (1e-9) plus Dong 2025.
 
 ## 2026-12-05 12:25 — scf_vo16 done (unrelaxed, O between Nb and Ti): E = -10252.49985856 Ry, 714 e, JOB DONE -> E_VO(0) raw 5.74 eV (0.24 eV below O12 Nb-Nb). scf_vo26 (Ti-Ti) started 12:23. Still unrelaxed screen values.
+
+## 2026-12-05 12:27 — Project page published (private artifact): https://claude.ai/artifact/ALywAqZ5eZEvLnjSzDWxru, source site/index.html + figures. Marked pending for the O-vacancy relax; republish to the same URL when final.
