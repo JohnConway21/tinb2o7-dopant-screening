@@ -1,0 +1,42 @@
+# Suggested lab test of the prediction: Ti(1−x)Ta(x)Nb2O7 vs pristine TiNb2O7
+
+Written 2026-12-05 by Claude as delegated researcher, from the DFT results in RESULTS.md. This is the experiment that would test the prediction.
+It is not something we did.
+
+## What the calculations predict
+- Ta must replace **Ti**, not Nb. Ta-for-Nb has the same charge (5+ for 5+) and adds no electrons. Ta-for-Ti (5+ for 4+) adds one electron per Ta.
+- In air- or Ar-made material, missing-Ti defects eat part of those electrons. What is left still gives ~1e-4 to 1e-2 S/cm, against ~1e-9 S/cm for pristine made the same way.
+- Compensation means more Ta gives only a little more conductivity, while every 1 % of Ta costs about 0.8 % capacity. **Best choice: x = 0.01–0.02.**
+- An inert (Ar) final anneal keeps more of the Ta electrons than air. Pristine stays insulating there. This is the condition with the largest Ta advantage.
+
+## Batch (10 g product, solid-state route, standard for TNO)
+| x | TiO2 (g) | Nb2O5 (g) | Ta2O5 (g) |
+|---|---|---|---|
+| 0 (control) | 2.3104 | 7.6896 | 0 |
+| 0.01 | 2.2786 | 7.6601 | 0.0637 |
+| 0.02 | 2.2469 | 7.6308 | 0.1269 |
+| 0.05 | 2.1535 | 7.5443 | 0.3136 |
+
+The precursors carry 0.5x O per formula unit more than the product (Ta2O5 brings 2.5 O per Ta, TiO2 2 O per Ti). The surplus has to leave as O2.
+That loss is exactly where the donor electrons come from, so the final anneal must not be strongly oxidizing.
+
+## Steps
+1. Dry the oxides (TiO2 anatase or rutile, Nb2O5, Ta2O5, ≥99.9 %) at 200 °C for 2 h, then weigh them.
+2. Ball-mill in ethanol for 6–12 h (ZrO2 media). Dry, then press into pellets.
+3. Calcine in air at 1100–1200 °C for 12–24 h. Regrind and repeat once. Check the XRD: it should be single-phase TNO (C2/m) with no Nb2O5, TiO2 or Ta2O5 peaks.
+4. **Split each batch into two halves for the fair comparison:**
+   - (a) As made in air: cool in air.
+   - (b) Final anneal in flowing Ar (or N2) at 900 °C for 4 h, then cool in Ar.
+5. Measure on dense pellets (≥90 % density, sputtered Au contacts): 4-probe DC conductivity at 25 °C, plus the colour (pristine is white; electron-doped TNO is blue/grey).
+6. Battery test: half-cells vs Li, 1.0–3.0 V. Rate test C/5 → 20C, compared with the pristine control made the same way. Use **the same carbon content** for every sample.
+
+## The prediction, as a table to fill in
+| Sample | Predicted σ (S/cm) | Measured σ |
+|---|---|---|
+| Pristine, air | ~1e-9 | |
+| Pristine, Ar 900 °C | ~1e-9 – 1e-7 (pending O-vacancy run) | |
+| x = 0.01, air | ~6e-6 – 4e-2 (median 6e-4) | |
+| x = 0.02, Ar 900 °C | ~1e-4 – 6e-2 | |
+| x = 0.05, air | ~9e-6 – 9e-2 (median 1e-3) | |
+
+Falsification: if Ta-for-Ti samples made in air are not at least ~1000× more conductive than the pristine control, the compensation model is wrong.

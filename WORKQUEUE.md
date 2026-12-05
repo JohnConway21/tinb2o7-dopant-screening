@@ -2,7 +2,7 @@
 - [x] Capacity cost of Ta doping -> optimum x ~ 0.01-0.02 (capacity.py, RESULTS 11:45)
 - [x] Rate argument: Ta removes electronic bottleneck; Li uptake speed-up x1.5-x230 at start of lithiation (ambipolar.py, RESULTS 12:10)
 - [x] Ta solubility: Ta in TNO single-phase (US9806338, Ta-for-Nb); recipe must replace Ti, not Nb (RESULTS 12:30)
-- [ ] Synthesis recipe page: concrete lab protocol (precursors, Ta2O5 amount, anneal, atmosphere) from the design map
+- [x] Synthesis recipe page: SYNTHESIS_RECIPE.md (masses, steps, falsifiable prediction table)
 - [ ] Dong 2025 (Rare Metals) Ta-TNO: any open preprint / figures / citing papers with numbers
 - [ ] Final report: full write-up (abstract, intro, methods, results, discussion, limits, refs) as a shareable document
 - [ ] Poster/slide figures: one summary figure (mechanism -> compensation -> sigma) 
