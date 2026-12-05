@@ -24,7 +24,8 @@ That loss is exactly where the donor electrons come from, so the final anneal mu
 1. Dry the oxides (TiO2 anatase or rutile, Nb2O5, Ta2O5, ≥99.9 %) at 200 °C for 2 h, then weigh them.
 2. Ball-mill in ethanol for 6–12 h (ZrO2 media). Dry, then press into pellets.
 3. Calcine at 1200–1350 °C for 12–24 h (TNO literature: 1000–1350 °C; Griffith 2019 used 1350 °C for 96 h). Hotter keeps more Ta electrons: at 1 % Ta, 24–100 % survive in air at 1200 °C, 65–100 % at 1350 °C.
-   **Cool in Ar or cool fast**: slow cooling in air through 900–1000 °C can add missing-Ti defects near particle surfaces. Regrind and repeat once. Check the XRD: it should be single-phase TNO (C2/m) with no Nb2O5, TiO2 or Ta2O5 peaks.
+   **Cool in Ar or cool fast**: slow cooling in air through 900–1000 °C can add missing-Ti defects near particle surfaces.
+   Cooling model (cooling.py): with ~1 µm particles the defects freeze at ~1150–1300 °C, so even air cooling keeps 20–100 % of the Ta electrons. With nanoparticles (~0.2 µm) they freeze near 1000 °C. Cool those in Ar. Regrind and repeat once. Check the XRD: it should be single-phase TNO (C2/m) with no Nb2O5, TiO2 or Ta2O5 peaks.
    *Kinetics note (RESULTS 2026-12-05 11:33): the missing-Ti defects are set during this long high-temperature step. A later short anneal at 900 °C only
    reaches the outer ~0.3 µm of each particle. For the strongest effect, do step 3 in flowing Ar (variant 3b) rather than in air.*
 4. **Split each batch into two halves for the fair comparison** (plus, if possible, a third: step 3 done entirely in Ar):

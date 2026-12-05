@@ -930,3 +930,15 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   Our earlier "air 900 C" numbers (0.3-8 % kept at 5 % Ta) are therefore a pessimistic bound.
 - Remaining risk: slow cooling in air through ~900-1000 C, where cation diffusion is still ~0.1-0.3 um per hour, can add Ti vacancies near the particle surface.
   Recipe change: calcine at 1200-1350 C and cool in Ar, or cool quickly.
+
+## 2026-12-05 13:46 — Cooling model: where Ti vacancies freeze during furnace cooling (cooling.py)
+- Freezing temperature T_f: the remaining cation diffusion length during linear cooling from 1350 C equals the particle radius (Nb-in-rutile D as proxy).
+  Ta electrons kept at 1 % Ta, evaluated at T_f in the cooling gas:
+  | particle radius | cooling | T_f | air | Ar |
+  |---|---|---|---|---|
+  | 0.2 um | 2-20 K/min | 970-1090 C | 2-90 % | 30-100 % |
+  | 1 um | 2-20 K/min | 1150-1310 C | 20-100 % | ~100 % |
+  | 5 um | any | ~1350 C (calcination T) | 70-100 % | 100 % |
+- Reading: for micron particles, cooling in air keeps 20-100 % (much better than the 900 C bound); cooling in Ar keeps essentially all.
+  Nanoparticles (good for rate) freeze lower and lose more in air: for nano-TNO, Ar cooling matters most. Fast cooling raises T_f and helps in either gas.
+- Proxy diffusion coefficient (rutile, Nb tracer) carries a factor ~10 uncertainty -> T_f shifts by ~50-80 C; the qualitative ranking (Ar > fast air > slow air, big > small) is robust.

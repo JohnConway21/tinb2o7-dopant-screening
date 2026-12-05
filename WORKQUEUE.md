@@ -25,4 +25,4 @@
 - [x] LIT_TABLE.md: Ta prediction (~1e-3 median, air) at the level of vacuum-annealed and V-doped TNO; plausible
 - [x] Heat treatment: literature 1000-1350 C; at 1200-1350 C most Ta electrons kept even in air; recipe: calcine hot, cool in Ar (RESULTS)
 - [ ] (after vo, optional pw.x, ~hours) Screen V on Ti in the 30-atom cell with the same rule: is V a shallow donor like Ta? (V-TNO reported ~1e-3 S/cm)
-- [ ] Cooling model: Ti-vacancy formation during furnace cooling (diffusion-limited shell) -> how much does slow air cooling cost vs Ar cooling?
+- [x] Cooling model: micron particles freeze ~1150-1300 C (air 20-100 % kept, Ar ~100 %); nano needs Ar cooling (cooling.py)
