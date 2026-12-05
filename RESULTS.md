@@ -756,7 +756,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - 21:13 battery_guard requested the clean stop (comp_D.EXIT); pw.x finished the step and wrote restart files, JOB DONE 21:51. Snapshot + last positions saved and pushed by the guard.
 - Charger reported "AC attached; not charging" at 1% (45 W adapter); charging resumed by 22:14. comp.py resumes as relax_comp_D_r2 (restart_mode) at >= 12%.
 
-## 2026-12-05 09:30 — relax_comp_D ACCEPTED; FINAL compensation result (both cells computed)
+## 2026-12-05 09:26 — relax_comp_D ACCEPTED; FINAL compensation result (both cells computed)
 - relax_comp_D_r2 accepted by the same stop rule as C at 08:21 (last step dE -0.98 mRy, force 0.026). **E(D) = -12468.40128592 Ry**, 724 electrons.
   The final force step is still running and then exits; vo.py starts automatically after "COMP D COMPLETE".
 - **Reaction D + O2 -> C + TiO2 at dmu_O = 0: dE = -5.29 eV raw, -4.83 eV +polaron, -6.19 eV +polaron +O2 corr.**
@@ -777,19 +777,19 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - H2-annealed: Ta electrons all survive, but O vacancies give pristine ~1-13 S/cm by themselves; Ta adds ~0.1 S/cm (5 %). So the Ta advantage is largest in air/inert
   synthesis, small after a strong H2 reduction. Practical design window: inert-gas or mildly reducing anneal, where pristine stays insulating and most Ta electrons survive.
 
-## 2026-12-05 09:45 — O-vacancy screen started (vo.py)
+## 2026-12-05 09:43 — O-vacancy screen started (vo.py)
 - COMP D COMPLETE 09:36; scf_vo12 started 09:40. Checked: 89 atoms, 714 electrons (720 pristine - 6 for one O), ortho-atomic U, 4 k-points, smearing 0.01 Ry, nspin 1.
 - Site labels verified from the relaxed pristine geometry: O12 Nb(1.82)/Nb(2.06 Å), O16 Nb(1.79)/Ti(2.07), O26 Ti(1.75)/Ti(1.92). Then scf_vo16, scf_vo26, relax of the lowest.
 - accept_watch.sh extended to relax_vo* (same 1 mRy stop rule), before the O-vacancy relax starts.
 
-## 2026-12-05 10:00 — Design map figure (figures/fig_design_map.png, make_design_map.py)
+## 2026-12-05 09:44 — Design map figure (figures/fig_design_map.png, make_design_map.py)
 - Predicted sigma of Ta-doped TNO vs anneal pO2 at 900 C, x = 0.01/0.05/0.10, with the full sensitivity band for x = 0.05.
 - Reading: the whole band lies >= 3.5 orders above air-made pristine at every pO2; Ta electrons are fully kept below pO2 ~1e-12 atm (median) and mostly kept in Ar.
   Pristine under reducing conditions (O-vacancy electrons) is added once vo.py gives E_VO.
 
-## 2026-12-05 10:30 — vo_analysis.py ready (computed E_VO -> Ta vs pristine, one-T and two-T, Schottky check). Tested only with a FAKE energy (code path check, no result).
+## 2026-12-05 10:14 — vo_analysis.py ready (computed E_VO -> Ta vs pristine, one-T and two-T, Schottky check). Tested only with a FAKE energy (code path check, no result).
 
-## 2026-12-05 11:20 — First O-vacancy energy (scf_vo12, UNRELAXED, Nb-Nb bridging O): PRELIMINARY
+## 2026-12-05 11:16 — First O-vacancy energy (scf_vo12, UNRELAXED, Nb-Nb bridging O): PRELIMINARY
 - scf_vo12 E = -10252.48197809 Ry -> E_VO(dmu_O = 0) = 5.98 eV raw (5.75 +pol, 6.43 +pol+O2). Unrelaxed = upper bound; vo16, vo26 and the relax follow.
 - Schottky check now passes: dE_Ti + 2 E_VO = +6.7 eV (was +1 to 2.5 with the calibrated E_VO).
 - **Two-temperature model reproduces air-made pristine: 3e-10 - 6e-9 S/cm (measured ~1e-9).** Ta 5 % air-made 3e-4 - 8e-3 S/cm -> x1e6.
@@ -797,7 +797,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - H2 case not yet reliable: predicted pristine 1e-4 - 7e-3 S/cm vs 13 S/cm measured, i.e. this unrelaxed E_VO is too high for strong reduction
   (relaxation, polaron localisation, vacancy clustering / Magneli-type shear at large delta). Wait for the relaxed value before quoting an H2 Ta gain.
 
-## 2026-12-05 11:45 — Capacity cost of Ta and the optimum Ta content (capacity.py)
+## 2026-12-05 11:25 — Capacity cost of Ta and the optimum Ta content (capacity.py)
 - Theoretical capacity (5 Li per f.u. pristine = 387.7 mAh/g). Each Ta removes one Ti4+/3+ couple and pre-fills one d state (Ta5+/4+ inactive in 1-3 V):
   x = 0.01: -0.8 %, 0.02: -1.6 %, 0.05: -3.9 %, 0.10: -7.6 % (if Ta5+/4+ is active: -0.6/-1.2/-2.9/-5.6 %).
 - Conductivity in air-made material (sensitivity.py medians, 900 C): x = 0.01 6e-4, 0.05 1e-3, 0.10 1e-3 S/cm. Compensation saturates the gain:
@@ -805,7 +805,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - **Design conclusion: x ~ 0.01-0.02 Ta is the optimum for air/inert synthesis (>1e5x pristine conductivity for < 2 % capacity).**
   Higher Ta only pays off with a reducing anneal (where all Ta electrons survive and sigma scales with x).
 
-## 2026-12-05 12:10 — Does Ta remove the electronic bottleneck? (ambipolar.py, order of magnitude)
+## 2026-12-05 11:27 — Does Ta remove the electronic bottleneck? (ambipolar.py, order of magnitude)
 - Li uptake into a particle needs Li+ and e- together: sigma_amb = sigma_e sigma_i/(sigma_e + sigma_i).
   sigma_i from Nernst-Einstein with room-T D_Li = 1e-13 - 1e-11 cm2/s (GITT on TNO/C and single crystals ~1.4e-13; nano/rGO composites ~1e-11)
   and 0.1-0.5 Li per f.u. -> sigma_i ~ 5e-10 - 2e-7 S/cm.
@@ -816,7 +816,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   Ta acts as a permanent "pre-lithiation" level of electrons that is present even in the fully delithiated (charged-anode-empty) state.
 - Caveat: GITT D values already include some electronic limitation; a factor-of-few gain is in line with reported rate improvements of donor-doped TNO.
 
-## 2026-12-05 12:30 — Can Ta be put into TNO? Solubility evidence + the key recipe detail
+## 2026-12-05 11:28 — Can Ta be put into TNO? Solubility evidence + the key recipe detail
 - US 9,806,338 B2 (UT-Battelle/ORNL): TiNb1.8Ta0.2O7 (Ta for 10 % of Nb, sol-gel, 700 C) is single-phase, XRD "assigned to TiNb2O7 with no impurity phase";
   245 mAh/g at 1C, 88 % retention after 1000 cycles at 5C. Ti2Nb10-xTaxO29 (0 < x < 2) also made. Nominal TiNb(2-y)Ta(y)O7 for y up to 1.9 claimed.
 - Shannon radii (CN 6): Ta5+ 0.64 Å = Nb5+ 0.64 Å, Ti4+ 0.605 Å. Ta fits the TNO cation sites; Ti/Nb are already disordered over the same sites in TNO.
@@ -826,7 +826,7 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Our DFT cell has Ta on a Ti-labelled site of the ordered model; with Ti/Nb disorder the same count of electrons results (one per Ta), and screening showed
   the electron goes to host Nb/Ti either way (Ta spin share 0.085).
 
-## 2026-12-05 12:55 — Dong et al. 2025 abstract obtained (Crossref)
+## 2026-12-05 11:29 — Dong et al. 2025 abstract obtained (Crossref)
 - Dong, Liu, Jiang, Liang, Chu, Ma, Sun, Xie, "A stable fast-charging TiNb2O7 anode material enabled by strong Ta-O bonds", Rare Metals 44, 9822 (2025), doi 10.1007/s12598-025-03559-6.
 - Abstract: Ta doping "improves the electrical conductivity, being successfully proved by experimental analyses", increases interlayer spacing, relieves volume strain
   (in-situ XRD); optimum "Ta0.1-TNO": 85.12 % capacity retention after 1500 cycles at 10C. Substitution site / conductivity numbers not in the abstract (paywalled).
@@ -834,15 +834,15 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   our conductivity-vs-capacity optimum is x ~ 0.01-0.02 for conduction alone. Our work supplies the mechanism (free small polaron, not bound to Ta) and the
   synthesis-atmosphere condition (compensation by Ti vacancies), which the abstract does not address.
 
-## 2026-12-05 13:05 — Method check: our polaron barrier method vs literature
+## 2026-12-05 11:30 — Method check: our polaron barrier method vs literature
 - No published polaron energies found for Nb2O5 / Ti2Nb10O29 / other Wadsley-Roth phases besides Griffith 2019 for TNO (0.101 eV trap, already compared).
 - Review (Reticcioli/Franchini, arXiv 1902.04183): DFT+U localizes on one site and gives LARGER hopping barriers than hybrid DFT -> our mobility is conservative.
 - BiVO4 DFT+U benchmark (arXiv 1808.02507): linear interpolation (LERP) 257 meV vs NEB 247 meV vs CDFT 217 meV -> our linear-path barrier (0.112 eV) is an upper bound
   likely within ~5-20 % of NEB. Both effects push the true mobility up, i.e. our conductivity estimates are on the low side (consistent with Voskanyan's 13 S/cm being ~100x above our model).
 
-## 2026-12-05 13:40 — Summary figure figures/fig_summary.png (make_summary_fig.py): (a) dopant share vs pre-set 0.25 rule, (b) fraction of Ta electrons kept vs dmu_O, (c) pristine vs 1 %/5 % Ta, air and Ar 900 C (Ta: sensitivity range; pristine Ar from preliminary E_VO).
+## 2026-12-05 11:32 — Summary figure figures/fig_summary.png (make_summary_fig.py): (a) dopant share vs pre-set 0.25 rule, (b) fraction of Ta electrons kept vs dmu_O, (c) pristine vs 1 %/5 % Ta, air and Ar 900 C (Ta: sensitivity range; pristine Ar from preliminary E_VO).
 
-## 2026-12-05 14:00 — Kinetics: when are the Ti vacancies set? (order of magnitude)
+## 2026-12-05 11:33 — Kinetics: when are the Ti vacancies set? (order of magnitude)
 - Proxy for cation diffusion: 93Nb tracer in rutile, D = 4.7e-7 m2/s exp(-244 kJ/mol / RT) (Sheppard et al., J. Phys. Chem. B 2007; interstitialcy, compared with 44Ti self-diffusion).
   Diffusion length sqrt(Dt): 900 C 4 h ~0.3 um; 1100 C 12 h ~3 um; 1200 C 24 h ~10 um (see printed values).
 - Reading: in a standard solid-state calcination (1100-1200 C, 12-24 h) cation defects equilibrate through micron-size particles; a later few-hour 900 C anneal

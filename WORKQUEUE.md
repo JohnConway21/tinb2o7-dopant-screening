@@ -1,14 +1,14 @@
 # Work queue (Claude, continuous work between simulation checks). Top = next. Mark [x] when done, with commit.
-- [x] Capacity cost of Ta doping -> optimum x ~ 0.01-0.02 (capacity.py, RESULTS 11:45)
-- [x] Rate argument: Ta removes electronic bottleneck; Li uptake speed-up x1.5-x230 at start of lithiation (ambipolar.py, RESULTS 12:10)
-- [x] Ta solubility: Ta in TNO single-phase (US9806338, Ta-for-Nb); recipe must replace Ti, not Nb (RESULTS 12:30)
+- [x] Capacity cost of Ta doping -> optimum x ~ 0.01-0.02 (capacity.py, RESULTS 11:25)
+- [x] Rate argument: Ta removes electronic bottleneck; Li uptake speed-up x1.5-x230 at start of lithiation (ambipolar.py, RESULTS 11:27)
+- [x] Ta solubility: Ta in TNO single-phase (US9806338, Ta-for-Nb); recipe must replace Ti, not Nb (RESULTS 11:28)
 - [x] Synthesis recipe page: SYNTHESIS_RECIPE.md (masses, steps, falsifiable prediction table)
-- [x] Dong 2025: abstract via Crossref, Ta0.1-TNO conductivity improved experimentally (RESULTS 12:55)
+- [x] Dong 2025: abstract via Crossref, Ta0.1-TNO conductivity improved experimentally (RESULTS 11:29)
 - [~] Final report: REPORT_DRAFT.md rewritten (3.6-3.9, conclusion, limits, refs) 13:15; finalize after vo; then publish shareable version
 - [x] Summary figure: figures/fig_summary.png (screening, compensation vs atmosphere, same-treatment sigma); update panel c pristine + H2 after vo
-- [x] Polaron method cross-check: DFT+U and linear path both conservative (RESULTS 13:05)
+- [x] Polaron method cross-check: DFT+U and linear path both conservative (RESULTS 11:30)
 - [ ] After vo runs: vo_analysis final, design map with pristine line, report H2 section
 - [x] Weak points & answers: WEAK_POINTS.md (10 objections)
-- [x] Kinetics: V_Ti set at calcination T (cation diffusion ~um at 1100 C, 0.3 um at 900 C 4 h); calcine in Ar (RESULTS 14:00)
+- [x] Kinetics: V_Ti set at calcination T (cation diffusion ~um at 1100 C, 0.3 um at 900 C 4 h); calcine in Ar (RESULTS 11:33)
 - [ ] Ta-Ta interaction: relaxed 4-Ta cell 1.43 eV below 4x(1-Ta) -> clustering tendency? does it matter for 1-2 % Ta?
 - [ ] Plain-language one-page summary for Dev (what we found, why it matters, what's left)
