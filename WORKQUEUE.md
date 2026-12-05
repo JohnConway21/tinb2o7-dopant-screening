@@ -8,3 +8,7 @@
 - [x] Summary figure: figures/fig_summary.png (screening, compensation vs atmosphere, same-treatment sigma); update panel c pristine + H2 after vo
 - [x] Polaron method cross-check: DFT+U and linear path both conservative (RESULTS 13:05)
 - [ ] After vo runs: vo_analysis final, design map with pristine line, report H2 section
+- [ ] Weak points & answers: every objection a skeptical expert could raise, with our evidence (WEAK_POINTS.md)
+- [ ] Kinetics: are Ti vacancies really at equilibrium after a few-hour 900 C anneal? (cation diffusion in Nb/Ti oxides) -> equilibrium = worst case?
+- [ ] Ta-Ta interaction: relaxed 4-Ta cell 1.43 eV below 4x(1-Ta) -> clustering tendency? does it matter for 1-2 % Ta?
+- [ ] Plain-language one-page summary for Dev (what we found, why it matters, what's left)
