@@ -839,3 +839,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Review (Reticcioli/Franchini, arXiv 1902.04183): DFT+U localizes on one site and gives LARGER hopping barriers than hybrid DFT -> our mobility is conservative.
 - BiVO4 DFT+U benchmark (arXiv 1808.02507): linear interpolation (LERP) 257 meV vs NEB 247 meV vs CDFT 217 meV -> our linear-path barrier (0.112 eV) is an upper bound
   likely within ~5-20 % of NEB. Both effects push the true mobility up, i.e. our conductivity estimates are on the low side (consistent with Voskanyan's 13 S/cm being ~100x above our model).
+
+## 2026-12-05 13:40 — Summary figure figures/fig_summary.png (make_summary_fig.py): (a) dopant share vs pre-set 0.25 rule, (b) fraction of Ta electrons kept vs dmu_O, (c) pristine vs 1 %/5 % Ta, air and Ar 900 C (Ta: sensitivity range; pristine Ar from preliminary E_VO).
