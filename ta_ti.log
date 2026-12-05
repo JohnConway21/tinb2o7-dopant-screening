@@ -74,3 +74,7 @@ Sat Dec 05 09:36:38 skip relax_comp_D_r2 (done)
 Sat Dec 05 09:36:38 COMP D COMPLETE
 Sat Dec 05 09:40:58 built scf_vo12.in
 Sat Dec 05 09:40:58 start scf_vo12
+Sat Dec 05 10:54:15 done scf_vo12: !    total energy              =  -10252.48197809 Ry
+Sat Dec 05 10:54:15 skip scf_vo12 (done)
+Sat Dec 05 10:54:15 built scf_vo16.in
+Sat Dec 05 10:54:16 start scf_vo16

@@ -788,3 +788,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   Pristine under reducing conditions (O-vacancy electrons) is added once vo.py gives E_VO.
 
 ## 2026-12-05 10:30 — vo_analysis.py ready (computed E_VO -> Ta vs pristine, one-T and two-T, Schottky check). Tested only with a FAKE energy (code path check, no result).
+
+## 2026-12-05 11:20 — First O-vacancy energy (scf_vo12, UNRELAXED, Nb-Nb bridging O): PRELIMINARY
+- scf_vo12 E = -10252.48197809 Ry -> E_VO(dmu_O = 0) = 5.98 eV raw (5.75 +pol, 6.43 +pol+O2). Unrelaxed = upper bound; vo16, vo26 and the relax follow.
+- Schottky check now passes: dE_Ti + 2 E_VO = +6.7 eV (was +1 to 2.5 with the calibrated E_VO).
+- **Two-temperature model reproduces air-made pristine: 3e-10 - 6e-9 S/cm (measured ~1e-9).** Ta 5 % air-made 3e-4 - 8e-3 S/cm -> x1e6.
+- Ta gain over pristine, air/Ar, all four model variants (one-T/two-T x +pol/+pol+O2): x500 to x2e6. **The air/inert-case conclusion no longer depends on the model choice.**
+- H2 case not yet reliable: predicted pristine 1e-4 - 7e-3 S/cm vs 13 S/cm measured, i.e. this unrelaxed E_VO is too high for strong reduction
+  (relaxation, polaron localisation, vacancy clustering / Magneli-type shear at large delta). Wait for the relaxed value before quoting an H2 Ta gain.
