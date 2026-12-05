@@ -78,3 +78,7 @@ Sat Dec 05 10:54:15 done scf_vo12: !    total energy              =  -10252.4819
 Sat Dec 05 10:54:15 skip scf_vo12 (done)
 Sat Dec 05 10:54:15 built scf_vo16.in
 Sat Dec 05 10:54:16 start scf_vo16
+Sat Dec 05 12:23:09 done scf_vo16: !    total energy              =  -10252.49985856 Ry
+Sat Dec 05 12:23:09 skip scf_vo16 (done)
+Sat Dec 05 12:23:09 built scf_vo26.in
+Sat Dec 05 12:23:11 start scf_vo26
