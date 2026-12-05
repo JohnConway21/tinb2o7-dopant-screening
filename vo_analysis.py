@@ -45,3 +45,27 @@ if __name__ == "__main__":
             r = [M.sigma(M.solve2(x, 1173, 900, p or 1.0, dti, ev, mu_of=mo)[0]) for x in (0.0, 0.05, 0.10)]
             print(f"     {nme:32s} pristine {r[0]:8.1e} | Ta 5% {r[1]:8.1e} | Ta 10% {r[2]:8.1e} S/cm   gain(5%) x{r[1]/r[0]:.1e}")
     print("\nMeasured references: pristine air-made ~1e-9 S/cm; pristine 5% H2 900 C 1 h: 13.3 S/cm (Voskanyan 2022); Ar 1400 C: delta = 0.16.")
+
+# --- Calibration of the O-vacancy quench temperature (added 2026-12-05) ---
+# The two-temperature model has one free parameter, the temperature T_q at which O vacancies stop refilling on cooling (O diffusion is fast).
+# Fix it so that air-made pristine (900 C anneal) gives the measured ~1e-9 S/cm, then report Ta vs pristine at that T_q. This is a calibration, stated as such.
+def calibrate_Tq(E_VO, dE_Ti, target=1e-9, T_a=1173, p=0.21):
+    lo, hi = 300.0, 1173.0
+    for _ in range(60):
+        m = 0.5 * (lo + hi); s = M.sigma(M.solve2(0.0, T_a, m, p, dE_Ti, E_VO)[0])
+        if s > target: hi = m
+        else: lo = m
+    return 0.5 * (lo + hi)
+if __name__ == "__main__":
+    ev = best_EVO()
+    if ev:
+        E_raw = ev[0]
+        print("\nQuench-temperature calibration (air-made pristine = 1e-9 S/cm):")
+        for lab, a_ti, a_vo in (("+pol", C.POL, -2*0.116), ("+pol+O2", C.POL - C.O2C, -2*0.116 + 0.68)):
+            Tq = calibrate_Tq(E_raw + a_vo, C.dE0 + a_ti)
+            row = []
+            for nme, p in (("air", 0.21), ("Ar 1e-5", 1e-5), ("5% H2", None)):
+                mo = (lambda TT, pp: C.mu(TT, C.p_H2(TT))) if p is None else None
+                s = [M.sigma(M.solve2(x, 1173, Tq, p or 1.0, C.dE0 + a_ti, E_raw + a_vo, mu_of=mo)[0]) for x in (0.0, 0.01, 0.05)]
+                row.append(f"{nme}: pristine {s[0]:.1e}, Ta1% {s[1]:.1e}, Ta5% {s[2]:.1e} (x{s[1]/s[0]:.0e})")
+            print(f"  [{lab}] T_q = {Tq:.0f} K | " + " | ".join(row))

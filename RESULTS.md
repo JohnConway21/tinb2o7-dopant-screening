@@ -956,3 +956,10 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Report wording to change: lower bound of the air/Ar gain "500x" -> state per model: two-T (passes the pristine check) >= 2.5e4x; all variants >= 50x.
 
 ## 2026-12-05 14:05 — relax_vo26 stopped cleanly at 10 % battery (guard 14:00, 'stopped by user request', restart files written); vo.py waits for AC >= 12 % and resumes as relax_vo26_r2.
+
+## 2026-12-05 14:05 — Calibrated two-temperature model (vo_analysis.calibrate_Tq), with the O26 vacancy (unrelaxed, prelim.)
+- One free parameter, the O-vacancy quench temperature T_q, fixed by the measured air-made pristine value (1e-9 S/cm, 900 C anneal):
+  T_q = 721 K (+pol) / 832 K (+pol+O2), i.e. 450-560 C, a plausible temperature for oxygen exchange to stop during cooling.
+- At that calibration (stated as calibration, not prediction): Ta 1 % air-made 2e-4 - 5e-3 S/cm vs pristine 1e-9 -> x2e5 - x5e6;
+  Ar: Ta 1 % 2e-3 - 2e-2 vs pristine 5e-9 - 8e-9 -> x3e5 - x4e6. 5% H2: model pristine 6e-5 - 1e-4 (measured 13 S/cm: point-defect model fails at strong reduction).
+- Will be rerun automatically with the relaxed O26 energy (final_analysis.sh includes vo_analysis).
