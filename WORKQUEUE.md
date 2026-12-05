@@ -23,5 +23,6 @@
 - [x] W consistency: Cui 2023 composition charge-balanced + W electrons trapped -> removed as support (CORRECTION in RESULTS)
 - [x] Input check: Δμ_O vs NIST-JANAF (≤0.016 eV at 900-1100 C) and H2/H2O ΔG (≤0.07 eV) — RESULTS
 - [x] LIT_TABLE.md: Ta prediction (~1e-3 median, air) at the level of vacuum-annealed and V-doped TNO; plausible
-- [ ] Check heat-treatment numbers in recipe vs typical TNO solid-state literature (1100-1350 C, times), cite a source
+- [x] Heat treatment: literature 1000-1350 C; at 1200-1350 C most Ta electrons kept even in air; recipe: calcine hot, cool in Ar (RESULTS)
 - [ ] (after vo, optional pw.x, ~hours) Screen V on Ti in the 30-atom cell with the same rule: is V a shallow donor like Ta? (V-TNO reported ~1e-3 S/cm)
+- [ ] Cooling model: Ti-vacancy formation during furnace cooling (diffusion-limited shell) -> how much does slow air cooling cost vs Ar cooling?

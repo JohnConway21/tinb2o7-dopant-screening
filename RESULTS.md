@@ -920,3 +920,13 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Decision: keep the code values (differences far below other uncertainties); this entry documents the check.
 
 ## 2026-12-05 13:06 — LIT_TABLE.md: reported conductivities of modified TNO vs our Ta prediction. Our air-made Ta median (~1e-3) is at the level of vacuum-annealed and V-doped TNO (~1e-3, both vs ~1e-11 pristine), below H2-reduced (13 S/cm): plausible, not extreme. New lead: V5+-doped TNO reported ~1e-3 S/cm (CEJ 2021, snippet only); V was not screened by us.
+
+## 2026-12-05 13:26 — Calcination temperature: literature check and its effect on compensation
+- Literature TNO solid-state synthesis: Griffith 2019 pellets in air at 1623 K (1350 C) for 96 h, furnace cooled; RSC J. Mater. Chem. A 2025 compositional study 1000 C in O2;
+  solid-state kinetics study (Choi) 800-1400 C. Our recipe's 1100-1200 C, 12-24 h is inside the usual range.
+- Ta electrons kept at x = 0.01 vs calcination T (both corrections bracketed, dilute model, equilibrium at that T):
+  900 C air 1-27 %, Ar 12-99 %; 1100 C air 10-93 %, Ar 81-100 %; 1200 C air 24-100 %, Ar ~100 %; 1350 C air 65-100 %, Ar 100 %.
+- With the kinetics estimate (cation defects set at the calcination T), standard high-T synthesis keeps MOST of the Ta electrons at 1 % Ta, even in air.
+  Our earlier "air 900 C" numbers (0.3-8 % kept at 5 % Ta) are therefore a pessimistic bound.
+- Remaining risk: slow cooling in air through ~900-1000 C, where cation diffusion is still ~0.1-0.3 um per hour, can add Ti vacancies near the particle surface.
+  Recipe change: calcine at 1200-1350 C and cool in Ar, or cool quickly.
