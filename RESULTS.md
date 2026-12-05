@@ -963,3 +963,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - At that calibration (stated as calibration, not prediction): Ta 1 % air-made 2e-4 - 5e-3 S/cm vs pristine 1e-9 -> x2e5 - x5e6;
   Ar: Ta 1 % 2e-3 - 2e-2 vs pristine 5e-9 - 8e-9 -> x3e5 - x4e6. 5% H2: model pristine 6e-5 - 1e-4 (measured 13 S/cm: point-defect model fails at strong reduction).
 - Will be rerun automatically with the relaxed O26 energy (final_analysis.sh includes vo_analysis).
+
+## 2026-12-05 14:14 — Report 3.6 rewritten with the O-vacancy screen, model reality check (one-T discarded), calibrated two-T result; headline range unified to 10^3-10^6x in all documents.

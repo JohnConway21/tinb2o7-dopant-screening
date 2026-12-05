@@ -28,7 +28,7 @@ Written 2026-12-05 by Claude as delegated researcher. Every objection a careful 
 
 ### 5. "Pristine TNO becomes conductive in H2 anyway (Voskanyan 2022). Why bother with Ta?"
 - Yes, and we say so. After a strong H2 anneal the Ta advantage is small.
-- Ta's value is in normal (air) or inert (Ar) processing. Pristine stays insulating there, and Ta-doped is 500–2,000,000× more conductive.
+- Ta's value is in normal (air) or inert (Ar) processing. Pristine stays insulating there, and Ta-doped is 10³–10⁶× more conductive.
 - Not tested by us (hypothesis): O-vacancy electrons can be lost if the powder is re-oxidized (e.g. heated in air later), whereas Ta's electrons are set by composition.
 
 ### 6. "Conductivity isn't capacity or rate. Does this matter for a battery?"

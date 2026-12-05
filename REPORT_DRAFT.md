@@ -64,16 +64,19 @@ So Ta adds one mobile electron per Ta and does not slow it down: conductivity ri
   the worst air-made case is still ≥ 6000× pristine (median ~1e6×).
 
 ### 3.6 Fair comparison: same treatment, with and without Ta
-Combined defect model (Ta, Ti vacancies, O vacancies, polarons; charge balance n = x + 2[V_O] − 4[V_Ti]), with the computed Ti-vacancy reaction
-energy and the first computed O-vacancy energy (unrelaxed Nb–Nb bridging site; relaxed value **[PENDING]**). Two variants:
-one temperature (everything frozen at the 900 °C anneal), or two temperatures (Ti vacancies frozen at 900 °C, O vacancies refill while cooling).
-- **Sanity check passed:** the two-temperature model gives air-made pristine TNO 3e-10–6e-9 S/cm; the measured value is ~1e-9 S/cm.
-  Schottky-type check (dE_Ti + 2E_VO = +6.7 eV) is positive, as it must be.
-- **Made in air or Ar:** Ta-doped (5 %) is 500× to 2,000,000× more conductive than pristine made the same way, in all four model variants.
-  Agrees with Dong 2025 (Ta-doped TNO, conductivity improved, measured).
-  Side note, not used as support: air-made W-doped TNO measured 1.1e-5 vs 1e-9 S/cm (Cui 2023), but its formula W0.06Ti0.91Nb2O7 is charge-balanced by built-in Ti vacancies and our screening finds W electrons trapped on W, so the origin of that gain is unclear.
-- **After a strong H2 anneal:** pristine itself becomes conductive by losing oxygen (13 S/cm measured, Voskanyan 2022). Ta's electrons all survive, but
-  how much they add on top depends on the relaxed O-vacancy energy. **[PENDING]**
+Combined defect model (Ta, Ti vacancies, O vacancies, polarons; charge balance n = x + 2[V_O] − 4[V_Ti]) with the computed Ti-vacancy reaction energy
+and the computed O-vacancy energy. Three O sites screened (unrelaxed): Nb–Nb 5.98, Nb–Ti 5.74, **Ti–Ti 5.14 eV** (easiest; relaxation running **[PENDING]**).
+- **Reality check decides the model variant.** Freezing everything at the 900 °C anneal (one temperature) predicts air-made pristine TNO at 1e-5 S/cm,
+  10,000× above the measured insulator, so that variant is discarded. Letting O vacancies refill while cooling (two temperatures) gives 1e-8–2e-7 S/cm,
+  close to the measured 1e-9. Schottky-type check dE_Ti + 2E_VO = +5.0 eV, positive as required.
+- **Calibrated:** the one free parameter, the temperature where O vacancies stop refilling, is fixed by the measured air-made pristine value.
+  This gives 450–560 °C, a plausible value. At that calibration 1 % Ta beats pristine by 2×10⁵–5×10⁶ in air and 3×10⁵–4×10⁶ in Ar.
+- **Range we quote: 10³–10⁶×** in air or Ar. The low end is the worst case of the full sensitivity analysis; the high end is the calibrated model.
+  Even the discarded variant gives ≥ 50×. Agrees with Dong 2025 (Ta-doped TNO, conductivity improved, measured).
+  Side note, not used as support: air-made W-doped TNO measured 1.1e-5 vs 1e-9 S/cm (Cui 2023), but its formula W0.06Ti0.91Nb2O7 is charge-balanced by built-in
+  Ti vacancies and our screening finds W electrons trapped on W, so the origin of that gain is unclear.
+- **After a strong H2 anneal:** pristine itself conducts (13 S/cm measured, Voskanyan 2022). Our isolated-vacancy model underestimates this, because large O loss
+  in Wadsley–Roth oxides goes into shear structures. So we make no quantitative claim for Ta after strong H2 reduction, beyond "all Ta electrons are kept".
 
 ### 3.7 How much Ta? Capacity cost and the optimum
 - Each Ta costs capacity: heavier atom, one Ti⁴⁺/³⁺ redox couple removed and one d state pre-filled.
@@ -103,7 +106,7 @@ one temperature (everything frozen at the 900 °C anneal), or two temperatures (
 ## 4. Conclusion
 Ta⁵⁺ replacing Ti⁴⁺ is the only screened dopant whose extra electron goes to the TiNb2O7 host. That electron is a mobile small polaron:
 Ta does not hold it (binding < 10 meV), and the trap depth and hop barrier are unchanged. Missing-Ti defects formed during synthesis eat part of
-these electrons. The remainder still makes Ta-doped TNO 500× to 2,000,000× more conductive than pristine TNO made the same way in air or argon,
+these electrons. The remainder still makes Ta-doped TNO 10³–10⁶ times more conductive than pristine TNO made the same way in air or argon,
 which is enough to remove the electronic bottleneck for lithium uptake. The prediction is robust to every uncertain input we varied and agrees with
 three independent experiments (Griffith 2019 and Voskanyan 2022 for electron mobility at known electron count; Dong 2025 for Ta raising the conductivity). Design rules: (1) replace Ti, not Nb; (2) 1–2 % Ta is enough;
 (3) calcine in argon (or another inert gas) rather than air: the missing-Ti defects form during the long high-temperature step, and fewer form without oxygen.
