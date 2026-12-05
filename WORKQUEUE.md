@@ -6,5 +6,5 @@
 - [x] Dong 2025: abstract via Crossref, Ta0.1-TNO conductivity improved experimentally (RESULTS 12:55)
 - [ ] Final report: full write-up (abstract, intro, methods, results, discussion, limits, refs) as a shareable document
 - [ ] Poster/slide figures: one summary figure (mechanism -> compensation -> sigma) 
-- [ ] Cross-check polaron trap depth vs other DFT+U niobate literature (Nb2O5, TiNb2O7, Ti2Nb10O29)
+- [x] Polaron method cross-check: DFT+U and linear path both conservative (RESULTS 13:05)
 - [ ] After vo runs: vo_analysis final, design map with pristine line, report H2 section

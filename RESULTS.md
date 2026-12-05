@@ -833,3 +833,9 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Relation to our work: independent experimental confirmation of the direction (Ta raises TNO conductivity). Their optimum x = 0.1 is set by cycling stability;
   our conductivity-vs-capacity optimum is x ~ 0.01-0.02 for conduction alone. Our work supplies the mechanism (free small polaron, not bound to Ta) and the
   synthesis-atmosphere condition (compensation by Ti vacancies), which the abstract does not address.
+
+## 2026-12-05 13:05 — Method check: our polaron barrier method vs literature
+- No published polaron energies found for Nb2O5 / Ti2Nb10O29 / other Wadsley-Roth phases besides Griffith 2019 for TNO (0.101 eV trap, already compared).
+- Review (Reticcioli/Franchini, arXiv 1902.04183): DFT+U localizes on one site and gives LARGER hopping barriers than hybrid DFT -> our mobility is conservative.
+- BiVO4 DFT+U benchmark (arXiv 1808.02507): linear interpolation (LERP) 257 meV vs NEB 247 meV vs CDFT 217 meV -> our linear-path barrier (0.112 eV) is an upper bound
+  likely within ~5-20 % of NEB. Both effects push the true mobility up, i.e. our conductivity estimates are on the low side (consistent with Voskanyan's 13 S/cm being ~100x above our model).
