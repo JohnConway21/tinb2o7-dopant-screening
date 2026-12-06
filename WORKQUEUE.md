@@ -31,3 +31,4 @@
 - [x] Presentation deck (10 slides): https://claude.ai/artifact/S34cwbErsgcfSBNKDRNQ8Y (source deck/project); update after vo
 - [x] Check: D-cell electrons not on Ta (Ta occ = ionized baseline 2.82); occ_check.py
 - [x] Input check: attempt frequency 13 THz vs Raman 16-30 THz -> consistent, conservative (RESULTS)
+- [~] REPORT.md: final prose report written (abstract, intro, methods, results 3.1-3.6, discussion, limits, conclusion, refs); [PENDING] only relaxed V_O / H2

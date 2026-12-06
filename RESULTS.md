@@ -996,3 +996,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-05 20:14 — relax_vo26_r2: first SCF E = -10252.54341867 Ry (matches scf_vo26 to 1e-6 Ry), initial total force 0.089 Ry/bohr (small: modest relaxation expected). BFGS step 2 running.
 
 ## 2026-12-05 20:21 — V screen chained: v_screen.py (launchd isef.vscreen) waits for 'VO COMPLETE' and no pw.x, then runs screen_V_Ti and screen_V_Ti_rho640 via ta_ti_sc.run. Started and sleeping; still one pw.x (relax_vo26_r2).
+
+## 2026-12-05 20:26 — REPORT.md: final report in prose (from REPORT_DRAFT + all later entries). Only the relaxed O-vacancy value is pending.
