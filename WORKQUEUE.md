@@ -39,3 +39,4 @@
 - [~] vac_site_relax.py chained: relaxes site 1 (and 32 if lower) automatically per revised rule; then comp_sites/comp_analysis with relaxed energies
 - [~] F quick verification: f_screen.py (site screen) + f_nn (binding near/far), auto after vacancy-site screen, logs F QUICK COMPLETE
 - [ ] F full: compensation cells D_F (4 F) and C_F (4 F + V_Ti), relaxed, same stop rule -> dE_F vs dE_Ta; F cutoff check (ecutrho 480)
+- f_comp.py ready (dry-run OK): D_F/C_F builders; 4th F must be a different O class (only 3 copies per site); finalize with the F screen ranking (best class x3 + second-best farthest).
