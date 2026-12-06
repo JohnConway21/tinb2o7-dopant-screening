@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # Ta-substituted TiNb2O7: a donor that adds mobile electrons — and the synthesis condition it needs
 
 Draft written 2026-12-03, updated 2026-12-05, from RESULTS.md (the lab notebook; every number below is traced there).

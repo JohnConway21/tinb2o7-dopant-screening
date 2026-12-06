@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # Reported electronic conductivity of modified TiNb2O7 vs our Ta prediction (room temperature)
 
 Compiled 2026-12-05. Numbers come from abstracts or search snippets unless marked; synthesis and measurement methods differ (pellet density, 2- vs 4-probe),

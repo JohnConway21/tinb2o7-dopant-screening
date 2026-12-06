@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # Plan to the deadline (Dec 25, 2026). Written 2026-12-05 14:50.
 
 ## Compute still to run (one at a time, laptop must be on the charger)

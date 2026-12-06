@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # Abstract (draft, 2026-12-05; H2-case numbers pending the O-vacancy relaxation)
 
 **Tantalum doping makes TiNb2O7 electronically conductive: a first-principles defect study with the synthesis atmosphere included**

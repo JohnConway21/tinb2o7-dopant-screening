@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # The project in plain words (updated 2026-12-05)
 
 ## The problem

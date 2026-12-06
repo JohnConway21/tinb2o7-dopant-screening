@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # Suggested lab test of the prediction: Ti(1−x)Ta(x)Nb2O7 vs pristine TiNb2O7
 
 Written 2026-12-05 by Claude as delegated researcher, from the DFT results in RESULTS.md. This is the experiment that would test the prediction.

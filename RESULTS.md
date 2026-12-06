@@ -998,3 +998,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-05 20:21 — V screen chained: v_screen.py (launchd isef.vscreen) waits for 'VO COMPLETE' and no pw.x, then runs screen_V_Ti and screen_V_Ti_rho640 via ta_ti_sc.run. Started and sleeping; still one pw.x (relax_vo26_r2).
 
 ## 2026-12-05 20:26 — REPORT.md: final report in prose (from REPORT_DRAFT + all later entries). Only the relaxed O-vacancy value is pending.
+
+## 2026-12-05 20:45 — Ti-vacancy SITE check queued (vac_site_screen.py, launchd isef.vacsite; after V SCREEN COMPLETE)
+- relax_comp_C used the Ti site farthest from the 4 Ta (site 2, 5.17 A); never compared with others. Remaining Ti sites by nearest-Ta distance:
+  1 and 31: 3.65 A; 32 and 62: 4.80 A; 2: 5.17 A.
+- Prediction (stated before running): the site nearest Ta is lower than site 2 by 0.1-0.5 eV (V_Ti- attracted to Ta+), i.e. compensation somewhat stronger than computed.
+- Protocol: unrelaxed SCF ranking (nspin 1, conv 1e-6, same geometry recipe as C/D) of sites 2 (reference), 1, 32.
+  Rule: a site > 0.1 eV below site 2 gets a full relax (same stop rule) and the reaction energy is recomputed.
+- Chain now: relax_vo26_r2 (running) -> V screen (2 runs) -> vacancy-site screen (3 SCFs). One pw.x at a time.

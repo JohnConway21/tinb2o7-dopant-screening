@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # Tantalum Doping Makes the TiNb₂O₇ Battery Anode Electronically Conductive: A First-Principles Study Including the Synthesis Atmosphere
 
 *Final report, prose version of REPORT_DRAFT.md. Every number is traced in RESULTS.md (the dated lab notebook). Passages marked [PENDING] wait for the relaxed oxygen-vacancy calculation, which affects only the strong-hydrogen case.*

@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # Weak points and our answers
 
 Written 2026-12-05 by Claude as delegated researcher. Every objection a careful expert could raise, the honest answer, and where the evidence is

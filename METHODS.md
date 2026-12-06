@@ -1,3 +1,5 @@
+> **AI-written (Claude). Not for ISEF submission: Dev writes all submitted text.**
+
 # Methods and parameters (for reproducibility; 2026-12-05)
 
 All runs: Quantum ESPRESSO pw.x 7.5/7.6 (arm64 native build, MPI 3 × OpenMP 2), files in this repository (inputs *.in, outputs *.out).
