@@ -33,6 +33,6 @@
 - [x] Input check: attempt frequency 13 THz vs Raman 16-30 THz -> consistent, conservative (RESULTS)
 - [~] REPORT.md: final prose report written (abstract, intro, methods, results 3.1-3.6, discussion, limits, conclusion, refs); [PENDING] only relaxed V_O / H2
 ## Simulation items (Dev: only sims + analysis from now on, ISEF AI rules)
-- [~] Ti-vacancy site screen: sites 1, 32 vs 2 (vac_site_screen.py, auto after V screen); relax the lowest if > 0.1 eV below site 2
+- [~] Ti-vacancy site screen running (scf_compv2 done, consistent). Revised rule: relax site 1 unless > 1 eV above site 2 unrelaxed; relax 32 if below
 - [ ] If a nearer site is lower: relax_comp_Cv<site>, recompute dE, rerun final_analysis.sh
 - [ ] (optional, later) resume relax_vo26 to the 1 mRy rule (restart_mode) if compute time is left

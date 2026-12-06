@@ -95,3 +95,9 @@ Sun Dec 06 05:44:18 VO COMPLETE
 Sun Dec 06 05:47:05 start screen_V_Ti
 Sun Dec 06 07:03:58 start screen_V_Ti_mix
 Sun Dec 06 08:23:47 V screen stopped unconverged after two attempts (electron on V, share 0.84-0.87 throughout); V SCREEN COMPLETE (skipped, see RESULTS)
+Sun Dec 06 08:25:43 built scf_compv2.in
+Sun Dec 06 08:25:43 start scf_compv2
+Sun Dec 06 09:56:52 done scf_compv2: !    total energy              =  -12284.24641945 Ry
+Sun Dec 06 09:56:52 skip scf_compv2 (done)
+Sun Dec 06 09:56:52 built scf_compv1.in
+Sun Dec 06 09:56:56 start scf_compv1

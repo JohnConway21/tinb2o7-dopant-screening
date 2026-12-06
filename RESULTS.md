@@ -1034,3 +1034,10 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Reading (indicative, not a pass/fail by the rule since unconverged): V behaves like a DEEP donor (electron on V), as predicted beforehand from the d-level argument.
   So the reported V-doped TNO conductivity (~1e-3 S/cm, CEJ 2021) likely has another origin (interstitial V or O loss during synthesis).
 - Decision: stop here (side test) and give the compute to the Ti-vacancy site screen, which tests the main conclusion. Outputs and notes kept.
+
+## 2026-12-06 10:04 — Vacancy-site screen: reference done; decision rule REVISED before seeing sites 1 and 32
+- scf_compv2 (vacancy at site 2, unrelaxed): E = -12284.24641945 Ry, equal to the first SCF of relax_comp_C (-12284.24642060) -> protocol consistent.
+- Relaxation energy of the compensated cell at site 2: E(relaxed C) - E(unrelaxed) = -6.65 eV (most of it in the first BFGS move: r2 started at -12284.62 Ry).
+- Consequence: with relaxation energies of several eV, unrelaxed site differences of a few tenths of an eV can be reversed by relaxation, so the unrelaxed screen
+  only ranks sites coarsely. REVISED RULE (written before sites 1 and 32 are known): fully relax the site nearest Ta (site 1) unless its unrelaxed energy is
+  > 1 eV ABOVE site 2; also relax site 32 if it is below site 2 unrelaxed. Then recompute dE with the relaxed energies. Old rule (> 0.1 eV below) superseded.
