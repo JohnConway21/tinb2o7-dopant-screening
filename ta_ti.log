@@ -114,3 +114,7 @@ Sun Dec 06 14:18:24 done scf_F12: !    total energy              =  -10312.03626
 Sun Dec 06 14:18:24 skip scf_F12 (done)
 Sun Dec 06 14:18:24 built scf_F16.in
 Sun Dec 06 14:18:25 start scf_F16
+Sun Dec 06 15:56:55 done scf_F16: !    total energy              =  -10312.06948862 Ry
+Sun Dec 06 15:56:55 skip scf_F16 (done)
+Sun Dec 06 15:56:55 built scf_F26.in
+Sun Dec 06 15:56:58 start scf_F26

@@ -1085,3 +1085,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Plan change under the Dec 13 deadline (documented): relax site 1 first (lowest by 1.2 eV); site 32 relax deferred until after the F full runs, done only if time remains.
 
 ## 2026-12-06 14:23 — scf_F12 done (F on Nb-Nb O, unrelaxed, nspin 1): E = -10312.03626648 Ry, 721 e, converged. scf_F16 started 14:18.
+
+## 2026-12-06 16:03 — scf_F16 done (F on Nb-Ti O): E = -10312.06948862 Ry, 0.45 eV below F12 (Nb-Nb). scf_F26 (Ti-Ti O) started 15:57.
