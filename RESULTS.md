@@ -1063,3 +1063,10 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Chain (one pw.x at a time): vacancy-site screen (running) -> F site screen + binding test (f_screen.py, "F QUICK COMPLETE")
   -> f_full.py applies criterion 1; if PASS relaxes D_F and C_F (4 F: best O class x3 + second-best class; vacancy site 2 like Ta's C) -> "F FULL COMPLETE"
   -> vac_site_relax.py (Ta vacancy at site 1, revised rule). Estimated ~4 days of plugged-in compute: fits by Dec 13.
+
+## 2026-12-06 11:44 — IMPORTANT (preliminary, unrelaxed): Ti vacancy next to Ta is 1.62 eV lower than at the far site
+- scf_compv1 (vacancy at site 1, 3.65 A from Ta): E_unrel - E_unrel(site 2) = -1.619 eV (prediction was 0.1-0.5 eV lower: the effect is larger than expected).
+- If the relaxation energy were the same, dE0 would be ~ -6.91 eV (vs -5.29) and Ta 1 % made in air would keep 0.02-0.5 % of its electrons (Ar 0.2-6 %),
+  i.e. sigma ~3e-6 - 1e-4 S/cm, still ~3e3-1e5 x pristine but ~50x below the site-2 numbers. NOT final: site 1 is being relaxed next (relaxation at site 2 was 6.65 eV).
+- Chain reordered so Ta's final number (the fallback) is done first: F quick check (site screen + binding) -> Ta site-1 relax -> F full (D_F, C_F).
+- Fairness fix made BEFORE any F result: C_F now puts the Ti vacancy at the Ti NEAREST the F (f_comp.nearest_ti), the analogue of Ta's site 1, instead of site 2.

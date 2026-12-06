@@ -17,12 +17,19 @@ def sites_for(o, o2=None):
     else:
         cand = [k for k in range(1, 91) if lab[k-1] == "O" and k not in base]
     return base + [max(cand, key=dmin)]
+def nearest_ti(fsites):
+    """Ti site closest to the F set (sum of distances), the analogue of Ta's site 1: the V_Ti prefers to sit next to the donors."""
+    s = P.neutral_relax_input(P.final_positions("relax_pristine_neutral_sc")[1], "tmp"); cell = P.cell_of(s)
+    f = np.array(P.final_positions("relax_pristine_neutral_sc")[1]); lab = [a[0] for a in P.split_pos(s)[1]]
+    d = lambda i, j: np.linalg.norm(((f[i-1] - f[j-1]) - np.round(f[i-1] - f[j-1])) @ cell)
+    return min((k for k in range(1, 91) if lab[k-1] == "Ti"), key=lambda k: sorted(d(k, x) for x in fsites)[0] + 0.01 * sum(d(k, x) for x in fsites))
 def build(o, vac=None, name="D_F", o2=None):
     f = P.final_positions("relax_pristine_neutral_sc")[1]
     s = P.neutral_relax_input(f, "comp_" + name)
     s = s.replace("ntyp = 3,", "ntyp = 4,").replace("  Ti  47.8670 Ti.pbe-spn-kjpaw_psl.1.0.0.UPF\n", "  Ti  47.8670 Ti.pbe-spn-kjpaw_psl.1.0.0.UPF\n" + F_SPECIES)
     lines = s.split("\n"); a0 = lines.index("ATOMIC_POSITIONS crystal"); fs = sites_for(o, o2)
     for k in fs: assert lines[a0 + k].split()[0] == "O"; lines[a0 + k] = "  F " + lines[a0 + k].split(None, 1)[1]
+    if vac == "near": vac = nearest_ti(fs)
     if vac:
         assert lines[a0 + vac].split()[0] == "Ti"; del lines[a0 + vac]
     s = "\n".join(lines)
