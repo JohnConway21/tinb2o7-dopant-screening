@@ -1077,3 +1077,9 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   site 1 (unrelaxed shift):   900 C air 0.02-0.5 %, Ar 0.2-6 %; 1200 C air 1-20 %, Ar 10-90 %; 1350 C air 5-50 %, Ar 50-100 %.
 - Reading: if the near-Ta vacancy holds after relaxation, the synthesis condition matters MORE: hot calcination in argon keeps half or more of the
   Ta electrons, air at 900 C keeps almost none. The furnace finding becomes the central result. Final numbers after relax_comp_Cv1.
+
+## 2026-12-06 12:41 — Ti-vacancy site screen COMPLETE (unrelaxed): vacancies are attracted to Ta
+- E_unrel - E_unrel(site 2): site 1 (3.65 A from Ta) -1.619 eV; site 32 (4.80 A) -0.406 eV; site 2 (5.17 A) 0. Monotonic with distance to Ta
+  (V_Ti- attracted to Ta+). scf_compv32 E = -12284.27624624 Ry, 712 e, converged.
+- Prediction (0.1-0.5 eV lower near Ta) was right in sign, too small in size.
+- Plan change under the Dec 13 deadline (documented): relax site 1 first (lowest by 1.2 eV); site 32 relax deferred until after the F full runs, done only if time remains.

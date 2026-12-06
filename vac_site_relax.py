@@ -13,7 +13,7 @@ if __name__ == "__main__":
         time.sleep(300)
     e2, e1, e32 = E("scf_compv2"), E("scf_compv1"), E("scf_compv32")
     d1, d32 = (e1 - e2) * RY, (e32 - e2) * RY
-    todo = ([1] if d1 <= 1.0 else []) + ([32] if d32 < 0 else [])
+    todo = ([1] if d1 <= 1.0 else [])   # 2026-12-06: site 32 (-0.41 eV, 1.2 eV above site 1) deferred to after the F full runs because of the Dec 13 deadline
     T.log(f"VAC SITE rule: site1 {d1:+.3f} eV, site32 {d32:+.3f} eV vs site2 (unrelaxed) -> relax {todo or 'none'}")
     for v in todo: T.run(f"relax_comp_Cv{v}", lambda v=v: build(v))
     T.log("VAC SITE RELAX COMPLETE")
