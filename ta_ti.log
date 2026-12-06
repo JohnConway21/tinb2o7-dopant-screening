@@ -101,3 +101,7 @@ Sun Dec 06 09:56:52 done scf_compv2: !    total energy              =  -12284.24
 Sun Dec 06 09:56:52 skip scf_compv2 (done)
 Sun Dec 06 09:56:52 built scf_compv1.in
 Sun Dec 06 09:56:56 start scf_compv1
+Sun Dec 06 11:24:32 done scf_compv1: !    total energy              =  -12284.36542763 Ry
+Sun Dec 06 11:24:32 skip scf_compv1 (done)
+Sun Dec 06 11:24:32 built scf_compv32.in
+Sun Dec 06 11:24:33 start scf_compv32

@@ -1070,3 +1070,10 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   i.e. sigma ~3e-6 - 1e-4 S/cm, still ~3e3-1e5 x pristine but ~50x below the site-2 numbers. NOT final: site 1 is being relaxed next (relaxation at site 2 was 6.65 eV).
 - Chain reordered so Ta's final number (the fallback) is done first: F quick check (site screen + binding) -> Ta site-1 relax -> F full (D_F, C_F).
 - Fairness fix made BEFORE any F result: C_F now puts the Ti vacancy at the Ti NEAREST the F (f_comp.nearest_ti), the analogue of Ta's site 1, instead of site 2.
+
+## 2026-12-06 12:03 — Synthesis dependence with the (preliminary) site-1 vacancy shift
+- Ta 1 % electrons kept, equilibrium at the calcination T, both corrections bracketed:
+  site 2 (computed):          900 C air 1-30 %, Ar 10-100 %; 1200 C air 20-100 %, Ar ~100 %; 1350 C air 70-100 %, Ar 100 %.
+  site 1 (unrelaxed shift):   900 C air 0.02-0.5 %, Ar 0.2-6 %; 1200 C air 1-20 %, Ar 10-90 %; 1350 C air 5-50 %, Ar 50-100 %.
+- Reading: if the near-Ta vacancy holds after relaxation, the synthesis condition matters MORE: hot calcination in argon keeps half or more of the
+  Ta electrons, air at 900 C keeps almost none. The furnace finding becomes the central result. Final numbers after relax_comp_Cv1.
