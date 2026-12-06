@@ -1018,3 +1018,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Done: relax_vo26_r2.accepted written with this reason (so the pipeline treats it as done), clean stop requested (vo26_relax.EXIT; restart files kept).
   E_VO is reported as an UPPER BOUND (partially relaxed). Can be resumed later with restart_mode.
 - Next (automatic): VO COMPLETE -> V screen (screen_V_Ti, screen_V_Ti_rho640) -> Ti-vacancy site screen (scf_compv2, 1, 32).
+
+## 2026-12-06 05:48 — screen_V_Ti started 05:47 (30 atoms, 241 e as for Ta, ortho-atomic U). Prediction on record: V keeps its electron (share > 0.5). ~1 h; then screen_V_Ti_rho640, then the Ti-vacancy site screen.

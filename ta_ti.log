@@ -89,3 +89,7 @@ Sat Dec 05 13:56:19 built relax_vo26.in
 Sat Dec 05 13:56:20 start relax_vo26
 Sat Dec 05 16:26:16 start relax_vo26_r2
 Sun Dec  6 05:43:49 EST 2026 relax_vo26_r2 accepted early (priority to vacancy-site screen; partial relaxation, upper bound), requested clean stop
+Sun Dec 06 05:44:18 done relax_vo26_r2: !    total energy              =  -10252.56025130 Ry
+Sun Dec 06 05:44:18 skip relax_vo26_r2 (done)
+Sun Dec 06 05:44:18 VO COMPLETE
+Sun Dec 06 05:47:05 start screen_V_Ti
