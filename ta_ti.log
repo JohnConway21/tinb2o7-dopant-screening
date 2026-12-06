@@ -87,3 +87,4 @@ Sat Dec 05 13:56:18 skip scf_vo26 (done)
 Sat Dec 05 13:56:19 VO screen: O12 -10252.481978, O16 -10252.499859, O26 -10252.543418 -> relax O26
 Sat Dec 05 13:56:19 built relax_vo26.in
 Sat Dec 05 13:56:20 start relax_vo26
+Sat Dec 05 16:26:16 start relax_vo26_r2
