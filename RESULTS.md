@@ -1043,3 +1043,14 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   > 1 eV ABOVE site 2; also relax site 32 if it is below site 2 unrelaxed. Then recompute dE with the relaxed energies. Old rule (> 0.1 eV below) superseded.
 
 ## 2026-12-06 10:04 — vac_site_relax.py chained (launchd isef.vacrelax): after VAC SITE SCREEN COMPLETE it applies the revised rule automatically and relaxes site 1 (and 32 if lower) as relax_comp_Cv<site> with the same settings; accept_watch 1 mRy rule applies. ~1 day per relax.
+
+## 2026-12-06 10:25 — NEW DIRECTION (Dev's choice): fluorine (F on O) vs Ta. Quick ~1-day verification queued first
+- Literature: TiNb2O6F made in one patent (US 12,559,430, with carbon coating); no peer-reviewed study of F in TNO, its electrons, or compensation (two searches).
+- Why F: anion donor, one electron per F; F has no d orbitals, so the electron cannot stay on the dopant (the failure mode of W/Mo/V); light; removes no Ti couple.
+- Capacity, same donor-electron count: 0.01 e/f.u. Ta -0.78 % vs F -0.21 %; 0.05: Ta -3.85 % vs F -1.04 %; 0.10: Ta -7.56 % vs F -2.08 % (capacity.py). F costs ~3.7x less.
+- Quick verification (runs after the Ti-vacancy site screen, before the long site-1 relax):
+  1. f_screen.py: F on O12/O16/O26, unrelaxed SCF nspin 1 (721 e) -> F site preference (~4.5 h).
+  2. f_nn.py: electron seeded on the Nb nearest F (bonded, ~1.8 A) vs the farthest copy of the same Nb site (~4.2 A; the cell's tripled axis is short,
+     so "far" is only ~4 A, a stated limit). Rule as for Ta: |dE| < 0.03 eV -> free. ~6 h.
+  Pass = F electron free like Ta, at ~1/4 of the capacity cost. Then the full comparison: compensation cells for F (4 F, with/without a Ti vacancy, relaxed), ~2 days.
+- F pseudopotential: F.pbe-n-kjpaw_psl.1.0.0.UPF (pslibrary 1.0.0 PAW, Z 7; suggested rho cutoff ~316 Ry vs our 240: cutoff check planned).

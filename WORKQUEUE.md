@@ -37,3 +37,5 @@
 - [ ] If a nearer site is lower: relax_comp_Cv<site>, recompute dE, rerun final_analysis.sh
 - [ ] (optional, later) resume relax_vo26 to the 1 mRy rule (restart_mode) if compute time is left
 - [~] vac_site_relax.py chained: relaxes site 1 (and 32 if lower) automatically per revised rule; then comp_sites/comp_analysis with relaxed energies
+- [~] F quick verification: f_screen.py (site screen) + f_nn (binding near/far), auto after vacancy-site screen, logs F QUICK COMPLETE
+- [ ] F full: compensation cells D_F (4 F) and C_F (4 F + V_Ti), relaxed, same stop rule -> dE_F vs dE_Ta; F cutoff check (ecutrho 480)
