@@ -6,19 +6,22 @@
 # same class chosen farthest from the others. Vacancy site: the lowest from the Ti-vacancy screen (default 2 = same as Ta's C, for like-for-like).
 import sys, numpy as np, pipeline_relaxed_ref as P
 F_SPECIES = "  F   18.9984 F.pbe-n-kjpaw_psl.1.0.0.UPF\n"
-def sites_for(o):
+def sites_for(o, o2=None):
     s = P.neutral_relax_input(P.final_positions("relax_pristine_neutral_sc")[1], "tmp"); cell = P.cell_of(s)
     f = np.array(P.final_positions("relax_pristine_neutral_sc")[1]); lab = [a[0] for a in P.split_pos(s)[1]]
     base = [o, (o - 1 + 30) % 90 + 1, (o - 1 + 60) % 90 + 1]
     def dmin(k): return min(np.linalg.norm(((f[k-1] - f[b-1]) - np.round(f[k-1] - f[b-1])) @ cell) for b in base)
     # same-class O in copy 1: equivalent by the 30-atom basis are only k, k+30, k+60, so take the O with the same neighbour types farthest away
-    cand = [k for k in range(1, 91) if lab[k-1] == "O" and k not in base]
+    if o2:   # second-best O class from the F screen: its copy farthest from the three F already placed
+        cand = [(o2 - 1 + c) % 90 + 1 for c in (0, 30, 60)]
+    else:
+        cand = [k for k in range(1, 91) if lab[k-1] == "O" and k not in base]
     return base + [max(cand, key=dmin)]
-def build(o, vac=None, name="D_F"):
+def build(o, vac=None, name="D_F", o2=None):
     f = P.final_positions("relax_pristine_neutral_sc")[1]
     s = P.neutral_relax_input(f, "comp_" + name)
     s = s.replace("ntyp = 3,", "ntyp = 4,").replace("  Ti  47.8670 Ti.pbe-spn-kjpaw_psl.1.0.0.UPF\n", "  Ti  47.8670 Ti.pbe-spn-kjpaw_psl.1.0.0.UPF\n" + F_SPECIES)
-    lines = s.split("\n"); a0 = lines.index("ATOMIC_POSITIONS crystal"); fs = sites_for(o)
+    lines = s.split("\n"); a0 = lines.index("ATOMIC_POSITIONS crystal"); fs = sites_for(o, o2)
     for k in fs: assert lines[a0 + k].split()[0] == "O"; lines[a0 + k] = "  F " + lines[a0 + k].split(None, 1)[1]
     if vac:
         assert lines[a0 + vac].split()[0] == "Ti"; del lines[a0 + vac]

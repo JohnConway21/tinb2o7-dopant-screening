@@ -1054,3 +1054,12 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
      so "far" is only ~4 A, a stated limit). Rule as for Ta: |dE| < 0.03 eV -> free. ~6 h.
   Pass = F electron free like Ta, at ~1/4 of the capacity cost. Then the full comparison: compensation cells for F (4 F, with/without a Ti vacancy, relaxed), ~2 days.
 - F pseudopotential: F.pbe-n-kjpaw_psl.1.0.0.UPF (pslibrary 1.0.0 PAW, Z 7; suggested rho cutoff ~316 Ry vs our 240: cutoff check planned).
+
+## 2026-12-06 10:30 — Dev's rules for the fluorine study; automated decision chain
+- Dev: keep Ta (saved as git tag ta-result-2026-12-06). If within a week fluorine is not FOR SURE better than Ta and pristine, drop it and return to Ta.
+  All simulations must be done by Sunday 2026-12-13 (interpreted as next Sunday; Dev told to correct if today was meant).
+- Criteria fixed before any F result: (1) F electron free (binding test > -0.03 eV, seeded moments > 0.3); (2) compensation dE_F >= dE_Ta in all
+  correction variants; (3) more conductivity than Ta at the same capacity cost and >> pristine. Any failure -> back to Ta.
+- Chain (one pw.x at a time): vacancy-site screen (running) -> F site screen + binding test (f_screen.py, "F QUICK COMPLETE")
+  -> f_full.py applies criterion 1; if PASS relaxes D_F and C_F (4 F: best O class x3 + second-best class; vacancy site 2 like Ta's C) -> "F FULL COMPLETE"
+  -> vac_site_relax.py (Ta vacancy at site 1, revised rule). Estimated ~4 days of plugged-in compute: fits by Dec 13.

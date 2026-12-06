@@ -9,7 +9,7 @@ def build(v):
     Cm.VAC = v; s = Cm.tno(True).replace("prefix = 'comp_C'", f"prefix = 'comp_Cv{v}'")
     assert f"prefix = 'comp_Cv{v}'" in s and "calculation = 'relax'" in s and "nat = 89," in s; return s
 if __name__ == "__main__":
-    while "VAC SITE SCREEN COMPLETE" not in open("ta_ti.log").read() or "F QUICK COMPLETE" not in open("ta_ti.log").read() or subprocess.run(["pgrep", "-x", "pw.x"], capture_output=True).returncode == 0:
+    while "VAC SITE SCREEN COMPLETE" not in open("ta_ti.log").read() or "F FULL COMPLETE" not in open("ta_ti.log").read() or subprocess.run(["pgrep", "-x", "pw.x"], capture_output=True).returncode == 0:
         time.sleep(300)
     e2, e1, e32 = E("scf_compv2"), E("scf_compv1"), E("scf_compv32")
     d1, d32 = (e1 - e2) * RY, (e32 - e2) * RY
