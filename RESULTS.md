@@ -1008,3 +1008,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Chain now: relax_vo26_r2 (running) -> V screen (2 runs) -> vacancy-site screen (3 SCFs). One pw.x at a time.
 
 ## 2026-12-05 21:43 — relax_vo26_r2 step 2: E = -10252.54976487 Ry (-6.3 mRy vs step 1) -> E_VO(0) raw ~5.05 eV (still relaxing). Calibrated air/Ar Ta gain unchanged in order of magnitude (see vo_analysis output).
+
+## 2026-12-06 04:03 — relax_vo26_r2 step 4: E = -10252.56025130 Ry; step drops 6.3, 4.8, 5.7 mRy (not yet near the 1 mRy rule); E_VO raw now ~4.91 eV. Calibrated Ta gain in air/Ar unchanged in order of magnitude.
