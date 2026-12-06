@@ -1024,3 +1024,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-06 06:04 — share.py: automated dopant-share calculation (rule from screen_donors.py header); reproduces Ta 0.085 and Mo 0.797 from the existing outputs. Will score the V screen identically.
 
 ## 2026-12-06 07:04 — V screen: first attempt (screen_V_Ti) stuck at SCF accuracy ~1e-3 Ry for 20+ iterations (35 total, total magnetization 1.00); stopped, output kept (screen_V_Ti.out + .stopped_note). Rerun as screen_V_Ti_mix: same physics, gentler mixing (beta 0.1, local-TF, maxstep 200). Started 07:04. A hard-to-converge SCF itself hints at competing localized states on V.
+
+## 2026-12-06 07:23 — Unconverged first V attempt (screen_V_Ti, iteration 35, accuracy ~1e-3 Ry): dopant share 0.842 (V moment 1.08, next Nb6 0.08), i.e. electron sitting on V, consistent with the prediction (deep). NOT a result: waiting for the converged rerun (screen_V_Ti_mix).
