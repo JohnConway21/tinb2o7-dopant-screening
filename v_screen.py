@@ -5,6 +5,6 @@ import time, subprocess, ta_ti_sc as T
 if __name__ == "__main__":
     while "VO COMPLETE" not in open("ta_ti.log").read() or subprocess.run(["pgrep", "-x", "pw.x"], capture_output=True).returncode == 0:
         time.sleep(300)
-    for n in ("screen_V_Ti", "screen_V_Ti_rho640"):
+    for n in ("screen_V_Ti_mix", "screen_V_Ti_mix_rho640"):   # 2026-12-06: first attempt stuck at 1e-3 Ry; gentler mixing
         T.run(n, lambda n=n: open(n + ".in").read())
     T.log("V SCREEN COMPLETE")

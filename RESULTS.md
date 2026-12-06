@@ -1022,3 +1022,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-06 05:48 — screen_V_Ti started 05:47 (30 atoms, 241 e as for Ta, ortho-atomic U). Prediction on record: V keeps its electron (share > 0.5). ~1 h; then screen_V_Ti_rho640, then the Ti-vacancy site screen.
 
 ## 2026-12-06 06:04 — share.py: automated dopant-share calculation (rule from screen_donors.py header); reproduces Ta 0.085 and Mo 0.797 from the existing outputs. Will score the V screen identically.
+
+## 2026-12-06 07:04 — V screen: first attempt (screen_V_Ti) stuck at SCF accuracy ~1e-3 Ry for 20+ iterations (35 total, total magnetization 1.00); stopped, output kept (screen_V_Ti.out + .stopped_note). Rerun as screen_V_Ti_mix: same physics, gentler mixing (beta 0.1, local-TF, maxstep 200). Started 07:04. A hard-to-converge SCF itself hints at competing localized states on V.
