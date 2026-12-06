@@ -24,7 +24,7 @@
 - [x] Input check: Δμ_O vs NIST-JANAF (≤0.016 eV at 900-1100 C) and H2/H2O ΔG (≤0.07 eV) — RESULTS
 - [x] LIT_TABLE.md: Ta prediction (~1e-3 median, air) at the level of vacuum-annealed and V-doped TNO; plausible
 - [x] Heat treatment: literature 1000-1350 C; at 1200-1350 C most Ta electrons kept even in air; recipe: calcine hot, cool in Ar (RESULTS)
-- [~] V-on-Ti screen: inputs ready (screen_V_Ti.in, _rho640.in), prediction stated (deep); run after VO COMPLETE
+- [~] V-on-Ti screen: auto-starts after VO COMPLETE (v_screen.py, isef.vscreen)
 - [x] Cooling model: micron particles freeze ~1150-1300 C (air 20-100 % kept, Ar ~100 %); nano needs Ar cooling (cooling.py)
 - [x] PLAN.md: compute + writing schedule to Dec 25
 - [x] SUMMARY_FOR_DEV synced (recipe: hot calcination, Ar/fast cooling); ABSTRACT ok (re-sync after vo)
