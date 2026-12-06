@@ -35,3 +35,4 @@
 ## Simulation items (Dev: only sims + analysis from now on, ISEF AI rules)
 - [~] Ti-vacancy site screen: sites 1, 32 vs 2 (vac_site_screen.py, auto after V screen); relax the lowest if > 0.1 eV below site 2
 - [ ] If a nearer site is lower: relax_comp_Cv<site>, recompute dE, rerun final_analysis.sh
+- [ ] (optional, later) resume relax_vo26 to the 1 mRy rule (restart_mode) if compute time is left

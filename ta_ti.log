@@ -88,3 +88,4 @@ Sat Dec 05 13:56:19 VO screen: O12 -10252.481978, O16 -10252.499859, O26 -10252.
 Sat Dec 05 13:56:19 built relax_vo26.in
 Sat Dec 05 13:56:20 start relax_vo26
 Sat Dec 05 16:26:16 start relax_vo26_r2
+Sun Dec  6 05:43:49 EST 2026 relax_vo26_r2 accepted early (priority to vacancy-site screen; partial relaxation, upper bound), requested clean stop

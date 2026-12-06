@@ -1010,3 +1010,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-05 21:43 — relax_vo26_r2 step 2: E = -10252.54976487 Ry (-6.3 mRy vs step 1) -> E_VO(0) raw ~5.05 eV (still relaxing). Calibrated air/Ar Ta gain unchanged in order of magnitude (see vo_analysis output).
 
 ## 2026-12-06 04:03 — relax_vo26_r2 step 4: E = -10252.56025130 Ry; step drops 6.3, 4.8, 5.7 mRy (not yet near the 1 mRy rule); E_VO raw now ~4.91 eV. Calibrated Ta gain in air/Ar unchanged in order of magnitude.
+
+## 2026-12-06 05:44 — DECISION: relax_vo26 stopped early (deviation from the 1 mRy stop rule, documented)
+- relax_vo26_r2 after 4 BFGS steps: E = -10252.56025130 Ry, E_VO(0) raw 4.91 eV; step drops 6.3, 4.8, 5.7 mRy (slow; might need ~1 more day).
+- Reason: this number only matters for the strong-H2 case, where the isolated-vacancy model is known to be inadequate (shear structures). In air/Ar the calibrated
+  Ta gain did not change across steps (x1e5-x5e6). The Ti-vacancy SITE screen (queued) tests the main air/Ar conclusion and is the better use of compute now.
+- Done: relax_vo26_r2.accepted written with this reason (so the pipeline treats it as done), clean stop requested (vo26_relax.EXIT; restart files kept).
+  E_VO is reported as an UPPER BOUND (partially relaxed). Can be resumed later with restart_mode.
+- Next (automatic): VO COMPLETE -> V screen (screen_V_Ti, screen_V_Ti_rho640) -> Ti-vacancy site screen (scf_compv2, 1, 32).
