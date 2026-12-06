@@ -94,3 +94,4 @@ Sun Dec 06 05:44:18 skip relax_vo26_r2 (done)
 Sun Dec 06 05:44:18 VO COMPLETE
 Sun Dec 06 05:47:05 start screen_V_Ti
 Sun Dec 06 07:03:58 start screen_V_Ti_mix
+Sun Dec 06 08:23:47 V screen stopped unconverged after two attempts (electron on V, share 0.84-0.87 throughout); V SCREEN COMPLETE (skipped, see RESULTS)

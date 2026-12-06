@@ -1026,3 +1026,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-06 07:04 — V screen: first attempt (screen_V_Ti) stuck at SCF accuracy ~1e-3 Ry for 20+ iterations (35 total, total magnetization 1.00); stopped, output kept (screen_V_Ti.out + .stopped_note). Rerun as screen_V_Ti_mix: same physics, gentler mixing (beta 0.1, local-TF, maxstep 200). Started 07:04. A hard-to-converge SCF itself hints at competing localized states on V.
 
 ## 2026-12-06 07:23 — Unconverged first V attempt (screen_V_Ti, iteration 35, accuracy ~1e-3 Ry): dopant share 0.842 (V moment 1.08, next Nb6 0.08), i.e. electron sitting on V, consistent with the prediction (deep). NOT a result: waiting for the converged rerun (screen_V_Ti_mix).
+
+## 2026-12-06 08:23 — V-on-Ti screen: NOT converged in two attempts -> reported as indicative only
+- screen_V_Ti (beta 0.3): stuck at ~1e-3 Ry after iteration ~15 (35 total). screen_V_Ti_mix (beta 0.1, local-TF): stuck at ~7e-3 Ry (42 total).
+- In every late iteration of both runs the extra spin sits on V: dopant share 0.84 / 0.87 (V moment 1.07-1.08, next metal 0.07-0.08).
+  Ta, W, Mo and Nb screens all converged with the original settings; V's failure to converge is consistent with a localized V4+ state competing with others.
+- Reading (indicative, not a pass/fail by the rule since unconverged): V behaves like a DEEP donor (electron on V), as predicted beforehand from the d-level argument.
+  So the reported V-doped TNO conductivity (~1e-3 S/cm, CEJ 2021) likely has another origin (interstitial V or O loss during synthesis).
+- Decision: stop here (side test) and give the compute to the Ti-vacancy site screen, which tests the main conclusion. Outputs and notes kept.
