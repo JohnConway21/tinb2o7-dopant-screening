@@ -1006,3 +1006,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Protocol: unrelaxed SCF ranking (nspin 1, conv 1e-6, same geometry recipe as C/D) of sites 2 (reference), 1, 32.
   Rule: a site > 0.1 eV below site 2 gets a full relax (same stop rule) and the reaction energy is recomputed.
 - Chain now: relax_vo26_r2 (running) -> V screen (2 runs) -> vacancy-site screen (3 SCFs). One pw.x at a time.
+
+## 2026-12-05 21:43 — relax_vo26_r2 step 2: E = -10252.54976487 Ry (-6.3 mRy vs step 1) -> E_VO(0) raw ~5.05 eV (still relaxing). Calibrated air/Ar Ta gain unchanged in order of magnitude (see vo_analysis output).
