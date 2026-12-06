@@ -108,3 +108,9 @@ Sun Dec 06 11:24:33 start scf_compv32
 Sun Dec 06 12:40:37 done scf_compv32: !    total energy              =  -12284.27624624 Ry
 Sun Dec 06 12:40:37 skip scf_compv32 (done)
 Sun Dec 06 12:40:37 VAC SITE SCREEN COMPLETE
+Sun Dec 06 12:44:54 built scf_F12.in
+Sun Dec 06 12:44:54 start scf_F12
+Sun Dec 06 14:18:24 done scf_F12: !    total energy              =  -10312.03626648 Ry
+Sun Dec 06 14:18:24 skip scf_F12 (done)
+Sun Dec 06 14:18:24 built scf_F16.in
+Sun Dec 06 14:18:25 start scf_F16
