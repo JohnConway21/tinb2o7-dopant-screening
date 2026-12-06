@@ -1041,3 +1041,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Consequence: with relaxation energies of several eV, unrelaxed site differences of a few tenths of an eV can be reversed by relaxation, so the unrelaxed screen
   only ranks sites coarsely. REVISED RULE (written before sites 1 and 32 are known): fully relax the site nearest Ta (site 1) unless its unrelaxed energy is
   > 1 eV ABOVE site 2; also relax site 32 if it is below site 2 unrelaxed. Then recompute dE with the relaxed energies. Old rule (> 0.1 eV below) superseded.
+
+## 2026-12-06 10:04 — vac_site_relax.py chained (launchd isef.vacrelax): after VAC SITE SCREEN COMPLETE it applies the revised rule automatically and relaxes site 1 (and 32 if lower) as relax_comp_Cv<site> with the same settings; accept_watch 1 mRy rule applies. ~1 day per relax.
