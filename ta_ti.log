@@ -118,3 +118,9 @@ Sun Dec 06 15:56:55 done scf_F16: !    total energy              =  -10312.06948
 Sun Dec 06 15:56:55 skip scf_F16 (done)
 Sun Dec 06 15:56:55 built scf_F26.in
 Sun Dec 06 15:56:58 start scf_F26
+Sun Dec 06 17:44:49 done scf_F26: !    total energy              =  -10312.10240426 Ry
+Sun Dec 06 17:44:49 skip scf_F26 (done)
+Sun Dec 06 17:44:49 F screen: O12 -10312.036266, O16 -10312.069489, O26 -10312.102404 -> F at O26; binding test near Nb5 (3.58 A) vs far Nb35 (6.50 A)
+Sun Dec 06 17:44:49 F SCREEN COMPLETE
+Sun Dec 06 17:44:49 built scf_F26_nn5.in
+Sun Dec 06 17:44:51 start scf_F26_nn5

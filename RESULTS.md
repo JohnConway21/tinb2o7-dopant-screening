@@ -1087,3 +1087,9 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-06 14:23 — scf_F12 done (F on Nb-Nb O, unrelaxed, nspin 1): E = -10312.03626648 Ry, 721 e, converged. scf_F16 started 14:18.
 
 ## 2026-12-06 16:03 — scf_F16 done (F on Nb-Ti O): E = -10312.06948862 Ry, 0.45 eV below F12 (Nb-Nb). scf_F26 (Ti-Ti O) started 15:57.
+
+## 2026-12-06 18:03 — F site screen COMPLETE (unrelaxed, nspin 1, 721 e)
+- E: F on O12 (Nb-Nb) -10312.036266, O16 (Nb-Ti) -10312.069489, **O26 (Ti-Ti) -10312.102404 Ry** -> F prefers the Ti-Ti bridging O (0.45 eV below O16, 0.90 below O12).
+  Same site order as the O vacancy (O26 easiest to remove): F replaces the most weakly bound O.
+- Binding test started (scf_F26_nn5 then nn35): electron seeded on the Nb nearest F (3.58 A; F's direct neighbours are two Ti) vs the far copy (6.50 A).
+  Limit: this tests the nearest Nb, not the two Ti bonded to F; in TNO the polaron sits on Nb, so Nb is the relevant site.
