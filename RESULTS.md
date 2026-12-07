@@ -1117,3 +1117,10 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   a cation-site donor whose d level lies above the host band (Ta) beats an anion-site donor (F) that traps by Coulomb attraction.
 
 ## 2026-12-07 02:05 — comp_analysis.py now uses min(E(relax_comp_C), E(relax_comp_Cv1)) so the final Ta numbers update automatically when the site-1 vacancy relax lands (all downstream scripts read comp_analysis).
+
+## 2026-12-07 06:03 — relax_comp_Cv1 (Ti vacancy next to Ta) after step 2: most of the 1.6 eV advantage disappears on relaxation (interim)
+- Cv1: step 1 (unrelaxed) -12284.36542858 Ry (force 0.87), step 2 -12284.62798532 Ry.
+- Site 2 at the comparable stage (first SCF after the first BFGS move, relax_comp_C_r2 start): -12284.62086 Ry -> site 1 lower by only 0.10 eV
+  (unrelaxed it was 1.62 eV lower). Site 2 fully relaxed: -12284.73493355 Ry, still 1.46 eV below Cv1's current energy.
+- Reading: the unrelaxed screen exaggerated the near-Ta preference; after relaxation the two sites may end within a few tenths of an eV.
+  comp_analysis uses the lower relaxed energy automatically. Final after Cv1 meets the stop rule.
