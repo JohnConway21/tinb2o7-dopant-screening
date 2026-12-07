@@ -37,6 +37,6 @@
 - [ ] If a nearer site is lower: relax_comp_Cv<site>, recompute dE, rerun final_analysis.sh
 - [ ] (optional, later) resume relax_vo26 to the 1 mRy rule (restart_mode) if compute time is left
 - [~] vac_site_relax.py chained: relaxes site 1 (and 32 if lower) automatically per revised rule; then comp_sites/comp_analysis with relaxed energies
-- [~] F quick verification: f_screen.py (site screen) + f_nn (binding near/far), auto after vacancy-site screen, logs F QUICK COMPLETE
-- [~] F full: f_full.py auto (criterion 1 gate) -> relax D_F, C_F; then compare dE_F vs dE_Ta (criteria 2-3)
+- [x] F quick verification: FAIL (binding -0.065 eV, F binds its electron) -> F dropped, back to Ta (RESULTS)
+- [x] F full: skipped (criterion 1 failed)
 - f_comp.py ready (dry-run OK): D_F/C_F builders; 4th F must be a different O class (only 3 copies per site); finalize with the F screen ranking (best class x3 + second-best farthest).

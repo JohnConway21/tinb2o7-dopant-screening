@@ -1100,3 +1100,18 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 - Same acceptance applies to the far half (scf_F26_nn35, started 22:49) if it stalls the same way (rule written before its result).
 - The chain crashed after the acceptance (ta_ti_sc.run expected a '!' line); restarted, nothing lost. ta_ti_sc.py fixed for future runs; f_full.E() reads the
   last SCF energy for accepted runs.
+
+## 2026-12-07 01:53 — FLUORINE QUICK VERIFICATION: FAILS criterion 1 (F binds its electron). Back to Ta per Dev's rule.
+- Binding test (F on O26, Ti-Ti bridging; 721 e; nspin 2; electron seeded with the same recipe on the nearest Nb vs the far copy):
+  E(near Nb5, 3.58 A) = -10312.07640629 Ry, E(far Nb35, 6.50 A) = -10312.07164739 Ry (both accepted as stalled-but-settled, energies settled < 2e-5 Ry).
+  **E(near) - E(far) = -0.065 eV** (Ta: +0.002 to +0.008 eV). Both electrons localized as seeded (moments 0.88 / 0.86).
+- Rule fixed beforehand: > -0.03 eV = free; near lower by more than 0.03 eV = bound. F's electron is BOUND near F by ~65 meV (~2.5 kT at room T):
+  a shallow trap, so fewer free carriers and a lower effective mobility than Ta's free electron.
+- Physical reading: F- on an O2- site is a positive defect (+1 vs the lattice) sitting directly in the anion network; its Coulomb attraction holds the polaron on
+  the nearby Nb. Ta5+ on Ti4+ is also +1, but the electron's preferred Nb sites are farther from the Ta site and screened (computed binding < 10 meV).
+- Decision (Dev's rule: keep F only if FOR SURE better than Ta and pristine): F is not better than Ta -> fluorine dropped, the full F compensation runs
+  are skipped (f_full.py will log criterion 1 FAIL and skip). Compute goes to Ta's last open item: relax_comp_Cv1 (Ti vacancy next to Ta), started 01:52.
+- Caveats: one F site and one Nb pair, seeded unrelaxed geometry, "far" limited by the cell; a relaxed test could change the number by tens of meV,
+  but would not make F clearly better than Ta, which is the bar Dev set.
+- Side finding worth keeping: F's light mass makes it 3.7x cheaper in capacity, but its electron is bound; Ta's is free. Donor CHARGE LOCATION matters:
+  a cation-site donor whose d level lies above the host band (Ta) beats an anion-site donor (F) that traps by Coulomb attraction.

@@ -133,3 +133,8 @@ Sun Dec 06 22:49:15 F SCREEN COMPLETE
 Sun Dec 06 22:49:15 skip scf_F26_nn5 (done)
 Sun Dec 06 22:49:15 built scf_F26_nn35.in
 Sun Dec 06 22:49:15 start scf_F26_nn35
+Mon Dec 07 01:47:18 done scf_F26_nn35: accepted (stalled-but-settled). F binding: E(near Nb5) - E(far Nb35) = -0.065 eV (rule: > -0.03 eV for free); moments 0.88/0.86 -> criterion 1 FAIL (F binds its electron)
+Mon Dec 07 01:47:18 F QUICK COMPLETE
+Mon Dec 07 01:52:07 VAC SITE rule: site1 -1.619 eV, site32 -0.406 eV vs site2 (unrelaxed) -> relax [1]
+Mon Dec 07 01:52:07 built relax_comp_Cv1.in
+Mon Dec 07 01:52:07 start relax_comp_Cv1
