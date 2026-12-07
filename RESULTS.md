@@ -1130,3 +1130,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-07 10:44 — relax_comp_Cv1 stopped cleanly at 10 % battery (10:24, after step 3: E -12284.69442119 Ry, force 0.152); resumed as relax_comp_Cv1_r2 on AC (restart_mode).
 
 ## 2026-12-07 11:23 — relax_comp_Cv1_r2 step 1 (overall step 4): E = -12284.70600687 Ry (-0.16 eV), 0.39 eV above site-2 relaxed C; tracking site 2's relaxation path closely (site 2 at its step 3/4: -12284.70404 / -12284.71198). The two sites look nearly equal after relaxation.
+
+## 2026-12-07 13:43 — relax_comp_Cv1 step 5: E = -12284.71360942 Ry (-7.6 mRy), force 0.098 at step 4. Site 2 at the same stage (its step 4): -12284.71198 -> site 1 lower by only 0.02 eV; site-2 fully relaxed still 0.29 eV lower than Cv1 now. Converging toward equal energies.
