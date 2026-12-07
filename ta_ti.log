@@ -124,3 +124,12 @@ Sun Dec 06 17:44:49 F screen: O12 -10312.036266, O16 -10312.069489, O26 -10312.1
 Sun Dec 06 17:44:49 F SCREEN COMPLETE
 Sun Dec 06 17:44:49 built scf_F26_nn5.in
 Sun Dec 06 17:44:51 start scf_F26_nn5
+Sun Dec  6 22:43:45 EST 2026 scf_F26_nn5 accepted as stalled-but-settled (accuracy ~2e-5 Ry, energy settled to 0.3 meV), requested clean stop
+Sun Dec 06 22:49:15 skip scf_F12 (done)
+Sun Dec 06 22:49:15 skip scf_F16 (done)
+Sun Dec 06 22:49:15 skip scf_F26 (done)
+Sun Dec 06 22:49:15 F screen: O12 -10312.036266, O16 -10312.069489, O26 -10312.102404 -> F at O26; binding test near Nb5 (3.58 A) vs far Nb35 (6.50 A)
+Sun Dec 06 22:49:15 F SCREEN COMPLETE
+Sun Dec 06 22:49:15 skip scf_F26_nn5 (done)
+Sun Dec 06 22:49:15 built scf_F26_nn35.in
+Sun Dec 06 22:49:15 start scf_F26_nn35

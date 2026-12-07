@@ -1093,3 +1093,10 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   Same site order as the O vacancy (O26 easiest to remove): F replaces the most weakly bound O.
 - Binding test started (scf_F26_nn5 then nn35): electron seeded on the Nb nearest F (3.58 A; F's direct neighbours are two Ti) vs the far copy (6.50 A).
   Limit: this tests the nearest Nb, not the two Ti bonded to F; in TNO the polaron sits on Nb, so Nb is the relevant site.
+
+## 2026-12-06 22:50 — F binding test, near half accepted as stalled-but-settled; chain fix
+- scf_F26_nn5 (electron seeded on Nb5, 3.58 A from F): 31 SCF iterations, accuracy oscillating 1-3e-5 Ry (target 1e-6); last total energies changed < 2e-5 Ry
+  (0.3 meV, 100x below the 0.03 eV rule). Accepted (scf_F26_nn5.accepted), energy -10312.07640629 Ry; Nb5 moment 0.88 (localized as seeded).
+- Same acceptance applies to the far half (scf_F26_nn35, started 22:49) if it stalls the same way (rule written before its result).
+- The chain crashed after the acceptance (ta_ti_sc.run expected a '!' line); restarted, nothing lost. ta_ti_sc.py fixed for future runs; f_full.E() reads the
+  last SCF energy for accepted runs.

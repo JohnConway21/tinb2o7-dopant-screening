@@ -8,7 +8,11 @@
 import re, time, subprocess, ta_ti_sc as T, f_comp
 RY = 13.605693
 def last(n, pat): return re.findall(pat, open(n + ".out", errors="ignore").read(), re.M)
-def E(n): return float(last(n, r"^!\s+total energy\s+=\s+(-[\d.]+)")[-1])
+def E(n):
+    e = last(n, r"^!\s+total energy\s+=\s+(-[\d.]+)")
+    if e: return float(e[-1])
+    import os; assert os.path.exists(n + ".accepted"), n   # stalled-but-settled run: last SCF total energy (documented in RESULTS)
+    return float(last(n, r"^\s+total energy\s+=\s+(-[\d.]+)")[-1])
 def seed_moment(n, site):
     blk = open(n + ".out", errors="ignore").read().split("=================== HUBBARD OCCUPATIONS ===================")[-1]
     m = {int(a): float(u) - float(d) for a, u, d in re.findall(r"Tr\[ns\(\s*(\d+)\)\] \(up, down, total\) =\s+([\d.]+)\s+([\d.]+)", blk)}

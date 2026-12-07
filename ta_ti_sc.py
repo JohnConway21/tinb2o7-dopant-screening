@@ -44,6 +44,8 @@ def run(name, build):
         if subprocess.run(["pgrep", "-x", "pw.x"], capture_output=True).returncode == 0: log("pw.x already running; not starting"); sys.exit(1)
         log(f"start {n}")
         with open(n + ".in") as i, open(n + ".out", "w") as o: subprocess.run([B + "/mpirun", "-np", "3", B + "/pw.x"], stdin=i, stdout=o, stderr=subprocess.STDOUT)
-        if P.ok(n): log(f"done {n}: " + [l for l in open(n + ".out", errors="ignore") if l.startswith("!")][-1].strip())
+        if P.ok(n):
+            ex = [l for l in open(n + ".out", errors="ignore") if l.startswith("!")]
+            log(f"done {n}: " + (ex[-1].strip() if ex else "accepted (stalled-but-settled, see .accepted)"))   # 2026-12-06: no crash on accepted runs
 if __name__ == "__main__":
     run("relax_TaTi_ion_sc", in_A); run("scf_TaTi_e_sc", in_B); log("TATI A+B COMPLETE")

@@ -1,0 +1,1 @@
+accepted as stalled-but-settled (same handling as scf_TaTi_e_sc, 2026-12-01): 31 SCF iterations, estimated accuracy oscillating 1-3e-5 Ry (target 1e-6); last total energies -10312.07637380, -10312.07639265, -10312.07640629 Ry (changes < 2e-5 Ry = 0.3 meV, 100x below the 0.03 eV binding rule). Energy used: last total energy -10312.07640629 Ry. Sun Dec  6 22:43:45 EST 2026
