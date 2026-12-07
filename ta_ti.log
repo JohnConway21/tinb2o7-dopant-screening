@@ -138,3 +138,4 @@ Mon Dec 07 01:47:18 F QUICK COMPLETE
 Mon Dec 07 01:52:07 VAC SITE rule: site1 -1.619 eV, site32 -0.406 eV vs site2 (unrelaxed) -> relax [1]
 Mon Dec 07 01:52:07 built relax_comp_Cv1.in
 Mon Dec 07 01:52:07 start relax_comp_Cv1
+Mon Dec 07 10:44:04 start relax_comp_Cv1_r2

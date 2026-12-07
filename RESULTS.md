@@ -1126,3 +1126,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   comp_analysis uses the lower relaxed energy automatically. Final after Cv1 meets the stop rule.
 
 ## 2026-12-07 08:43 — relax_comp_Cv1 step 3: E = -12284.69442119 Ry (-0.90 eV vs step 2), still 0.55 eV above site-2 relaxed C (-12284.73493). Relaxing.
+
+## 2026-12-07 10:44 — relax_comp_Cv1 stopped cleanly at 10 % battery (10:24, after step 3: E -12284.69442119 Ry, force 0.152); resumed as relax_comp_Cv1_r2 on AC (restart_mode).
