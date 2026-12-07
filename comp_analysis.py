@@ -24,6 +24,10 @@ def last_E(name):
 E_TiO2, E_O2 = -267.09470098, -83.03921015
 E_P, E_B = -10294.44101131, -10837.91282668
 EC, (cdone, cf) = last_E("relax_comp_C")
+# 2026-12-07: the Ti vacancy next to Ta (site 1) was 1.62 eV lower unrelaxed; relax_comp_Cv1 is its relaxation. Use the LOWER compensated-cell energy
+# (the vacancy takes its most stable site). While Cv1 is still relaxing its last energy is an upper bound, so the min is still a valid (upper-bound) choice.
+_v1 = last_E("relax_comp_Cv1")
+if _v1[0] is not None and _v1[0] < EC: EC, (cdone, cf) = _v1[0], _v1[1]
 ED, dinfo = last_E("relax_comp_D")
 d_est = not (dinfo and dinfo[0])
 if d_est: ED = E_P + 4 * (E_B - E_P)

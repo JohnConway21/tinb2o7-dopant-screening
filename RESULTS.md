@@ -1115,3 +1115,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   but would not make F clearly better than Ta, which is the bar Dev set.
 - Side finding worth keeping: F's light mass makes it 3.7x cheaper in capacity, but its electron is bound; Ta's is free. Donor CHARGE LOCATION matters:
   a cation-site donor whose d level lies above the host band (Ta) beats an anion-site donor (F) that traps by Coulomb attraction.
+
+## 2026-12-07 02:05 — comp_analysis.py now uses min(E(relax_comp_C), E(relax_comp_Cv1)) so the final Ta numbers update automatically when the site-1 vacancy relax lands (all downstream scripts read comp_analysis).
