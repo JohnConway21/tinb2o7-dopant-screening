@@ -1124,3 +1124,5 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   (unrelaxed it was 1.62 eV lower). Site 2 fully relaxed: -12284.73493355 Ry, still 1.46 eV below Cv1's current energy.
 - Reading: the unrelaxed screen exaggerated the near-Ta preference; after relaxation the two sites may end within a few tenths of an eV.
   comp_analysis uses the lower relaxed energy automatically. Final after Cv1 meets the stop rule.
+
+## 2026-12-07 08:43 — relax_comp_Cv1 step 3: E = -12284.69442119 Ry (-0.90 eV vs step 2), still 0.55 eV above site-2 relaxed C (-12284.73493). Relaxing.
