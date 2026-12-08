@@ -1138,3 +1138,12 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
 ## 2026-12-07 19:03 — relax_comp_Cv1 step 7: E = -12284.72346141 Ry (-3.6 mRy); 0.16 eV above site-2 relaxed C. Step drops 7.6, 6.2, 3.6 mRy: approaching the 1 mRy rule.
 
 ## 2026-12-07 21:43 — relax_comp_Cv1 step 8: E = -12284.72600693 Ry (-2.5 mRy); 0.12 eV above site-2 relaxed C. Drops 3.6 -> 2.5 mRy; rule 1 mRy.
+
+## 2026-12-08 16:02 — FINAL: Ti vacancy next to Ta (site 1) relaxed -> same energy as the far site; Ta compensation result stands. All simulations done.
+- relax_comp_Cv1_r2 accepted by the 1 mRy stop rule (08:13, last step -0.79 mRy), 712 e: E = -12284.73274015 Ry.
+- Site 2 (far, used so far): -12284.73493355 Ry. **E(site 1) - E(site 2) = +0.03 eV** after full relaxation (unrelaxed it was -1.62 eV).
+  The unrelaxed near-Ta preference was an artifact of the unrelaxed geometry; relaxed, the two sites are equivalent within our accuracy.
+- comp_analysis uses the lower cell (site 2): dE0 = -5.29 eV raw (-4.83 +pol, -6.19 +pol+O2), unchanged. final_analysis.sh rerun (analysis_20261208_1601.txt),
+  all figures regenerated. Site-32 relax not needed (its unrelaxed energy lay between sites 1 and 2).
+- Status of the simulation programme (deadline Dec 13): Ta screen, polaron, binding, hop, compensation (2 vacancy sites), O-vacancy (partial, H2 case only),
+  V (indicative, deep), F (fails binding) -> complete. No pw.x running; nothing queued.

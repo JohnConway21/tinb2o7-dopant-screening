@@ -36,7 +36,7 @@
 - [~] Ti-vacancy site screen running (scf_compv2 done, consistent). Revised rule: relax site 1 unless > 1 eV above site 2 unrelaxed; relax 32 if below
 - [ ] If a nearer site is lower: relax_comp_Cv<site>, recompute dE, rerun final_analysis.sh
 - [ ] (optional, later) resume relax_vo26 to the 1 mRy rule (restart_mode) if compute time is left
-- [~] vac_site_relax.py chained: relaxes site 1 (and 32 if lower) automatically per revised rule; then comp_sites/comp_analysis with relaxed energies
+- [x] Site-1 vacancy relaxed: +0.03 eV vs site 2 -> Ta compensation result unchanged (RESULTS FINAL)
 - [x] F quick verification: FAIL (binding -0.065 eV, F binds its electron) -> F dropped, back to Ta (RESULTS)
 - [x] F full: skipped (criterion 1 failed)
 - f_comp.py ready (dry-run OK): D_F/C_F builders; 4th F must be a different O class (only 3 copies per site); finalize with the F screen ranking (best class x3 + second-best farthest).

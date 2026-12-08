@@ -139,3 +139,9 @@ Mon Dec 07 01:52:07 VAC SITE rule: site1 -1.619 eV, site32 -0.406 eV vs site2 (u
 Mon Dec 07 01:52:07 built relax_comp_Cv1.in
 Mon Dec 07 01:52:07 start relax_comp_Cv1
 Mon Dec 07 10:44:04 start relax_comp_Cv1_r2
+Tue Dec  8 08:13:19 EST 2026 relax_comp_Cv1_r2 accepted by stop rule (dE -.00078688 Ry), requested clean stop
+Tue Dec 08 09:37:41 done relax_comp_Cv1_r2: !    total energy              =  -12284.73274015 Ry
+Tue Dec 08 09:37:41 skip relax_comp_Cv1_r2 (done)
+Tue Dec 08 09:37:41 VAC SITE RELAX COMPLETE
+Tue Dec 08 09:40:36 F binding: E(near Nb5) - E(far Nb35) = -0.065 eV; seed moments 0.88/0.86 -> criterion 1 FAIL
+Tue Dec 08 09:40:36 F FULL COMPLETE (skipped: criterion 1 failed -> back to Ta)
