@@ -1147,3 +1147,11 @@ neighbour of Ta) to rule out a local speed bump; (3) quarter-point image on the 
   all figures regenerated. Site-32 relax not needed (its unrelaxed energy lay between sites 1 and 2).
 - Status of the simulation programme (deadline Dec 13): Ta screen, polaron, binding, hop, compensation (2 vacancy sites), O-vacancy (partial, H2 case only),
   V (indicative, deep), F (fails binding) -> complete. No pw.x running; nothing queued.
+
+## 2026-12-08 16:32 — Novelty check (targeted literature searches; not exhaustive, abstracts only)
+- Found, related: Cl- doping of TNO with O vacancies + DFT (ACS Appl. Mater. Interfaces 2023, doi 10.1021/acsami.3c08524): anion doping of TNO is NOT new as an idea.
+  N-doped TNO DFT with O-vacancy energies (cited in a PMC 2024 paper). Nb/Ta-doped TiO2 polaron DFT+U (analogous host). Griffith 2019 (polarons in Li-TNO).
+  Dong 2025 (Ta-TNO experiment). Wadsley-Roth defect papers (MoNb12O33 2025, NaNb7O18).
+- Not found: (1) a first-principles donor screen in TNO with an explanation of why Ta frees its electron; (2) a computed Ti-vacancy compensation of donors in TNO
+  vs synthesis atmosphere/temperature/cooling; (3) an analysis of whether an anion donor's (F) electron is bound in TNO.
+- So the novelty claims are "not found in our searches", not proven. Recommended: a full Google Scholar / Web of Science search before claiming "first".
