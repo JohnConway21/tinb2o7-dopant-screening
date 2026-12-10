@@ -52,3 +52,7 @@ last force: Total force =     0.190607     Total SCF correction =     0.000263
 pushed
 Sat Dec  5 14:00:30 EST 2026 battery 10%: requested clean stop of relax_vo26.out (created vo26_relax.EXIT)
 Mon Dec  7 10:23:59 EST 2026 battery 10%: requested clean stop of relax_comp_Cv1.out (created comp_Cv1.EXIT)
+Wed Dec  9 19:31:33 EST 2026 battery 4%: saving relax_comp_Cv1_r2.out
+saved 89 atoms to relax_comp_Cv1_r2_last_positions.txt
+last energy: !    total energy              =  -12284.73274015 Ry
+last force: Total force =     0.021905     Total SCF correction =     0.000025
