@@ -96,3 +96,9 @@ Mon Dec 21 21:35:47 EST 2026 battery 4%: saving relax_comp_Cv1_r2.out
 saved 89 atoms to relax_comp_Cv1_r2_last_positions.txt
 last energy: !    total energy              =  -12284.73274015 Ry
 last force: Total force =     0.021905     Total SCF correction =     0.000025
+fatal: unable to access 'https://github.com/JohnConway21/tinb2o7-dopant-screening.git/': Could not resolve host: github.com
+push failed (commit is local)
+Sat Dec 26 18:17:21 EST 2026 battery 4%: saving relax_comp_Cv1_r2.out
+saved 89 atoms to relax_comp_Cv1_r2_last_positions.txt
+last energy: !    total energy              =  -12284.73274015 Ry
+last force: Total force =     0.021905     Total SCF correction =     0.000025
